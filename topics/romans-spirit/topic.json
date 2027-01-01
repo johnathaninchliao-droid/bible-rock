@@ -1,0 +1,49 @@
+{
+  "id": "romans-spirit",
+  "title": "羅馬書：聖神與嘆息",
+  "subtitle": "保祿書信串珠：受造界一同嘆息，聖神親自代禱，愛永不隔絕",
+  "status": "review",
+  "scene": "agents/pudding/romansspirit-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/romansspirit-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 8:18-25",
+      "note": "現時的苦難比不上將來的光榮；受造界一同嘆息等待，我們也嘆息等待身體得救",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_8_.html"
+    },
+    {
+      "ref": "羅馬書 8:26-39",
+      "note": "我們不知道該怎樣祈禱，聖神親自以無可言喻的嘆息代禱；什麼也不能使我們與天主的愛隔絕",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_8_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 3 地受咒詛",
+      "type": "推論",
+      "note": "推論：羅 8:20 受造界屈服在敗壞之下，與創 3:17 地因亞當受咒詛相連，是推論串珠非經文引用"
+    },
+    {
+      "title": "聖詠集 44 為你受戮終日",
+      "type": "經文",
+      "note": "羅 8:36 直接引用詠 44:23：為了你，我們終日被戮；苦難中仍靠愛得勝"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "聖神",
+    "嘆息",
+    "望德",
+    "天主的愛"
+  ]
+}

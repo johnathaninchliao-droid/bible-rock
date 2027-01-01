@@ -1,0 +1,52 @@
+{
+  "id": "romans-adam",
+  "title": "羅馬書：亞當與基督",
+  "subtitle": "保祿書信串珠：一人犯罪眾人死，一人服從眾人成義，恩寵更豐盛",
+  "status": "review",
+  "scene": "agents/pudding/adam-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/adam-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 5:12-21",
+      "note": "罪藉一人進入世界，死藉罪而來；但恩寵藉耶穌基督一人更豐盛地賜給眾人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_5_.html"
+    },
+    {
+      "ref": "羅馬書 5:1-11",
+      "note": "因信成義後與天主和好，在患難中也歡躍；基督在我們還是罪人時就為我們死了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 3 亞當犯罪",
+      "type": "經文",
+      "note": "羅 5:12 罪藉一人進入世界，指創 3 亞當違命；亞當是那未來者的預像（羅 5:14）"
+    },
+    {
+      "title": "格林多前書 15:45-49 末後的亞當",
+      "type": "經文",
+      "note": "格前 15 稱基督為末後的亞當、屬天的人，與羅 5 亞當基督對照同一串珠"
+    }
+  ],
+  "people": [
+    "保祿",
+    "亞當",
+    "厄娃"
+  ],
+  "places": [
+    "伊甸",
+    "羅馬"
+  ],
+  "themes": [
+    "亞當與基督",
+    "原罪",
+    "恩寵",
+    "成義"
+  ]
+}

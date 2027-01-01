@@ -1,0 +1,49 @@
+{
+  "id": "romans-wrath",
+  "title": "羅馬書：天主的義怒與罪",
+  "subtitle": "保祿書信串珠：人壓抑真理、拜偶像，天主任憑，審判不偏袒人",
+  "status": "review",
+  "scene": "agents/pudding/romanswrath-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/romanswrath-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 1:18-32",
+      "note": "天主的義怒從天上顯示在一切不虔敬的人身上；人以受造物代替造物主，天主就任憑他們放縱",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_1_.html"
+    },
+    {
+      "ref": "羅馬書 2:1-16",
+      "note": "審判人的人自己也做同樣的事，無可推諉；天主審判不偏袒人，照各人的行為報應",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠集 14 沒有行善的人",
+      "type": "經文",
+      "note": "詠 14 說愚人心中說沒有天主，沒有行善的人；羅 3:10-12 引用此詩，羅 1-2 的罪論與之串連"
+    },
+    {
+      "title": "創世紀 1 天主的肖像",
+      "type": "推論",
+      "note": "推論：羅 1:23 人把不朽天主的光榮變成偶像，正與創 1:27 人照天主肖像受造形成對照，非經文原話"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "義怒",
+    "偶像",
+    "審判",
+    "罪"
+  ]
+}
