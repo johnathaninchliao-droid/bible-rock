@@ -1,0 +1,48 @@
+{
+  "id": "vine-discourse",
+  "title": "耶穌離別贈言與葡萄樹",
+  "subtitle": "若望獨有串珠：我是道路真理生命、我是真葡萄樹，你們住在我內",
+  "status": "review",
+  "scene": "agents/pudding/vine-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/vine-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 14:1-31",
+      "note": "若望獨有：耶穌安慰門徒不要心煩意亂，父家有許多住處，他去為他們預備地方；多默問怎樣知道那條路，耶穌答「我是道路、真理、生命」；斐理伯求把父顯示給我們，耶穌說誰看見了我就是看見了父；他許諾父要因他的名派遣護慰者聖神，留下平安給他們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_14_.html"
+    },
+    {
+      "ref": "若望福音 15:1-17",
+      "note": "若望獨有：「我是真葡萄樹，我父是園丁」；不結果實的枝子剪去，結果實的修剪使結更多果實；你們住在我內，我也住在你們內，枝子離了葡萄樹不能結果實；你們是我的朋友，若你們實行我所命令的；這是我的命令：你們該彼此相愛，如同我愛了你們一樣",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_15_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 5 葡萄園之歌",
+      "type": "經文",
+      "note": "經文：依5:1-7上主的葡萄園是以色列家，園丁栽種、圍籬、建守望台，期待好葡萄卻結了野葡萄；若15耶穌自稱真葡萄樹，與舊約葡萄園意象對照"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "多默",
+    "斐理伯"
+  ],
+  "places": [
+    "耶路撒冷",
+    "葡萄園"
+  ],
+  "themes": [
+    "離別贈言",
+    "葡萄樹",
+    "住在主內",
+    "彼此相愛"
+  ]
+}

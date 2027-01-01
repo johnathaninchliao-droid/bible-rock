@@ -1,0 +1,41 @@
+{
+  "id": "high-priestly-prayer",
+  "title": "耶穌大司祭祈禱",
+  "subtitle": "若望獨有串珠：耶穌舉目向天為門徒祈禱，使眾人合而為一",
+  "status": "review",
+  "scene": "agents/pudding/prayer17-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/prayer17-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 17:1-26",
+      "note": "若望獨有：耶穌舉目向天祈禱，父啊，時刻來到了，光榮你的子；永生就是認識唯一的真天主和他所派遣的耶穌基督；他為門徒祈禱，求父保全他們脫免邪惡、以真理祝聖他們；也為那些因門徒的話而信他的人祈禱，願眾人合而為一，如父在子內、子在父內；願父愛子的愛在他們內",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_17_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 16 贖罪日大司祭代禱",
+      "type": "推論",
+      "note": "推論：肋16大司祭在贖罪日為自己、家人和全會眾獻祭贖罪；若17耶穌在受難前為門徒和信者代禱，被稱為大司祭祈禱，屬主題推論對照，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "信者"
+  ],
+  "places": [
+    "耶路撒冷"
+  ],
+  "themes": [
+    "大司祭祈禱",
+    "合而為一",
+    "代禱",
+    "永生"
+  ]
+}
