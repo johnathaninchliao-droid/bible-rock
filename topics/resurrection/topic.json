@@ -1,0 +1,69 @@
+{
+  "id": "resurrection",
+  "title": "耶穌復活",
+  "subtitle": "四福音串珠：空墳墓、天使宣告、瑪利亞瑪達肋納認出辣步尼",
+  "status": "review",
+  "scene": "agents/pudding/resurrection-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/resurrection-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 28:1-10",
+      "note": "安息日後清晨地震，天使滾開石頭坐在上面，婦女又害怕又喜樂，耶穌迎面說不要害怕",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_28_.html"
+    },
+    {
+      "ref": "馬爾谷福音 16:1-8",
+      "note": "婦女買香料清晨到墳墓，石頭已滾開，青年穿白衣宣告他復活了，婦女驚慌逃跑什麼也沒說",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_16_.html"
+    },
+    {
+      "ref": "路加福音 24:1-12",
+      "note": "婦女見石頭滾開、兩位衣服耀眼的人提醒他在加里肋亞說過的話，伯多祿跑去看見細麻布",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_24_.html"
+    },
+    {
+      "ref": "若望福音 20:1-18",
+      "note": "瑪利亞瑪達肋納天還黑到墳墓，伯多祿與若望賽跑，耶穌叫她瑪利亞，她認出辣步尼",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "格林多前書15章復活論證",
+      "type": "經文",
+      "note": "格前15:20基督從死者中復活，做了死者中初熟的果子；15:3-8顯現名單"
+    },
+    {
+      "title": "約納的記號",
+      "type": "經文",
+      "note": "瑪12:40約納在魚腹三天三夜，人子也要在地裏三天三夜"
+    },
+    {
+      "title": "四福音獨有細節",
+      "type": "經文",
+      "note": "瑪地震天使坐石、谷青年與婦女沉默、路兩位耀眼的人、若瑪利亞瑪達肋納認出辣步尼，各不混寫"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪利亞瑪達肋納",
+    "伯多祿",
+    "若望"
+  ],
+  "places": [
+    "耶路撒冷",
+    "空墳墓",
+    "加里肋亞"
+  ],
+  "themes": [
+    "復活",
+    "空墳墓",
+    "不要害怕",
+    "初熟的果子"
+  ]
+}

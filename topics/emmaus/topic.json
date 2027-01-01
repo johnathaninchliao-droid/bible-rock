@@ -1,0 +1,52 @@
+{
+  "id": "emmaus",
+  "title": "厄瑪烏路上",
+  "subtitle": "路加福音串珠：同行講解聖經、擘餅認出、心火熱",
+  "status": "review",
+  "scene": "agents/pudding/emmaus-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/emmaus-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 24:13-35",
+      "note": "兩門徒往厄瑪烏，耶穌同行講解梅瑟與先知，擘餅時他們認出他，心火熱連夜回耶路撒冷",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_24_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "亞巴郎接待三位客人",
+      "type": "推論",
+      "note": "推論：創18亞巴郎在幔勒橡樹接待客人、設宴款待，串到厄瑪烏擘餅認出是解經推論，非經文原話"
+    },
+    {
+      "title": "初期教會擘餅",
+      "type": "經文",
+      "note": "宗2:42專心聽宗徒教訓、團聚、擘餅、祈禱；宗2:46擘餅進食"
+    },
+    {
+      "title": "聖經講解與心火熱",
+      "type": "經文",
+      "note": "路24:32他給我們講解聖經時，我們的心不是火熱的嗎"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "克羅帕",
+    "兩位門徒"
+  ],
+  "places": [
+    "厄瑪烏",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "擘餅",
+    "講解聖經",
+    "心火熱",
+    "認出復活主"
+  ]
+}

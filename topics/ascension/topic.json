@@ -1,0 +1,58 @@
+{
+  "id": "ascension",
+  "title": "耶穌升天",
+  "subtitle": "路加與宗徒大事錄串珠：橄欖山祝福、雲彩遮蔽、等候聖神",
+  "status": "review",
+  "scene": "agents/pudding/ascension-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ascension-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 24:50-53",
+      "note": "耶穌領門徒到伯達尼附近，舉手祝福，正祝福時離開他們被提升天，門徒大喜回耶路撒冷",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_24_.html"
+    },
+    {
+      "ref": "宗徒大事錄 1:6-11",
+      "note": "門徒問復興以色列時期，耶穌說領受聖神作證人到地極，他升起雲彩遮蔽，兩位白衣人說他還要再來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "達尼爾人子",
+      "type": "經文",
+      "note": "達7:13-14人子乘雲而來，領受權柄光榮國度"
+    },
+    {
+      "title": "厄里亞升天",
+      "type": "經文",
+      "note": "列王紀下2厄里亞乘旋風升天，厄里叟拾起外衣"
+    },
+    {
+      "title": "等候聖神降臨",
+      "type": "經文",
+      "note": "宗1:8領受聖神降臨在你們身上，要在耶路撒冷及地極作證人"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "兩位白衣人"
+  ],
+  "places": [
+    "橄欖山",
+    "伯達尼",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "升天",
+    "祝福",
+    "聖神",
+    "作證人"
+  ]
+}

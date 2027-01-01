@@ -112,5 +112,23 @@
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
     "status": "review"
+  },
+  {
+    "id": "resurrection",
+    "title": "耶穌復活",
+    "subtitle": "四福音串珠：空墳墓、天使宣告、瑪利亞瑪達肋納認出辣步尼",
+    "status": "review"
+  },
+  {
+    "id": "emmaus",
+    "title": "厄瑪烏路上",
+    "subtitle": "路加福音串珠：同行講解聖經、擘餅認出、心火熱",
+    "status": "review"
+  },
+  {
+    "id": "ascension",
+    "title": "耶穌升天",
+    "subtitle": "路加與宗徒大事錄串珠：橄欖山祝福、雲彩遮蔽、等候聖神",
+    "status": "review"
   }
 ]
