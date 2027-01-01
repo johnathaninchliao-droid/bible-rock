@@ -1,0 +1,48 @@
+{
+  "id": "kingdom-preaching",
+  "title": "耶穌宣講天國與悔改",
+  "subtitle": "加里肋亞開端串珠：時期已滿、天國臨近、你們悔改信從福音",
+  "status": "review",
+  "scene": "agents/pudding/kingdom-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/kingdom-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 4:12-25",
+      "note": "瑪竇獨有脈絡：耶穌聽說若翰被監禁後退避到加里肋亞，離開納匝肋住在海邊的葛法翁，應驗依撒意亞先知論則步隆與納斐塔里地、坐在黑暗中的百姓看見大光；從那時起耶穌開始宣講：你們悔改吧，因為天國臨近了；並沿海召叫伯多祿、安德肋、雅各伯、若望，周遊加里肋亞在會堂施教、宣講天國福音、治好百姓各種疾病",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_4_.html"
+    },
+    {
+      "ref": "馬爾谷福音 1:14-15",
+      "note": "馬爾谷獨有濃縮：若翰被監禁以後，耶穌來到加里肋亞，宣講天主的福音說：時期已滿，天主的國臨近了，你們悔改，信從福音吧；馬爾谷沒有瑪竇的先知應驗與周遊治病總述，兩句話定下整個宣講綱領",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 9 黑暗中的大光",
+      "type": "經文",
+      "note": "瑪4:15-16直接引用依9:1-2：則步隆地、納斐塔里地、海的路、約旦河外、異民的加里肋亞，坐在黑暗中的百姓看見了大光；屬經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "若翰洗者",
+    "伯多祿",
+    "安德肋"
+  ],
+  "places": [
+    "加里肋亞",
+    "葛法翁",
+    "納匝肋"
+  ],
+  "themes": [
+    "天國臨近",
+    "悔改",
+    "信從福音"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "peter-mother-in-law",
+  "title": "耶穌治癒伯多祿岳母與眾人",
+  "subtitle": "葛法翁屋內屋外串珠：岳母起身服事、黃昏眾病患、他親自擔負我們的疾病",
+  "status": "review",
+  "scene": "agents/pudding/motherinlaw-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/motherinlaw-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 8:14-17",
+      "note": "瑪竇獨有：耶穌來到伯多祿家中，看見他的岳母躺著發燒，摸她的手，熱就退了，她便起來服事他；到了晚上有人帶來許多附魔的人，耶穌以一句話驅逐惡魔，治好一切病人，應驗依撒意亞先知：他承受了我們的脆弱，擔荷了我們的疾病",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_8_.html"
+    },
+    {
+      "ref": "馬爾谷福音 1:29-34",
+      "note": "馬爾谷獨有：耶穌同雅各伯、若望從會堂出來，進了西滿和安德肋的家，西滿的岳母躺著發燒，人們立刻告訴耶穌；耶穌上前握住她的手扶她起來，熱就退了，她便伺候他們；晚上日落後全城的人聚集在門前，耶穌治好許多患各種疾病的人，驅逐許多魔鬼，不許魔鬼說話，因為他們認識他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html"
+    },
+    {
+      "ref": "路加福音 4:38-41",
+      "note": "路加獨有：耶穌離開會堂進了西滿家，西滿的岳母正發高燒，有人為她求耶穌；耶穌站在她旁邊，叱責熱病，熱就退了，她立刻起來伺候他們；日落時凡有病人的都領到耶穌跟前，他逐一覆手治好他們，魔鬼也從許多人身上出來喊說你是天主子，耶穌叱責他們不許說話",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 53 擔荷疾病",
+      "type": "經文",
+      "note": "瑪8:17直接引用依53:4：他承受了我們的脆弱，擔荷了我們的疾病；瑪竇把黃昏治癒眾人連到受苦僕人，屬經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "伯多祿岳母",
+    "安德肋"
+  ],
+  "places": [
+    "葛法翁",
+    "伯多祿家"
+  ],
+  "themes": [
+    "治癒",
+    "服事",
+    "擔荷疾病"
+  ]
+}
