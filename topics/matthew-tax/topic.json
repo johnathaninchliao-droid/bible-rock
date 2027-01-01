@@ -1,0 +1,53 @@
+{
+  "id": "matthew-tax",
+  "title": "耶穌與稅吏瑪竇",
+  "subtitle": "三福音串珠：跟隨我、稅關起身、與稅吏罪人同席、我要的是憐憫不是祭獻",
+  "status": "review",
+  "scene": "agents/pudding/matthew-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/matthew-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 9:9-13",
+      "note": "瑪竇獨有：耶穌看見瑪竇坐在稅關說跟隨我，他起身跟隨；屋內許多稅吏罪人同席，法利塞人質問門徒；耶穌引歐瑟亞我要的是憐憫不是祭獻，說我來不是召義人而是召罪人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_9_.html"
+    },
+    {
+      "ref": "馬爾谷福音 2:13-17",
+      "note": "馬爾谷獨有：耶穌在海邊教訓群眾，看見阿耳斐的兒子肋未坐在稅關，說跟隨我；肋未屋裡同席，經師質問；耶穌說健康的人不需要醫生，有病的人才需要",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_2_.html"
+    },
+    {
+      "ref": "路加福音 5:27-32",
+      "note": "路加獨有：稅吏肋未坐在稅關，耶穌說跟隨我，他捨棄一切起身跟隨，在家大擺宴席；法利塞人經師抱怨，耶穌說我來召罪人悔改",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "歐瑟亞 6:6 我要的是憐憫",
+      "type": "經文",
+      "note": "瑪9:13耶穌親引歐6:6我要的是憐憫不是祭獻，解釋為何與稅吏罪人同席"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪竇",
+    "肋未",
+    "法利塞人"
+  ],
+  "places": [
+    "稅關",
+    "加里肋亞海邊"
+  ],
+  "themes": [
+    "召叫",
+    "憐憫",
+    "悔改",
+    "同席"
+  ]
+}

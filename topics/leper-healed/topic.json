@@ -1,0 +1,52 @@
+{
+  "id": "leper-healed",
+  "title": "治癒麻風病人",
+  "subtitle": "三福音串珠：我願意你潔淨了罷、伸手摸他、去給司祭查看、退到荒野祈禱",
+  "status": "review",
+  "scene": "agents/pudding/leper-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/leper-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 8:1-4",
+      "note": "瑪竇獨有：耶穌下山後群眾跟隨，麻風病人俯伏說主你若願意就能潔淨我；耶穌伸手摸他說我願意你潔淨了罷，吩咐不要告訴人，去給司祭查看獻梅瑟規定的禮物作證據",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_8_.html"
+    },
+    {
+      "ref": "馬爾谷福音 1:40-45",
+      "note": "馬爾谷獨有：麻風病人跪下懇求；耶穌動了憐憫心伸手摸他，嚴厲警告後打發他去；他卻到處宣揚，耶穌不能公開進城，只好留在荒野，仍有人從各處來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html"
+    },
+    {
+      "ref": "路加福音 5:12-16",
+      "note": "路加獨有：滿身麻風的人俯伏在地懇求；耶穌伸手摸他治癒，吩咐給司祭查看；名聲越傳越開，群眾來聽道求治，耶穌卻退到荒野祈禱",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 13 麻風檢驗與潔淨",
+      "type": "經文",
+      "note": "肋13規定司祭檢驗皮膚病、宣佈潔淨或不潔；耶穌吩咐給司祭查看、獻禮物，正是照梅瑟法律作證據"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "麻風病人",
+    "司祭"
+  ],
+  "places": [
+    "加里肋亞",
+    "荒野"
+  ],
+  "themes": [
+    "潔淨",
+    "憐憫",
+    "觸摸",
+    "祈禱"
+  ]
+}

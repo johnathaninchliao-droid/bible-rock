@@ -1,0 +1,54 @@
+{
+  "id": "sabbath-controversy",
+  "title": "安息日爭論",
+  "subtitle": "三福音串珠：麥田掐麥穗、人子是安息日的主、會堂枯手人、行善救命",
+  "status": "review",
+  "scene": "agents/pudding/sabbath-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/sabbath-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 12:1-14",
+      "note": "瑪竇獨有：門徒安息日掐麥穗吃，法利塞人指責；耶穌舉達味吃供餅、司祭在聖殿犯安息日無罪，說這裡有一位比聖殿更大、我要的是憐憫不是祭獻、人子是安息日的主；會堂枯手人，耶穌以羊掉坑為喻說安息日行善是合法的，治好他，法利塞人商議除掉耶穌",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_12_.html"
+    },
+    {
+      "ref": "馬爾谷福音 2:23-3:6",
+      "note": "馬爾谷獨有：門徒掐麥穗，耶穌舉達味與同伴饑餓吃供餅，說安息日是為人立的、不是人為安息日，人子也是安息日的主；會堂枯手人，耶穌環視眾人因心硬而憂傷，說伸出你的手來治好他；法利塞人立刻與黑落德黨商議除掉他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_3_.html"
+    },
+    {
+      "ref": "路加福音 6:1-11",
+      "note": "路加獨有：門徒掐麥穗用手揉著吃；耶穌舉達味吃供餅，說人子是安息日的主；另一安息日會堂枯手人，經師法利塞人窺伺，耶穌問安息日行善行惡、救命害命那樣合法，治好他，眾人怒不可遏商議對付耶穌",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "撒慕爾紀上 21 達味吃供餅",
+      "type": "經文",
+      "note": "三福音耶穌同引撒上21：達味逃亡饑餓時吃了只有司祭可吃的供餅，證明需要勝過字面規條"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "法利塞人",
+    "枯手人",
+    "達味"
+  ],
+  "places": [
+    "麥田",
+    "會堂"
+  ],
+  "themes": [
+    "安息日",
+    "憐憫",
+    "行善",
+    "人子"
+  ]
+}
