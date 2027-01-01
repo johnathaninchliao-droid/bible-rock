@@ -1,0 +1,61 @@
+{
+  "id": "rich-young-man",
+  "title": "富貴少年",
+  "subtitle": "三福音串珠：我該做什麼善事、變賣一切、憂悶離去、駱駝穿針眼",
+  "status": "review",
+  "scene": "agents/pudding/richman-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/richman-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 19:16-30",
+      "note": "少年問該做什麼善事得永生；耶穌列誡命後說變賣一切分給窮人再來跟隨，少年憂悶離去",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_19_.html"
+    },
+    {
+      "ref": "馬爾谷福音 10:17-31",
+      "note": "一人跑來跪下稱善師；耶穌注視他、喜愛他，獨有細節；他面色一沉憂悶離去",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_10_.html"
+    },
+    {
+      "ref": "路加福音 18:18-30",
+      "note": "一位首領發問；耶穌說變賣一切，他非常憂悶，因他很富有",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 20 十誡",
+      "type": "經文",
+      "note": "耶穌列舉不可殺人、不可姦淫、不可偷盜、不可作假見證、孝敬父母、愛人如己，源出十誡"
+    },
+    {
+      "title": "駱駝穿針眼",
+      "type": "經文",
+      "note": "三福音同有：富人進天國比駱駝穿過針眼還難；為人不可能，為天主一切都可能"
+    },
+    {
+      "title": "伯多祿的追問",
+      "type": "經文",
+      "note": "瑪 19:27 伯多祿問我們捨棄一切跟隨你將得到什麼，耶穌許諾百倍與永生"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "富貴少年",
+    "伯多祿"
+  ],
+  "places": [
+    "猶太鄉間"
+  ],
+  "themes": [
+    "永生",
+    "財富",
+    "跟隨",
+    "十誡"
+  ]
+}

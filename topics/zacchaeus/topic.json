@@ -1,0 +1,50 @@
+{
+  "id": "zacchaeus",
+  "title": "匝凱",
+  "subtitle": "路加福音串珠：稅吏長爬桑樹、今天我要住在你家裡、救恩臨到這一家",
+  "status": "review",
+  "scene": "agents/pudding/zacchaeus-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/zacchaeus-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 19:1-10",
+      "note": "路加獨有：稅吏長匝凱身材矮小爬桑樹看耶穌；耶穌說今天我要住在你家裡；匝凱把一半財產給窮人，訛詐的還四倍；救恩臨到這一家",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_19_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄則克耳 34 尋找亡羊",
+      "type": "推論",
+      "note": "推論：則 34 天主親自尋找迷失的羊，串到耶穌來尋找拯救迷失的人（路 19:10）屬解經推論，非經文原話"
+    },
+    {
+      "title": "路加的稅吏線",
+      "type": "經文",
+      "note": "路 5:27-32 肋未蒙召、路 18:9-14 稅吏祈禱、路 19 匝凱，路加獨有稅吏蒙恩三幕"
+    },
+    {
+      "title": "還四倍與出谷紀賠償",
+      "type": "經文",
+      "note": "出 22 偷竊賠償四倍五倍，匝凱還四倍顯示悔改具體化"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "匝凱"
+  ],
+  "places": [
+    "耶里哥",
+    "桑樹下"
+  ],
+  "themes": [
+    "救恩",
+    "悔改",
+    "尋找迷失的人"
+  ]
+}

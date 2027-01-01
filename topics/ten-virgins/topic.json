@@ -1,0 +1,49 @@
+{
+  "id": "ten-virgins",
+  "title": "十童女比喻",
+  "subtitle": "瑪竇福音串珠：提燈迎接新郎、五個明智五個糊塗、半夜呼聲、你們要醒寤",
+  "status": "review",
+  "scene": "agents/pudding/virgins-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/virgins-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 25:1-13",
+      "note": "瑪竇獨有：天國好比十個童女拿燈迎接新郎；明智的帶油，糊塗的沒帶；半夜新郎到，備好油的進婚宴，門關了；你們要醒寤",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_25_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 62 新郎喜悅新娘",
+      "type": "推論",
+      "note": "推論：依 62:5 新郎怎樣喜悅新娘，串到婚宴新郎意象屬解經推論，非經文原話"
+    },
+    {
+      "title": "瑪竇醒寤三比喻",
+      "type": "經文",
+      "note": "瑪 24:45-51 忠信僕人、瑪 25:1-13 十童女、瑪 25:14-30 塔冷通，末世講論連環"
+    },
+    {
+      "title": "腰束帶燈點著",
+      "type": "經文",
+      "note": "路 12:35-40 僕人等主人回來，與十童女同屬醒寤等候主題"
+    }
+  ],
+  "people": [
+    "十個童女",
+    "新郎"
+  ],
+  "places": [
+    "婚宴門外"
+  ],
+  "themes": [
+    "醒寤",
+    "天國",
+    "預備"
+  ]
+}
