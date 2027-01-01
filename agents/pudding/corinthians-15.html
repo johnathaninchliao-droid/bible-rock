@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《格林多前書》15:12–58｜復活的邏輯與盼望（思高聖經）</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts: Noto Serif TC & Noto Sans TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                        serif: ['"Noto Serif TC"', 'serif'],
+                    },
+                    colors: {
+                        parchment: '#FAF7F2',
+                        warmwhite: '#FFFFFF',
+                        sand: '#EFEAE1',
+                        gold: '#B8860B',
+                        goldlight: '#F5EEDB',
+                        olive: '#4A5D4E',
+                        olivelight: '#E8EFE9',
+                        terracotta: '#9E473B',
+                        charcoal: '#2C2A29',
+                        muted: '#6E6A66'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #2C2A29;
+            scroll-behavior: smooth;
+        }
+
+        /* 骨牌動畫效果 */
+        .domino-card {
+            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+            transform-origin: bottom center;
+        }
+        .domino-fallen {
+            transform: rotate(6deg) translateY(6px);
+            background-color: #FDF2F0 !important;
+            border-color: #9E473B !important;
+            box-shadow: 0 4px 12px rgba(158, 71, 59, 0.15) !important;
+        }
+        .domino-trigger {
+            animation: pulse-border 2s infinite;
+        }
+        @keyframes pulse-border {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(158, 71, 59, 0.4); }
+            50% { box-shadow: 0 0 0 8px rgba(158, 71, 59, 0); }
+        }
+
+        /* 3D 翻牌效果 */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* 自訂捲軸 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF7F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D5CEC2;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B8860B;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-goldlight selection:text-charcoal">
+
+    <!-- 頂部導覽列 (適合投影與手機快速跳轉) -->
+    <header class="sticky top-0 z-50 bg-parchment/95 backdrop-blur-md border-b border-sand shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-gold text-white font-serif font-bold text-sm">前</span>
+                <div>
+                    <h1 class="font-serif font-bold text-base sm:text-lg text-charcoal leading-tight">格林多前書 15:12–58</h1>
+                    <p class="text-xs text-muted hidden sm:block">思高聖經｜復活的邏輯與盼望互動圖解</p>
+                </div>
+            </div>
+            
+            <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto py-1 w-full sm:w-auto justify-between sm:justify-end">
+                <a href="#sec-domino" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-warmwhite hover:bg-goldlight text-charcoal border border-sand transition whitespace-nowrap">1. 邏輯骨牌</a>
+                <a href="#sec-anchor" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-warmwhite hover:bg-goldlight text-charcoal border border-sand transition whitespace-nowrap">2. 歷史錨點</a>
+                <a href="#sec-contrast" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-warmwhite hover:bg-goldlight text-charcoal border border-sand transition whitespace-nowrap">3. 七重翻牌</a>
+                <a href="#sec-triumph" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-warmwhite hover:bg-goldlight text-charcoal border border-sand transition whitespace-nowrap">4. 凱歌默想</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主視覺 Hero 區 -->
+    <section class="max-w-5xl mx-auto px-4 pt-10 pb-8 text-center">
+        <div class="inline-block px-4 py-1 rounded-full bg-goldlight text-gold font-medium text-xs sm:text-sm mb-4 border border-gold/20">
+            讀經班視覺化導讀工具 • 思高聖經譯本
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal mb-4 leading-snug">
+            從邏輯反證到永恆凱歌：<br class="sm:hidden">保祿如何論證「死者復活」？
+        </h2>
+        <p class="text-muted max-w-2xl mx-auto text-sm sm:text-base leading-relaxed mb-6">
+            面對格林多教會中「人死後不會復活」的質疑，聖保祿宗徒展開了一場結構嚴密的辯證。透過下方的四個互動模組，一起走進這段充滿神學深度與生命溫度的經文。
+        </p>
+        
+        <!-- 總覽流程路徑圖 -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto text-left">
+            <a href="#sec-domino" class="p-3.5 rounded-2xl bg-warmwhite border border-sand hover:border-terracotta transition shadow-sm group">
+                <div class="text-xs font-bold text-terracotta mb-1">STEP 01 • 15:12–19</div>
+                <div class="font-serif font-bold text-charcoal group-hover:text-terracotta transition">骨牌反證法</div>
+                <div class="text-xs text-muted mt-1">若無復活，信仰全盤皆空</div>
+            </a>
+            <a href="#sec-anchor" class="p-3.5 rounded-2xl bg-warmwhite border border-sand hover:border-gold transition shadow-sm group">
+                <div class="text-xs font-bold text-gold mb-1">STEP 02 • 15:20–34</div>
+                <div class="font-serif font-bold text-charcoal group-hover:text-gold transition">初果與實踐見證</div>
+                <div class="text-xs text-muted mt-1">亞當與基督的歷史轉折</div>
+            </a>
+            <a href="#sec-contrast" class="p-3.5 rounded-2xl bg-warmwhite border border-sand hover:border-olive transition shadow-sm group">
+                <div class="text-xs font-bold text-olive mb-1">STEP 03 • 15:35–53</div>
+                <div class="font-serif font-bold text-charcoal group-hover:text-olive transition">種籽與七重對照</div>
+                <div class="text-xs text-muted mt-1">必朽肉身轉化為屬神身體</div>
+            </a>
+            <a href="#sec-triumph" class="p-3.5 rounded-2xl bg-warmwhite border border-sand hover:border-charcoal transition shadow-sm group">
+                <div class="text-xs font-bold text-charcoal mb-1">STEP 04 • 15:54–58</div>
+                <div class="font-serif font-bold text-charcoal">勝利凱歌與落地</div>
+                <div class="text-xs text-muted mt-1">在主內辛勞決不會落空</div>
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4 space-y-16 pb-20">
+
+        <!-- ========================================================= -->
+        <!-- 區塊一：邏輯骨牌模擬器 (格前 15:12-19) -->
+        <!-- ========================================================= -->
+        <section id="sec-domino" class="scroll-mt-20 bg-warmwhite rounded-3xl p-6 sm:p-8 border border-sand shadow-sm">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 border-b border-sand pb-5">
+                <div>
+                    <span class="text-xs font-bold tracking-wider uppercase text-terracotta bg-terracotta/10 px-3 py-1 rounded-full">模組一｜格前 15:12–19</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-2">邏輯骨牌模擬器：如果沒有復活會怎樣？</h3>
+                    <p class="text-sm text-muted mt-1">保祿採用「反證法」，指出否定死者復活將引發一連串信仰崩塌的骨牌效應。</p>
+                </div>
+                <div class="flex gap-2 shrink-0">
+                    <button id="btn-trigger-domino" onclick="triggerDominoes()" class="px-5 py-2.5 rounded-xl bg-terracotta hover:bg-terracotta/90 text-white font-medium text-sm shadow-sm transition flex items-center gap-2 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        推倒第一張骨牌
+                    </button>
+                    <button onclick="resetDominoes()" class="px-4 py-2.5 rounded-xl bg-sand hover:bg-sand/80 text-charcoal font-medium text-sm transition cursor-pointer">
+                        重新立起
+                    </button>
+                </div>
+            </div>
+
+            <!-- 骨牌排列區 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-6" id="domino-container">
+                <!-- 骨牌 1 -->
+                <div id="domino-0" onclick="triggerDominoes()" class="domino-card domino-trigger cursor-pointer p-4 rounded-2xl bg-parchment border-2 border-terracotta flex flex-col justify-between min-h-[175px]">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-bold px-2 py-0.5 rounded bg-terracotta text-white">前提假設</span>
+                            <span class="text-xs text-muted font-mono">15:12</span>
+                        </div>
+                        <h4 class="font-serif font-bold text-base text-terracotta mb-1">死人沒有復活</h4>
+                        <p class="text-xs text-charcoal/80 leading-relaxed">格林多人中有人說：「死人沒有復活這回事。」（點擊推倒此牌）</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-sand/80 text-[11px] text-terracotta font-medium flex items-center justify-between">
+                        <span>點擊觸發連鎖反應</span>
+                        <span>→</span>
+                    </div>
+                </div>
+
+                <!-- 骨牌 2 -->
+                <div id="domino-1" class="domino-card p-4 rounded-2xl bg-parchment border border-sand flex flex-col justify-between min-h-[175px] opacity-85">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-bold px-2 py-0.5 rounded bg-sand text-charcoal">後果 01</span>
+                            <span class="text-xs text-muted font-mono">15:13, 16</span>
+                        </div>
+                        <h4 class="font-serif font-bold text-base text-charcoal mb-1">基督也沒有復活</h4>
+                        <p class="text-xs text-muted leading-relaxed">「假如死人不會復活，基督也就沒有復活。」</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-sand/80 text-[11px] text-muted">
+                        核心基石動搖
+                    </div>
+                </div>
+
+                <!-- 骨牌 3 -->
+                <div id="domino-2" class="domino-card p-4 rounded-2xl bg-parchment border border-sand flex flex-col justify-between min-h-[175px] opacity-85">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-bold px-2 py-0.5 rounded bg-sand text-charcoal">後果 02</span>
+                            <span class="text-xs text-muted font-mono">15:14–15</span>
+                        </div>
+                        <h4 class="font-serif font-bold text-base text-charcoal mb-1">宣講與信德皆空</h4>
+                        <p class="text-xs text-muted leading-relaxed">「我們的宣講便是空的，你們的信仰也是空的。」宗徒更成了假見證人。</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-sand/80 text-[11px] text-muted">
+                        福音失去真實性
+                    </div>
+                </div>
+
+                <!-- 骨牌 4 -->
+                <div id="domino-3" class="domino-card p-4 rounded-2xl bg-parchment border border-sand flex flex-col justify-between min-h-[175px] opacity-85">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-bold px-2 py-0.5 rounded bg-sand text-charcoal">後果 03</span>
+                            <span class="text-xs text-muted font-mono">15:17–18</span>
+                        </div>
+                        <h4 class="font-serif font-bold text-base text-charcoal mb-1">仍在罪中、亡者滅亡</h4>
+                        <p class="text-xs text-muted leading-relaxed">「你們仍在你們的罪惡中。那麼，在基督內安眠的人，也就喪亡了。」</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-sand/80 text-[11px] text-muted">
+                        救贖與永生落空
+                    </div>
+                </div>
+
+                <!-- 骨牌 5 -->
+                <div id="domino-4" class="domino-card p-4 rounded-2xl bg-parchment border border-sand flex flex-col justify-between min-h-[175px] opacity-85">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-bold px-2 py-0.5 rounded bg-sand text-charcoal">終極結論</span>
+                            <span class="text-xs text-muted font-mono">15:19</span>
+                        </div>
+                        <h4 class="font-serif font-bold text-base text-charcoal mb-1">眾人中最可憐的</h4>
+                        <p class="text-xs text-muted leading-relaxed">「如果我們只在今生寄望於基督，我們就是眾人中最可憐的了。」</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-sand/80 text-[11px] text-muted">
+                        信仰失去終極意義
+                    </div>
+                </div>
+            </div>
+
+            <!-- 轉折宣告橫幅 (骨牌全倒後亮起) -->
+            <div id="domino-reversal" class="p-5 rounded-2xl bg-olivelight border border-olive/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 transition-all duration-500">
+                <div class="flex items-start gap-3">
+                    <span class="text-2xl">🌾</span>
+                    <div>
+                        <div class="text-xs font-bold text-olive uppercase tracking-wider">保祿的關鍵轉折（格前 15:20）</div>
+                        <p class="font-serif font-bold text-base sm:text-lg text-charcoal mt-0.5">
+                            「但是，基督從死者中實在復活了，做了死者中初熟的果子。」
+                        </p>
+                        <p class="text-xs sm:text-sm text-muted mt-1">
+                            因為基督已經復活，上述的崩塌骨牌全部不成立！信仰不僅不是空的，更有了歷史的真實保證。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 區塊二：歷史錨點與初果 (格前 15:20-34) -->
+        <!-- ========================================================= -->
+        <section id="sec-anchor" class="scroll-mt-20 bg-warmwhite rounded-3xl p-6 sm:p-8 border border-sand shadow-sm">
+            <div class="mb-6 border-b border-sand pb-5">
+                <span class="text-xs font-bold tracking-wider uppercase text-gold bg-goldlight px-3 py-1 rounded-full">模組二｜格前 15:20–34</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-2">歷史錨點與「初果」：人類命運的兩大代表</h3>
+                <p class="text-sm text-muted mt-1">在猶太傳統中，「初果」（出 23:19；申 26:2）是收成時最早成熟並獻給天主的第一把麥穗，預示整片田地都即將豐收。</p>
+            </div>
+
+            <!-- 亞當 vs 基督 對比卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <!-- 亞當卡片 -->
+                <div class="p-6 rounded-2xl bg-parchment border border-sand relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-charcoal/10 text-charcoal text-xs font-bold">舊人類的起點 • 15:21–22, 45</span>
+                        <span class="text-2xl" aria-hidden="true">🍂</span>
+                    </div>
+                    <h4 class="font-serif text-2xl font-bold text-charcoal mb-2">第一個亞當</h4>
+                    <p class="text-sm text-muted mb-4">「因為死亡既因一人而來……在亞當內，眾人都死了。」</p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/90">
+                        <li class="flex items-start gap-2">
+                            <span class="text-terracotta font-bold">•</span>
+                            <span><strong>起源本質：</strong>出於泥土，屬於血氣的「生活的人靈」（15:45, 47）。</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-terracotta font-bold">•</span>
+                            <span><strong>帶來的結果：</strong>罪惡與死亡進入人類歷史，受制於必朽壞的命運。</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-terracotta font-bold">•</span>
+                            <span><strong>生命肖像：</strong>我們在今生都帶著這屬土的肖像。</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 基督卡片 -->
+                <div class="p-6 rounded-2xl bg-goldlight/60 border-2 border-gold/40 relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-gold text-white text-xs font-bold">新人類的初果 • 15:20–23, 45</span>
+                        <span class="text-2xl" aria-hidden="true">☀️</span>
+                    </div>
+                    <h4 class="font-serif text-2xl font-bold text-charcoal mb-2">最後的亞當：基督</h4>
+                    <p class="text-sm text-charcoal/80 mb-4">「死人復活也因一人而來……在基督內，眾人都要復活。」</p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/90">
+                        <li class="flex items-start gap-2">
+                            <span class="text-gold font-bold">•</span>
+                            <span><strong>起源本質：</strong>出於上天，成為「賜生命的聖神」（15:45, 47）。</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-gold font-bold">•</span>
+                            <span><strong>帶來的結果：</strong>作為「初熟之果」，保證所有屬於祂的人也必依次復活。</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-gold font-bold">•</span>
+                            <span><strong>終極秩序：</strong>基督制伏一切仇敵，最後連「死亡」也被毀滅（15:25–26）。</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 信仰實踐的兩個反證 (15:29-32) -->
+            <div class="bg-parchment rounded-2xl p-5 border border-sand">
+                <h4 class="font-serif font-bold text-base text-charcoal mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-gold"></span>
+                    保祿補充的生活實踐反證（格前 15:29–32）
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <div class="p-4 rounded-xl bg-warmwhite border border-sand">
+                        <div class="font-bold text-charcoal mb-1">1. 「代死人受洗」的現象（15:29）</div>
+                        <p class="text-muted text-xs leading-relaxed">
+                            當時有人替尚未受洗便已離世的親友領洗。保祿藉此反問：如果死人根本不會復活，那替死人受洗有什麼意義呢？這證明他們在行動上其實預設了復活。
+                        </p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-warmwhite border border-sand">
+                        <div class="font-bold text-charcoal mb-1">2. 宗徒天天冒死傳福音（15:30–32）</div>
+                        <p class="text-muted text-xs leading-relaxed">
+                            保祿在厄弗所如同與猛獸搏鬥般受苦。若死人不會復活，不如及時行樂（「我們吃喝罷，因為明天就要死了」）；唯有復活是真實的，為福音受苦才有永恆價值。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 區塊三：復活身體七重對照互動翻牌器 (格前 15:35-54) -->
+        <!-- ========================================================= -->
+        <section id="sec-contrast" class="scroll-mt-20 bg-warmwhite rounded-3xl p-6 sm:p-8 border border-sand shadow-sm">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 border-b border-sand pb-5">
+                <div>
+                    <span class="text-xs font-bold tracking-wider uppercase text-olive bg-olivelight px-3 py-1 rounded-full">模組三｜格前 15:35–54</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-2">復活身體七重對照互動翻牌器</h3>
+                    <p class="text-sm text-muted mt-1">就像麥粒埋在土裡死去後長出全新的麥穗（15:36–38），點擊下方卡片，看見「現在的肉身」如何轉化為「復活的身體」。</p>
+                </div>
+                <div class="flex gap-2 shrink-0">
+                    <button onclick="flipAllCards(true)" class="px-4 py-2 rounded-xl bg-olive hover:bg-olive/90 text-white font-medium text-xs sm:text-sm transition cursor-pointer">
+                        全部翻轉至「復活身體」
+                    </button>
+                    <button onclick="flipAllCards(false)" class="px-4 py-2 rounded-xl bg-sand hover:bg-sand/80 text-charcoal font-medium text-xs sm:text-sm transition cursor-pointer">
+                        全部翻回「現在肉身」
+                    </button>
+                </div>
+            </div>
+
+            <!-- 七張翻牌網格 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" id="contrast-cards-grid">
+                <!-- 由 JS 動態生成七張精緻翻牌 -->
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 區塊四：總結凱歌與生活應用 (格前 15:54-58) -->
+        <!-- ========================================================= -->
+        <section id="sec-triumph" class="scroll-mt-20 bg-warmwhite rounded-3xl p-6 sm:p-8 border border-sand shadow-sm">
+            <div class="mb-6 border-b border-sand pb-5">
+                <span class="text-xs font-bold tracking-wider uppercase text-charcoal bg-sand px-3 py-1 rounded-full">模組四｜格前 15:54–58</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-2">勝利凱歌與當下行動：在主內辛勞決不落空</h3>
+                <p class="text-sm text-muted mt-1">保祿以激昂的詩歌宣告死亡已被吞滅，最後將宇宙級的終極盼望，精準落地到我們每一天的日常忠信。</p>
+            </div>
+
+            <!-- 凱歌金句卡片 -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-charcoal to-[#3E3A37] text-warmwhite mb-8 shadow-md relative overflow-hidden">
+                <div class="max-w-3xl mx-auto text-center space-y-4">
+                    <div class="text-xs tracking-widest text-gold uppercase font-bold">勝利的宣告 • 格前 15:54–57</div>
+                    <blockquote class="font-serif text-xl sm:text-2xl md:text-3xl font-bold leading-relaxed text-parchment">
+                        「『死亡被勝利吞滅了。』<br>
+                        死亡！你的勝利在那裡？死亡！你的刺在那裡？」
+                    </blockquote>
+                    <p class="text-xs sm:text-sm text-sand/80 max-w-xl mx-auto leading-relaxed">
+                        死亡的刺就是罪過，罪過的權勢就是法律。感謝天主，祂藉著我們的主耶穌基督，賜給了我們勝利！
+                    </p>
+                    <div class="pt-4 border-t border-white/15">
+                        <div class="inline-block px-4 py-2 rounded-xl bg-gold/20 border border-gold/40 text-goldlight font-serif text-sm sm:text-base">
+                            「所以，我親愛的弟兄，你們要堅定不移，在主的工程上該時常發憤勉力，因為你們知道，你們的勤勞在主內決不會落空。」（格前 15:58）
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 互動默想與讀經班分享筆記區 -->
+            <div class="bg-parchment rounded-2xl p-6 border border-sand">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                    <div>
+                        <h4 class="font-serif font-bold text-lg text-charcoal">個人默想與讀經分享筆記</h4>
+                        <p class="text-xs text-muted">可在此寫下你的反思（內容會自動保存在你的瀏覽器中，亦可一鍵複製分享給小組）。</p>
+                    </div>
+                    <span id="save-status" class="text-xs text-olive font-medium opacity-0 transition-opacity duration-300">✓ 已自動儲存筆記</span>
+                </div>
+
+                <!-- 默想引導問題選擇器 -->
+                <div class="flex flex-wrap gap-2 mb-3">
+                    <button onclick="insertPrompt('【種籽與放下】在我的生活中，有什麼需要像麥粒一樣先『放下／割捨』，才能長出新的生命果實？\n答：')" class="text-xs px-3 py-1.5 rounded-lg bg-warmwhite hover:bg-goldlight border border-sand text-charcoal transition cursor-pointer">
+                        + 題目一：種籽與放下
+                    </button>
+                    <button onclick="insertPrompt('【七重對照共鳴】七組對照中，哪一組（例如：軟弱→強健、可朽壞→不可朽壞）最安慰現在的我？\n答：')" class="text-xs px-3 py-1.5 rounded-lg bg-warmwhite hover:bg-goldlight border border-sand text-charcoal transition cursor-pointer">
+                        + 題目二：七重對照共鳴
+                    </button>
+                    <button onclick="insertPrompt('【辛勞不落空】想到『勤勞在主內決不會落空』，我在家庭、工作或服事上的哪份堅持重新獲得力量？\n答：')" class="text-xs px-3 py-1.5 rounded-lg bg-warmwhite hover:bg-goldlight border border-sand text-charcoal transition cursor-pointer">
+                        + 題目三：辛勞不落空
+                    </button>
+                </div>
+
+                <textarea id="reflection-note" rows="5" placeholder="點擊上方引導題目，或直接在此輸入你的讀經心得與祈禱..." class="w-full p-4 rounded-xl bg-warmwhite border border-sand focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none text-sm text-charcoal leading-relaxed resize-y"></textarea>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 mt-4">
+                    <button onclick="clearNote()" class="text-xs text-muted hover:text-terracotta transition cursor-pointer">
+                        清空筆記
+                    </button>
+                    <div class="flex items-center gap-2">
+                        <button onclick="copyNote()" class="px-4 py-2 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs sm:text-sm font-medium transition flex items-center gap-1.5 cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
+                            複製心得分享
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="border-t border-sand bg-warmwhite py-8 text-center text-xs text-muted px-4">
+        <p class="font-serif text-charcoal font-medium mb-1">《格林多前書》15:12–58 互動式讀經圖解</p>
+        <p>經文參照：天主教思高聖經學會譯本｜專為讀經班導讀、小組分享與個人靈修設計</p>
+    </footer>
+
+    <!-- 自訂提示訊息框 (替代 alert) -->
+    <div id="toast-msg" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-charcoal text-white text-sm shadow-lg opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+        <span id="toast-text">提示訊息</span>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. 邏輯骨牌模擬器控制邏輯
+        // ==========================================
+        let dominoTimers = [];
+
+        function triggerDominoes() {
+            resetDominoes(false);
+            const total = 5;
+            for (let i = 0; i < total; i++) {
+                const timer = setTimeout(() => {
+                    const card = document.getElementById(`domino-${i}`);
+                    if (card) {
+                        card.classList.remove('opacity-85', 'domino-trigger');
+                        card.classList.add('domino-fallen');
+                    }
+                    if (i === total - 1) {
+                        showToast('骨牌全數倒下！若無復活，信仰根基將全盤崩塌。');
+                    }
+                }, i * 320);
+                dominoTimers.push(timer);
+            }
+        }
+
+        function resetDominoes(notify = true) {
+            dominoTimers.forEach(t => clearTimeout(t));
+            dominoTimers = [];
+            for (let i = 0; i < 5; i++) {
+                const card = document.getElementById(`domino-${i}`);
+                if (card) {
+                    card.classList.remove('domino-fallen');
+                    if (i === 0) {
+                        card.classList.add('domino-trigger');
+                    } else {
+                        card.classList.add('opacity-85');
+                    }
+                }
+            }
+            if (notify) {
+                showToast('骨牌已重新立起');
+            }
+        }
+
+        // ==========================================
+        // 2. 七重對照翻牌資料與渲染邏輯
+        // ==========================================
+        const contrastData = [
+            {
+                num: '01',
+                verse: '格前 15:42',
+                beforeTitle: '可朽壞的',
+                beforeDesc: '播種的是可朽壞的——會衰老、腐朽、受時間侵蝕而敗壞。',
+                afterTitle: '不可朽壞的',
+                afterDesc: '復活起來的是不可朽壞的——永不衰殘、不再受腐朽轄制。'
+            },
+            {
+                num: '02',
+                verse: '格前 15:43a',
+                beforeTitle: '恥辱的',
+                beforeDesc: '播種的是恥辱的——卑微、受限、帶著罪過與軟弱的印記。',
+                afterTitle: '光榮的',
+                afterDesc: '復活起來的是光榮的——充滿天主的光輝與尊威，如星辰發光。'
+            },
+            {
+                num: '03',
+                verse: '格前 15:43b',
+                beforeTitle: '軟弱的',
+                beforeDesc: '播種的是軟弱的——容易疲憊、生病、在苦難與死亡前無能為力。',
+                afterTitle: '強健的',
+                afterDesc: '復活起來的是強健的——充滿天主大能，不再受病痛與無力感綑綁。'
+            },
+            {
+                num: '04',
+                verse: '格前 15:44',
+                beforeTitle: '屬生靈的身體',
+                beforeDesc: '播種的是屬生靈的身體——受自然血氣與世俗生理需求支配。',
+                afterTitle: '屬神的身體',
+                afterDesc: '復活起來的是屬神的身體——完全由聖神充滿、引導與賜予生命。'
+            },
+            {
+                num: '05',
+                verse: '格前 15:47–49',
+                beforeTitle: '屬泥土的肖像',
+                beforeDesc: '第一個人出於地，屬於泥土——我們曾帶了那屬土者的肖像。',
+                afterTitle: '屬天的肖像',
+                afterDesc: '第二個人出於天——我們也必要帶那屬天者（基督）的肖像。'
+            },
+            {
+                num: '06',
+                verse: '格前 15:50, 53a',
+                beforeTitle: '必朽壞的',
+                beforeDesc: '血肉不能承受天主的國，必朽壞的也不能承受不朽壞的。',
+                afterTitle: '穿上不朽壞的',
+                afterDesc: '這可朽壞的，必須穿上不可朽壞的——本質獲得徹底的更新。'
+            },
+            {
+                num: '07',
+                verse: '格前 15:53b–54',
+                beforeTitle: '必死的',
+                beforeDesc: '這可死的肉身，受制於死亡的毒刺與終點。',
+                afterTitle: '穿上不死的',
+                afterDesc: '這可死的，必須穿上不可死的——死亡被勝利徹底吞滅！'
+            }
+        ];
+
+        function renderContrastCards() {
+            const grid = document.getElementById('contrast-cards-grid');
+            grid.innerHTML = contrastData.map((item, idx) => `
+                <div id="flip-card-${idx}" onclick="toggleFlip(${idx})" class="flip-card perspective-1000 h-56 cursor-pointer select-none group">
+                    <div class="flip-card-inner">
+                        <!-- 正面：現在的肉身 -->
+                        <div class="flip-card-front p-5 bg-parchment border border-sand group-hover:border-terracotta/50 flex flex-col justify-between shadow-sm">
+                            <div>
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-sand text-charcoal">對照 ${item.num} • 現在肉身</span>
+                                    <span class="text-xs font-mono text-muted">${item.verse}</span>
+                                </div>
+                                <h4 class="font-serif text-xl font-bold text-charcoal mt-2 mb-2">${item.beforeTitle}</h4>
+                                <p class="text-xs text-muted leading-relaxed">${item.beforeDesc}</p>
+                            </div>
+                            <div class="pt-2 border-t border-sand flex items-center justify-between text-xs text-terracotta font-medium">
+                                <span>點擊翻轉看復活轉化</span>
+                                <span>↻</span>
+                            </div>
+                        </div>
+
+                        <!-- 背面：復活的身體 -->
+                        <div class="flip-card-back p-5 bg-olivelight border-2 border-olive flex flex-col justify-between shadow-md">
+                            <div>
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-olive text-white">對照 ${item.num} • 復活身體</span>
+                                    <span class="text-xs font-mono text-olive font-bold">${item.verse}</span>
+                                </div>
+                                <h4 class="font-serif text-xl font-bold text-olive mt-2 mb-2">${item.afterTitle}</h4>
+                                <p class="text-xs text-charcoal/90 leading-relaxed">${item.afterDesc}</p>
+                            </div>
+                            <div class="pt-2 border-t border-olive/20 flex items-center justify-between text-xs text-olive font-medium">
+                                <span>點擊翻回正面</span>
+                                <span>↺</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleFlip(idx) {
+            const card = document.getElementById(`flip-card-${idx}`);
+            if (card) {
+                card.classList.toggle('flipped');
+            }
+        }
+
+        function flipAllCards(toFlipped) {
+            contrastData.forEach((_, idx) => {
+                const card = document.getElementById(`flip-card-${idx}`);
+                if (card) {
+                    if (toFlipped) {
+                        card.classList.add('flipped');
+                    } else {
+                        card.classList.remove('flipped');
+                    }
+                }
+            });
+            showToast(toFlipped ? '已全部翻轉至「復活的身體」' : '已全部翻回「現在的肉身」');
+        }
+
+        // ==========================================
+        // 3. 默想筆記與自動儲存功能
+        // ==========================================
+        const STORAGE_KEY = 'corinthians_15_reflection_note';
+        const noteArea = document.getElementById('reflection-note');
+        const saveStatus = document.getElementById('save-status');
+
+        // 載入已儲存筆記
+        window.addEventListener('DOMContentLoaded', () => {
+            renderContrastCards();
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                noteArea.value = saved;
+            }
+        });
+
+        // 自動儲存
+        let saveTimeout;
+        noteArea.addEventListener('input', () => {
+            localStorage.setItem(STORAGE_KEY, noteArea.value);
+            saveStatus.classList.remove('opacity-0');
+            clearTimeout(saveTimeout);
+            saveTimeout = setTimeout(() => {
+                saveStatus.classList.add('opacity-0');
+            }, 2000);
+        });
+
+        function insertPrompt(text) {
+            const current = noteArea.value.trim();
+            noteArea.value = current ? `${current}\n\n${text}` : text;
+            noteArea.focus();
+            localStorage.setItem(STORAGE_KEY, noteArea.value);
+            saveStatus.classList.remove('opacity-0');
+        }
+
+        function clearNote() {
+            if (!noteArea.value.trim()) return;
+            noteArea.value = '';
+            localStorage.removeItem(STORAGE_KEY);
+            showToast('筆記已清空');
+        }
+
+        function copyNote() {
+            const content = noteArea.value.trim();
+            if (!content) {
+                showToast('請先輸入默想內容再複製喔！');
+                return;
+            }
+            const shareText = `📖 《格林多前書》15:12–58 讀經默想筆記\n\n${content}`;
+            
+            // 使用相容 iFrame 的複製方式
+            const tempInput = document.createElement('textarea');
+            tempInput.value = shareText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('✓ 已複製心得，可直接貼上分享至讀經群組！');
+            } catch (err) {
+                showToast('複製失敗，請手動選取文字複製');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // ==========================================
+        // 4. 通用 Toast 提示工具
+        // ==========================================
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast-msg');
+            const toastText = document.getElementById('toast-text');
+            toastText.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 2600);
+        }
+    </script>
+</body>
+</html>
