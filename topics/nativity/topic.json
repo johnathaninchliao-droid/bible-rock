@@ -1,0 +1,58 @@
+{
+  "id": "nativity",
+  "title": "耶穌誕生",
+  "subtitle": "路加與瑪竇串珠：白冷馬槽、裹布嬰孩、牧人夜間、天使報喜訊",
+  "status": "review",
+  "scene": "agents/pudding/nativity-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/nativity-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 2:1-20",
+      "note": "凱撒奧古斯都下令登記，若瑟瑪利亞上白冷；嬰孩生下裹布躺馬槽，因客棧無地方；天使向野地牧人報大喜訊，牧人趕去看見",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_2_.html"
+    },
+    {
+      "ref": "瑪竇福音 1:18-25",
+      "note": "瑪利亞因聖神懷孕，若瑟夢中得天使指示不要怕娶她，子名耶穌、稱厄瑪奴耳；若瑟照天使吩咐做了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "米該亞 5:1 白冷出掌權者",
+      "type": "經文",
+      "note": "米5:1 厄弗辣大白冷雖小，將有一位統治以色列者從你那裡出來；瑪2:6 引用"
+    },
+    {
+      "title": "依撒意亞 9:5-6 嬰孩誕生",
+      "type": "經文",
+      "note": "依9 有一嬰孩為我們誕生了，肩上擔負王權，稱為和平之王"
+    },
+    {
+      "title": "路加獨有牧人、瑪竇獨有若瑟夢",
+      "type": "經文",
+      "note": "路2 牧人與天使歌詠、瑪1 若瑟夢中指示，各卷獨有細節不混寫"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪利亞",
+    "若瑟",
+    "牧人"
+  ],
+  "places": [
+    "白冷",
+    "納匝肋"
+  ],
+  "themes": [
+    "誕生",
+    "馬槽",
+    "厄瑪奴耳",
+    "大喜訊"
+  ]
+}

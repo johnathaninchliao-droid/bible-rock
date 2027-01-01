@@ -1,0 +1,52 @@
+{
+  "id": "annunciation",
+  "title": "天使報喜",
+  "subtitle": "路加福音串珠：納匝肋、加俾額爾、滿被聖寵者、願照你的話成就",
+  "status": "review",
+  "scene": "agents/pudding/annunciation-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/annunciation-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 1:26-38",
+      "note": "加俾額爾奉差往納匝肋，瑪利亞已許配若瑟；天使稱她滿被聖寵，預告懷孕生子名叫耶穌，瑪利亞答願照你的話成就於我",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 7:14 貞女懷孕",
+      "type": "經文",
+      "note": "依7:14 看，貞女要懷孕生子，給他起名叫厄瑪奴耳；瑪1:23 引用此言"
+    },
+    {
+      "title": "創世紀 18 天使訪亞巴郎",
+      "type": "推論",
+      "note": "推論：創18 三位訪客預告撒辣生子，與報喜同為天使預告誕生，串連屬解經推論，非經文原話"
+    },
+    {
+      "title": "路加 1:39-56 瑪利亞訪依撒伯爾",
+      "type": "經文",
+      "note": "報喜後瑪利亞急往山區，依撒伯爾稱她為吾主的母親，瑪利亞唱讚主曲"
+    }
+  ],
+  "people": [
+    "瑪利亞",
+    "加俾額爾",
+    "若瑟"
+  ],
+  "places": [
+    "納匝肋",
+    "加里肋亞"
+  ],
+  "themes": [
+    "報喜",
+    "滿被聖寵",
+    "厄瑪奴耳",
+    "順服"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "magi-flight",
+  "title": "賢士來朝與逃往埃及",
+  "subtitle": "瑪竇福音串珠：東方賢士、星、黃金乳香沒藥、夜間逃往埃及",
+  "status": "review",
+  "scene": "agents/pudding/magi-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/magi-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 2:1-23",
+      "note": "賢士從東方來耶路撒冷尋新生君王，星引到白冷屋內，俯伏朝拜獻禮，夢中受警告改道回去；若瑟夢中得指示夜間帶嬰孩母親逃往埃及，黑落德死後回納匝肋",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 60 萬民來就光",
+      "type": "經文",
+      "note": "依60:3 萬民要奔赴你的光明，眾王要投奔你升起的光輝；60:6 帶黃金乳香而來"
+    },
+    {
+      "title": "歐瑟亞 11:1 從埃及召回兒子",
+      "type": "經文",
+      "note": "歐11:1 我從埃及召回了我的兒子；瑪2:15 引用於逃往埃及"
+    },
+    {
+      "title": "耶肋米亞 31:15 辣黑耳哭子",
+      "type": "經文",
+      "note": "瑪2:18 引用，黑落德殺白冷嬰孩的哀哭"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪利亞",
+    "若瑟",
+    "賢士",
+    "黑落德"
+  ],
+  "places": [
+    "白冷",
+    "耶路撒冷",
+    "埃及",
+    "納匝肋"
+  ],
+  "themes": [
+    "賢士",
+    "星",
+    "獻禮",
+    "逃亡"
+  ]
+}

@@ -24,6 +24,12 @@
     "status": "review"
   },
   {
+    "id": "annunciation",
+    "title": "天使報喜",
+    "subtitle": "路加福音串珠：納匝肋、加俾額爾、滿被聖寵者、願照你的話成就",
+    "status": "review"
+  },
+  {
     "id": "calling-disciples",
     "title": "召叫門徒",
     "subtitle": "四福音串珠：來跟隨我，我要使你們成為漁人的漁夫",
@@ -126,6 +132,12 @@
     "status": "review"
   },
   {
+    "id": "nativity",
+    "title": "耶穌誕生",
+    "subtitle": "路加與瑪竇串珠：白冷馬槽、裹布嬰孩、牧人夜間、天使報喜訊",
+    "status": "review"
+  },
+  {
     "id": "john-god-is-love",
     "title": "若望一書：天主是愛",
     "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
@@ -219,6 +231,12 @@
     "id": "sower-parable",
     "title": "撒種比喻",
     "subtitle": "三福音串珠：路邊、石地、荊棘、好土四種心田",
+    "status": "review"
+  },
+  {
+    "id": "magi-flight",
+    "title": "賢士來朝與逃往埃及",
+    "subtitle": "瑪竇福音串珠：東方賢士、星、黃金乳香沒藥、夜間逃往埃及",
     "status": "review"
   },
   {
