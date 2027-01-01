@@ -1,0 +1,63 @@
+{
+  "id": "romans-israel",
+  "title": "羅馬書：以色列與揀選",
+  "subtitle": "保祿書信串珠：天主沒有廢棄他的百姓，野橄欖枝嫁接進來，以色列全體終將得救",
+  "status": "review",
+  "scene": "agents/pudding/israel-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/israel-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 9:1-29",
+      "note": "保祿為以色列憂傷；揀選出於天主的仁慈，雅各伯與厄撒烏在母胎中已分，陶匠有權柄對泥土",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_9_.html"
+    },
+    {
+      "ref": "羅馬書 10:1-21",
+      "note": "基督是法律的終向，使凡信的人成義；口裏承認、心裏相信就得救，信德出於聽道",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_10_.html"
+    },
+    {
+      "ref": "羅馬書 11:1-36",
+      "note": "天主沒有廢棄他的百姓；野橄欖枝嫁接進好橄欖樹，以色列全體終將得救，天主的恩賜永不收回",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_11_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 25:21-26 雅各伯與厄撒烏",
+      "type": "經文",
+      "note": "羅 9:10-13 直接引創 25：雙子未出生、未行善惡，揀選已定，「長的要服事幼的」"
+    },
+    {
+      "title": "依撒意亞 10:22-23 與 1:9 遺民",
+      "type": "經文",
+      "note": "羅 9:27-29 引依撒意亞：以色列子孫雖多如海沙，得救的只是遺民"
+    },
+    {
+      "title": "列王紀上 19:10-18 七千人",
+      "type": "經文",
+      "note": "羅 11:2-4 引厄里亞故事：天主為自己留下七千未向巴耳屈膝的人"
+    }
+  ],
+  "people": [
+    "保祿",
+    "雅各伯",
+    "厄撒烏",
+    "厄里亞"
+  ],
+  "places": [
+    "以色列",
+    "羅馬"
+  ],
+  "themes": [
+    "揀選",
+    "橄欖樹嫁接",
+    "遺民",
+    "天主的忠信"
+  ]
+}

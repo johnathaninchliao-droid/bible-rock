@@ -1,0 +1,54 @@
+{
+  "id": "romans-living-sacrifice",
+  "title": "羅馬書：活祭與更新",
+  "subtitle": "保祿書信串珠：獻上身體作活的聖潔祭品，心意更新，一身多肢彼此相屬",
+  "status": "review",
+  "scene": "agents/pudding/livingsacrifice-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/livingsacrifice-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 12:1-8",
+      "note": "獻上身體作活的、聖潔的、悅樂天主的祭品；心意更新而變化，一身多肢恩賜各異",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_12_.html"
+    },
+    {
+      "ref": "羅馬書 12:9-21",
+      "note": "愛不可虛偽，惡要厭惡善要持守；祝福迫害你們的人，以善勝惡",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 1 全燔祭",
+      "type": "推論",
+      "note": "推論：羅 12:1「活的祭品」對照肋 1 祭壇上宰殺的全燔祭，保祿把獻祭轉為獻上自己，非經文原話"
+    },
+    {
+      "title": "格林多前書 12 一身多肢",
+      "type": "經文",
+      "note": "格前 12:12-27 與羅 12:4-5 同一身體比喻：肢體雖多，仍是一個身體"
+    },
+    {
+      "title": "申命紀 32:35 報復在我",
+      "type": "經文",
+      "note": "羅 12:19 引申 32:35：不要自己報仇，應讓天主的義怒來報"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "活祭",
+    "心意更新",
+    "一身多肢",
+    "以善勝惡"
+  ]
+}

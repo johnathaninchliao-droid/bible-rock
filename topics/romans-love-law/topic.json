@@ -1,0 +1,54 @@
+{
+  "id": "romans-love-law",
+  "title": "羅馬書：愛成全法律",
+  "subtitle": "保祿書信串珠：愛鄰人就滿全了法律，穿上主耶穌基督，醒悟時辰已到",
+  "status": "review",
+  "scene": "agents/pudding/lovelaw-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/lovelaw-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 13:1-7",
+      "note": "應服從在上的權柄，掌權者是天主的僕役；納稅、敬畏、尊敬各歸其所",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_13_.html"
+    },
+    {
+      "ref": "羅馬書 13:8-14",
+      "note": "愛鄰人就滿全了法律；黑夜已深白日將近，穿上主耶穌基督",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 19:18 愛人如己",
+      "type": "經文",
+      "note": "羅 13:9 引肋 19:18「應愛近人如你自己」，十誡諸誡都包含在這一句內"
+    },
+    {
+      "title": "出谷紀 20 十誡",
+      "type": "經文",
+      "note": "羅 13:9 列舉不可姦淫、不可殺人、不可偷盜、不可貪戀，引自出 20 十誡"
+    },
+    {
+      "title": "瑪竇福音 22:34-40 最大的誡命",
+      "type": "經文",
+      "note": "耶穌說愛天主與愛近人是全部法律和先知書的總綱，與羅 13:10 愛是法律的滿全相應"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "愛成全法律",
+    "愛鄰人",
+    "穿上基督",
+    "醒悟"
+  ]
+}
