@@ -1,0 +1,40 @@
+{
+  "id": "martha-mary",
+  "title": "耶穌與瑪爾大瑪利亞",
+  "subtitle": "路加獨有串珠：瑪利亞坐在主腳前、瑪爾大忙碌、只有一件是必要的",
+  "status": "review",
+  "scene": "agents/pudding/martha-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/martha-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 10:38-42",
+      "note": "路加獨有：耶穌進了一個村莊，有一個名叫瑪爾大的婦人接他到家中，她有一個妹妹名叫瑪利亞，在主的腳前坐下，聽他講話；瑪爾大為伺候的事忙碌，說主，你不關心我妹妹丟下我獨自伺候嗎，請叫她來幫助我；主回答瑪爾大，瑪爾大，你為許多事操心忙碌，其實需要的唯有一件，瑪利亞選擇了更好的一份，是不能從她奪去的",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_10_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 27 一件事我求上主",
+      "type": "推論",
+      "note": "推論：詠27:4有一件事我向上主請求，我要住在上主的殿裡，瞻仰上主的榮美；路10:42耶穌說需要的唯有一件，瑪利亞坐在腳前聆聽，屬主題推論對照，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪爾大",
+    "瑪利亞"
+  ],
+  "places": [
+    "伯達尼"
+  ],
+  "themes": [
+    "聆聽",
+    "更好的一份",
+    "忙碌"
+  ]
+}
