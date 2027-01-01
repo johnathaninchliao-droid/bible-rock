@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格林多前書 15–16 章｜小磐石搬入版</title>
+<style>
+body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.sub{color:#6b5636;line-height:1.6}
+.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+button{border:0;background:#c9973f;color:#171208;font-weight:700;border-radius:999px;padding:10px 18px;font-size:1rem;cursor:pointer;margin:4px}
+.dominoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.domino{background:#fff8ea;border:2px solid #c9973f;border-radius:14px;padding:16px;min-height:120px;transition:transform .5s,background .5s;transform-origin:bottom right}
+.domino.fall{transform:rotate(7deg);background:#fde8e8;border-color:#c0392b}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.flip{min-height:130px;border-radius:16px;padding:16px;background:#efe4cc;cursor:pointer;text-align:left;width:100%}
+.flip.back{background:#dff3df;border:2px solid #4a7c4a}
+details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+.nodes{display:flex;gap:10px;flex-wrap:wrap}.node{background:#efe4cc}
+.node.on{background:#1d2b4a;color:#f5ead6}
+input[type=range]{width:100%}footer{color:#8a7550;line-height:1.7;font-size:.92rem}
+</style></head><body><main>
+<h1>格林多前書 15–16 章</h1>
+<p class="sub">小磐石原三頁搬入新站：復活圖解、復活神學與群體實踐、保祿書信人物關係圖。工具照原手感重建。</p>
+
+<section class="card"><h2>邏輯骨牌模擬器</h2><div class="dominoes" id="dominoes"></div>
+<button id="push">推倒第一張骨牌</button><button id="reset">重新立起</button><p id="msg"></p></section>
+
+<section class="card"><h2>七重對照翻牌器</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+
+<section class="card"><h2>論證 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+
+<section class="card"><h2>Before / After 滑桿</h2>
+<input type="range" id="ba" min="0" max="100" value="50">
+<p id="baText">50/50 對照：亞當的有限生命 ↔ 穿上基督的榮耀</p></section>
+
+<section class="card"><h2>群體角色關係圖</h2><div class="nodes" id="nodes"></div><p id="nodeText"></p></section>
+
+<section class="card"><h2>群體實踐與檢核（16 章）</h2>
+<label><input type="checkbox" class="chk"> 募款連帶：每週第一日儲蓄（16:2）</label><br>
+<label><input type="checkbox" class="chk"> 差遣與接納：平安接待弟茂德（16:10-11）</label><br>
+<label><input type="checkbox" class="chk"> 敬重典範：史德法納一家（16:15-18）</label><br>
+<label><input type="checkbox" class="chk"> 一切事都應以愛而行（16:14）</label>
+<p id="prog">0 / 4 已完成</p><button id="draw">抽一題今日反思</button><p id="drawText"></p></section>
+
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈格林多前書〉第 15、16 章。原頁：自我練習架站之聖經小磐石。</footer>
+</main><script>
+const dominoData=[["前提","若基督沒有復活"],["後果 01","宣講便是空的（15:14）"],["後果 02","信仰也是空的（15:14）"],["後果 03","亡者也喪亡了（15:18）"],["終極結論","信仰根基全盤崩塌"]];
+const D=document.getElementById('dominoes');
+dominoData.forEach(([a,b])=>{const d=document.createElement('div');d.className='domino';d.innerHTML=`<b>${a}</b><br>${b}`;D.appendChild(d)});
+document.getElementById('push').onclick=()=>{[...D.children].forEach((d,i)=>setTimeout(()=>d.classList.add('fall'),i*350));
+setTimeout(()=>msg.textContent='骨牌全數倒下！若無復活，信仰根基將全盤崩塌。',1750)};
+document.getElementById('reset').onclick=()=>{[...D.children].forEach(d=>d.classList.remove('fall'));msg.textContent='骨牌已重新立起。'};
+
+const pairs=[["可朽壞的","不可朽壞的"],["恥辱的","光榮的"],["軟弱的","強健的"],["屬生靈的身體","屬神的身體"],["第一個亞當","最後的亞當：基督"],["屬土的","屬天的"],["死亡","勝利吞滅死亡"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b],i)=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=`對照 0${i+1}・現在肉身／${a}（點我翻面）`;
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?`對照 0${i+1}・復活身體／${b}`:`對照 0${i+1}・現在肉身／${a}（點我翻面）`};F.appendChild(btn)});
+document.getElementById('flipAll').onclick=()=>{[...F.children].forEach(b=>b.click())};
+
+const steps=["懷疑起點：有人說沒有死人復活（15:12）","骨牌反證：若無復活，信仰崩塌（15:14-19）","歷史初果：基督已復活，作亡者的初果（15:20）","轉化比喻：種子種下，復活榮耀（15:35-44）","勝利凱歌：死亡被勝利吞滅（15:54-57）","行動總結：堅定不移，多行主工（15:58）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+
+ba.oninput=()=>{const v=+ba.value;baText.textContent=v<40?'看現在：亞當的有限生命':v>60?'看復活後：穿上基督的榮耀':'50/50 對照：亞當的有限生命 ↔ 穿上基督的榮耀'};
+
+const nodesData=[["保祿","寫信者，募款與差遣的中心"],["耶路撒冷母會","募款回報的對象（16:3）"],["格林多教會","收信群體，平安接待弟茂德（16:10-11）"],["弟茂德","被差遣前往，勿使他畏懼（16:10）"],["史德法納一家","阿哈雅初果，服從敬重（16:15-18）"]];
+const N=document.getElementById('nodes');
+nodesData.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='node';btn.textContent=a;
+btn.onclick=()=>{[...N.children].forEach(x=>x.classList.remove('on'));btn.classList.add('on');nodeText.textContent=a+'：'+b};N.appendChild(btn)});
+
+document.querySelectorAll('.chk').forEach(c=>c.onchange=()=>{const n=[...document.querySelectorAll('.chk')].filter(x=>x.checked).length;prog.textContent=n+' / 4 已完成'});
+const draws=["奉獻習慣：我每週第一日為誰儲蓄？","四大奇恩：神健、神透、神速、神光，哪個最觸動我？","我接待弟茂德式的人嗎？","一切事以愛而行，今天具體一件是什麼？"];
+draw.onclick=()=>{drawText.textContent=draws[Math.floor(Math.random()*draws.length)]};
+</script></body></html>
