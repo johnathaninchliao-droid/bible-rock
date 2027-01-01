@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183153">
+  <title>聖經小磐石｜串珠圖解</title>
+  <link rel="stylesheet" href="./site/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">聖經小磐石｜串珠圖解</a>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">個人讀經筆記</p>
+      <h1 id="page-title">聖經小磐石｜串珠圖解</h1>
+      <p class="subtitle">信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站</p>
+      <p class="intro">以事件／主題串起經文、人物、地點與串珠線，陪讀者依思高譯名閱讀聖經。經文只摘短句並連回原章，解經與場景均會標明出處或想像性質。</p>
+    </section>
+
+    <section class="panel" aria-labelledby="topic-index-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">主題索引</p>
+          <h2 id="topic-index-title">所有主題</h2>
+        </div>
+      </div>
+      <div id="topic-index" class="topic-grid" aria-live="polite">
+        <p class="muted">正在載入主題索引…</p>
+      </div>
+    </section>
+
+    <section class="panel pilot-panel" aria-labelledby="pilot-title">
+      <p class="eyebrow">試點第一版</p>
+      <h2 id="pilot-title">五餅二魚</h2>
+      <p>以瑪竇、馬爾谷、路加、若望四福音的增餅記載做平行串珠。</p>
+      <a class="button" href="./site/topic.html?id=loaves-and-fishes">進入五餅二魚試點</a>
+    </section>
+
+    <section class="panel" aria-labelledby="search-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">站內搜尋</p>
+          <h2 id="search-title">搜尋主題、人物與地點</h2>
+        </div>
+      </div>
+      <form id="site-search" class="search-form" role="search">
+        <label class="sr-only" for="search-input">關鍵字</label>
+        <input id="search-input" name="q" type="search" autocomplete="off" placeholder="例如：耶穌、貝特賽達、生命之糧">
+        <button type="submit">搜尋</button>
+      </form>
+      <div id="search-results" class="search-results" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站</p>
+    <p>經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈卷名〉第 X 章</p>
+    <p>場景圖為示意圖</p>
+  </footer>
+
+  <script src="./site/app.js"></script>
+</body>
+</html>
