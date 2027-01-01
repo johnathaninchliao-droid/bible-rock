@@ -1,0 +1,55 @@
+{
+  "id": "greatest-commandment",
+  "title": "最大的誡命",
+  "subtitle": "兩福音串珠：全心愛天主、愛人如己、律法先知繫於此",
+  "status": "review",
+  "scene": "agents/pudding/commandment-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/commandment-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 22:34-40",
+      "note": "法利塞人試探問最大誡命；耶穌答全心全靈全意愛上主，次是愛人如己，全部律法和先知都繫於這兩條",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_22_.html"
+    },
+    {
+      "ref": "馬爾谷福音 12:28-34",
+      "note": "經師誠心發問；耶穌先說以色列聽著，上主是唯一；經師認同愛勝於全燔祭，耶穌說你離天主的國不遠",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "申命紀 6:4-5 聽著以色列",
+      "type": "經文",
+      "note": "谷12直接引用申6：上主我們的天主是唯一的上主，全心愛他"
+    },
+    {
+      "title": "肋未紀 19:18 愛人如己",
+      "type": "經文",
+      "note": "第二條出自肋19:18，應愛人如愛自己"
+    },
+    {
+      "title": "撒瑪黎雅人實踐愛人",
+      "type": "推論",
+      "note": "推論：路10善良的撒瑪黎雅人是愛人如己的實踐圖像，非本段原話"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "法利塞人",
+    "經師"
+  ],
+  "places": [
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "最大的誡命",
+    "愛天主",
+    "愛人如己"
+  ]
+}

@@ -382,5 +382,23 @@
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
     "status": "review"
+  },
+  {
+    "id": "greatest-commandment",
+    "title": "最大的誡命",
+    "subtitle": "兩福音串珠：全心愛天主、愛人如己、律法先知繫於此",
+    "status": "review"
+  },
+  {
+    "id": "widows-mite",
+    "title": "窮寡婦的兩個小錢",
+    "subtitle": "兩福音串珠：奉獻箱前、兩個小錢、把所有生活費都投上",
+    "status": "review"
+  },
+  {
+    "id": "olivet-discourse",
+    "title": "末世言論",
+    "subtitle": "三福音串珠：聖殿無一石留、災難徵兆、人子乘雲、警醒比喻",
+    "status": "review"
   }
 ]

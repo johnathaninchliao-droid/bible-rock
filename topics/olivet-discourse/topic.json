@@ -1,0 +1,63 @@
+{
+  "id": "olivet-discourse",
+  "title": "末世言論",
+  "subtitle": "三福音串珠：聖殿無一石留、災難徵兆、人子乘雲、警醒比喻",
+  "status": "review",
+  "scene": "agents/pudding/olivet-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/olivet-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 24",
+      "note": "門徒指聖殿建築，耶穌預言無一石留；災難、假基督、無花果樹比喻、人子來臨無人知時，警醒僕人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_24_.html"
+    },
+    {
+      "ref": "馬爾谷福音 13",
+      "note": "伯多祿雅各伯若望安德肋私下問何時；耶穌說謹慎、福音先傳萬民、無花果樹、警醒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_13_.html"
+    },
+    {
+      "ref": "路加福音 21:5-36",
+      "note": "有人談聖殿美石；耶穌說日子將到、耶路撒冷被圍、異民時期、人子乘雲、挺身抬頭救贖近了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_21_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "達尼爾 9 荒涼可憎",
+      "type": "經文",
+      "note": "瑪24:15、谷13:14引用達尼爾先知所說荒涼可憎者"
+    },
+    {
+      "title": "達尼爾 7 人子乘雲",
+      "type": "經文",
+      "note": "瑪24:30、谷13:26、路21:27人子乘雲而來串達7"
+    },
+    {
+      "title": "諾厄日子對照",
+      "type": "經文",
+      "note": "瑪24:37-39人子來臨如諾厄日子，經文自述"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "雅各伯",
+    "若望",
+    "安德肋"
+  ],
+  "places": [
+    "橄欖山",
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "末世",
+    "警醒",
+    "人子來臨"
+  ]
+}
