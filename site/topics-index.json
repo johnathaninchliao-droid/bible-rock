@@ -270,6 +270,12 @@
     "status": "review"
   },
   {
+    "id": "bethesda",
+    "title": "耶穌治癒貝特匝達癱子",
+    "subtitle": "若望獨有串珠：羊門旁五個廊子、三十八年病者、拿起你的床走吧、安息日爭論",
+    "status": "review"
+  },
+  {
     "id": "kingdom-preaching",
     "title": "耶穌宣講天國與悔改",
     "subtitle": "加里肋亞開端串珠：時期已滿、天國臨近、你們悔改信從福音",
@@ -369,6 +375,12 @@
     "id": "anxiety-riches",
     "title": "耶穌論財富與憂慮",
     "subtitle": "兩福音串珠：天上的寶藏、飛鳥百合、糊塗富翁、不要憂慮",
+    "status": "review"
+  },
+  {
+    "id": "choosing-twelve",
+    "title": "耶穌選立十二宗徒",
+    "subtitle": "馬爾谷路加串珠：山上徹夜祈禱、選立十二人、伯多祿居首、猶達斯依斯加略列末",
     "status": "review"
   },
   {
@@ -531,6 +543,12 @@
     "id": "pentecost",
     "title": "聖神降臨",
     "subtitle": "宗徒大事錄串珠：強風、火舌、各國語言、教會誕生",
+    "status": "review"
+  },
+  {
+    "id": "spirit-of-truth",
+    "title": "聖神真理之神",
+    "subtitle": "若望獨有串珠：離別贈言、護慰者來臨、真理之神引導進入一切真理、我已戰勝世界",
     "status": "review"
   },
   {
