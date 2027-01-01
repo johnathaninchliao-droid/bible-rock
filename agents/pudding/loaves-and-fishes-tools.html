@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五餅二魚｜互動式經文工具</title>
+<style>
+body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}h1{margin:.2em 0}.sub{color:#6b5636;line-height:1.6}
+.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+button{border:0;background:#c9973f;color:#171208;font-weight:700;border-radius:999px;padding:10px 18px;font-size:1rem;cursor:pointer;margin:4px}
+button.ghost{background:#efe4cc}.steps{display:flex;gap:6px;flex-wrap:wrap}.steps span{padding:6px 12px;border-radius:999px;background:#efe4cc}
+.steps span.on{background:#c9973f;font-weight:700}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:150px;border-radius:16px;padding:16px;background:#2e4a2a;color:#f5ead6;cursor:pointer;text-align:left;width:100%}
+.flip.back{background:#fff8ea;color:#2b1d0e;border:2px solid #c9973f}
+details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+input[type=range]{width:100%} .ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba div{border-radius:14px;padding:16px}.before{background:#e8dcc0}.after{background:#1d2b4a;color:#f5ead6}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}
+</style></head><body><main>
+<h1>五餅二魚｜互動式經文</h1>
+<p class="sub">照小磐石的工具手感：一步一步走、翻牌對照、摺疊串珠、滑桿對比。經文一律思高聖經，短句引用並連結原章。</p>
+
+<section class="card"><h2>一、故事 Stepper</h2>
+<div class="steps" id="steps"></div><p id="stepText" style="font-size:1.15rem;line-height:1.8"></p>
+<button id="prev" class="ghost">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+
+<section class="card"><h2>二、四福音翻牌對照</h2><p>點卡翻面，看各卷獨有細節，不混寫。</p>
+<div class="flipgrid" id="flips"></div><button id="flipAll" class="ghost">全部翻面／翻回</button></section>
+
+<section class="card"><h2>三、串珠摺疊</h2><div id="acc"></div></section>
+
+<section class="card"><h2>四、匱乏 → 豐盛滑桿</h2>
+<input type="range" id="baRange" min="0" max="100" value="50">
+<div class="ba"><div class="before" id="baBefore"><b>門徒眼中</b><br>五個餅、兩條魚、二百德納也不夠（谷 6:37；若 6:7）</div>
+<div class="after" id="baAfter"><b>耶穌手中</b><br>眾人吃飽，碎塊收滿十二筐（瑪 14:20）</div></div></section>
+
+<section class="card"><h2>五、默想抽籤</h2><p id="drawText">按下面抽一題。</p><button id="draw">抽一題</button></section>
+
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈瑪竇福音〉第 14 章等；完整串珠出處見探索器。</footer>
+</main>
+<script>
+const stepsData=[
+["退到荒野","若翰被殺後，耶穌退到荒野，群眾跟隨而來（瑪 14:13）。"],
+["動了憐憫","他看見群眾如無牧人的羊，開始教導他們（谷 6:34），治好病人（瑪 14:14）。"],
+["你們給他們吃吧","門徒說只有五餅二魚；若望記兒童帶著五個大麥餅和兩條魚（若 6:9）。"],
+["分組坐下","群眾一百人、五十人一組坐在青草地上（谷 6:40）。"],
+["祝福擘開","耶穌拿起餅，祝福、擘開，遞給門徒分給群眾（瑪 14:19）。"],
+["吃飽與十二筐","眾人吃飽，剩下的碎塊收滿十二筐（瑪 14:20）；眾人想立他為王，他獨自退去（若 6:15）。"]];
+let si=0;const S=document.getElementById('steps');
+stepsData.forEach((s,i)=>{const el=document.createElement('span');el.textContent=(i+1)+'. '+s[0];S.appendChild(el)});
+function showStep(){[...S.children].forEach((el,i)=>el.classList.toggle('on',i===si));
+document.getElementById('stepText').textContent=stepsData[si][1];
+document.getElementById('count').textContent=(si+1)+' / '+stepsData.length}
+document.getElementById('prev').onclick=()=>{si=Math.max(0,si-1);showStep()};
+document.getElementById('next').onclick=()=>{si=Math.min(stepsData.length-1,si+1);showStep()};showStep();
+
+const flipsData=[
+["瑪竇 14:13-21","若翰被殺後退到荒野；動憐憫治好病人；除了婦女和小孩外約五千人。"],
+["馬爾谷 6:35-44","群眾如無牧人的羊；先教導；二百德納；分組一百、五十。"],
+["路加 9:12-17","近貝特賽達；宣講天國；天將要黑；分組約五十。"],
+["若望 6:1-15","逾越節臨近；試探斐理伯；安德肋提兒童五大麥餅二魚；眾人要立王。"]];
+const F=document.getElementById('flips');
+flipsData.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.dataset.front=a;btn.dataset.back=b;btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?b:a+'（點我翻面）'};F.appendChild(btn)});
+document.getElementById('flipAll').onclick=()=>{[...F.children].forEach(btn=>btn.click())};
+
+const accData=[
+["平行記載（經文）","四福音同記五餅二魚、吃飽、十二筐；差異不混寫。"],
+["瑪納預像（引言註釋）","出谷紀 16 瑪納，董思高註釋指為聖體預象；若 6:31,49 生命之糧。"],
+["厄里叟增餅（董思高串珠）","列王紀下 4:42-44 二十餅餵百人且有剩餘，右欄串到若 6:13。"],
+["第二次增餅（經文）","瑪 15:32-39、谷 8:1-10：七餅、四千人、七籃子，與第一次分開。"],
+["聖體連繫（引言註釋）","增餅是若 6 聖體道理的準備，連到最後晚餐瑪 26、谷 14、路 22。"]];
+const A=document.getElementById('acc');
+accData.forEach(([a,b])=>{const d=document.createElement('details');d.innerHTML=`<summary>${a}</summary><p>${b}</p>`;A.appendChild(d)});
+
+const range=document.getElementById('baRange');
+range.oninput=()=>{const v=range.value;document.getElementById('baBefore').style.opacity=1-v/130;document.getElementById('baAfter').style.opacity=.35+v/150};
+
+const draws=["我手上那「五餅二魚」是什麼？我願意先交出來嗎？","群眾如無牧人的羊——我最近在哪裡需要被牧養？","十二筐剩餘：我經歷過哪一次「不夠卻有餘」？","若望說眾人要立王——我期待耶穌按我的方式做什麼？"];
+document.getElementById('draw').onclick=()=>{document.getElementById('drawText').textContent=draws[Math.floor(Math.random()*draws.length)]};
+</script></body></html>
