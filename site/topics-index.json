@@ -12,6 +12,12 @@
     "status": "review"
   },
   {
+    "id": "emmaus",
+    "title": "厄瑪烏路上",
+    "subtitle": "路加福音串珠：同行講解聖經、擘餅認出、心火熱",
+    "status": "review"
+  },
+  {
     "id": "calling-disciples",
     "title": "召叫門徒",
     "subtitle": "四福音串珠：來跟隨我，我要使你們成為漁人的漁夫",
@@ -24,6 +30,12 @@
     "status": "review"
   },
   {
+    "id": "peter-heals-lame",
+    "title": "伯多祿治癒瘸子",
+    "subtitle": "宗徒大事錄串珠：美門口、金銀我沒有、因耶穌的名行走",
+    "status": "review"
+  },
+  {
     "id": "lazarus",
     "title": "拉匝祿復活",
     "subtitle": "若望福音串珠：我是復活、墳墓口呼喚、拉匝祿出來罷",
@@ -33,6 +45,12 @@
     "id": "healing-paralytic",
     "title": "治癒癱子",
     "subtitle": "三福音串珠：赦罪權柄、起來行走、眾人驚奇讚頌天主",
+    "status": "review"
+  },
+  {
+    "id": "ascension",
+    "title": "耶穌升天",
+    "subtitle": "路加與宗徒大事錄串珠：橄欖山祝福、雲彩遮蔽、等候聖神",
     "status": "review"
   },
   {
@@ -51,6 +69,12 @@
     "id": "crucifixion",
     "title": "耶穌受難十字架",
     "subtitle": "四福音串珠：加爾瓦略、十字架上的話、聖殿帳幔裂開",
+    "status": "review"
+  },
+  {
+    "id": "resurrection",
+    "title": "耶穌復活",
+    "subtitle": "四福音串珠：空墳墓、天使宣告、瑪利亞瑪達肋納認出辣步尼",
     "status": "review"
   },
   {
@@ -84,9 +108,21 @@
     "status": "review"
   },
   {
+    "id": "stephen",
+    "title": "斯德望殉道",
+    "subtitle": "宗徒大事錄串珠：充滿聖神、看見天開、寬恕仇人、第一位殉道者",
+    "status": "review"
+  },
+  {
     "id": "sermon-on-mount",
     "title": "登山寶訓",
     "subtitle": "瑪竇福音串珠：真福八端、主禱文、金科玉律；路加平地講道對照",
+    "status": "review"
+  },
+  {
+    "id": "pentecost",
+    "title": "聖神降臨",
+    "subtitle": "宗徒大事錄串珠：強風、火舌、各國語言、教會誕生",
     "status": "review"
   },
   {
@@ -111,24 +147,6 @@
     "id": "transfiguration",
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
-    "status": "review"
-  },
-  {
-    "id": "resurrection",
-    "title": "耶穌復活",
-    "subtitle": "四福音串珠：空墳墓、天使宣告、瑪利亞瑪達肋納認出辣步尼",
-    "status": "review"
-  },
-  {
-    "id": "emmaus",
-    "title": "厄瑪烏路上",
-    "subtitle": "路加福音串珠：同行講解聖經、擘餅認出、心火熱",
-    "status": "review"
-  },
-  {
-    "id": "ascension",
-    "title": "耶穌升天",
-    "subtitle": "路加與宗徒大事錄串珠：橄欖山祝福、雲彩遮蔽、等候聖神",
     "status": "review"
   }
 ]

@@ -1,0 +1,52 @@
+{
+  "id": "pentecost",
+  "title": "聖神降臨",
+  "subtitle": "宗徒大事錄串珠：強風、火舌、各國語言、教會誕生",
+  "status": "review",
+  "scene": "agents/pudding/pentecost-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pentecost-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 2:1-41",
+      "note": "五旬節聖神降臨，門徒說起外方話，伯多祿宣講，三千人受洗",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "西乃山頒布法律",
+      "type": "經文",
+      "note": "出谷紀 19 章雷電火光中天主頒布十誡，五旬節原是慶祝頒布法律的節日"
+    },
+    {
+      "title": "岳厄爾先知預言",
+      "type": "經文",
+      "note": "宗 2:16-21 伯多祿引用岳厄爾 3 章：我要將我的神傾注在一切有血肉的人身上"
+    },
+    {
+      "title": "巴貝耳塔的逆轉",
+      "type": "推論",
+      "note": "推論：創 11 章語言混亂分散，宗 2 各國語言彼此聽懂，串成逆轉屬解經推論，非經文原話"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "宗徒們",
+    "耶路撒冷群眾"
+  ],
+  "places": [
+    "耶路撒冷",
+    "樓房"
+  ],
+  "themes": [
+    "聖神",
+    "教會誕生",
+    "宣講",
+    "洗禮"
+  ]
+}

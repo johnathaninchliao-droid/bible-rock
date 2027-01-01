@@ -1,0 +1,52 @@
+{
+  "id": "peter-heals-lame",
+  "title": "伯多祿治癒瘸子",
+  "subtitle": "宗徒大事錄串珠：美門口、金銀我沒有、因耶穌的名行走",
+  "status": "review",
+  "scene": "agents/pudding/lame-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/lame-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 3:1-10",
+      "note": "伯多祿若望上聖殿祈禱，在美門口治癒生來瘸腿的人，他跳起來讚美天主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞的預言",
+      "type": "經文",
+      "note": "依撒意亞 35:6 瘸子必跳躍如鹿，默西亞時代的記號"
+    },
+    {
+      "title": "治癒癱子呼應",
+      "type": "經文",
+      "note": "路加福音 5:17-26 耶穌治癒癱子，宗徒奉耶穌的名延續治癒"
+    },
+    {
+      "title": "金銀與恩寵對照",
+      "type": "推論",
+      "note": "推論：伯多祿說金銀我沒有，把恩寵高於財物，屬解經推論"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "若望",
+    "生來瘸腿的人"
+  ],
+  "places": [
+    "耶路撒冷聖殿",
+    "美門"
+  ],
+  "themes": [
+    "治癒",
+    "耶穌的名",
+    "信德",
+    "讚美"
+  ]
+}

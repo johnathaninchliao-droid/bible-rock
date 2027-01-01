@@ -1,0 +1,57 @@
+{
+  "id": "stephen",
+  "title": "斯德望殉道",
+  "subtitle": "宗徒大事錄串珠：充滿聖神、看見天開、寬恕仇人、第一位殉道者",
+  "status": "review",
+  "scene": "agents/pudding/stephen-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/stephen-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 6:8-15",
+      "note": "斯德望充滿恩寵德能行奇蹟，被誣告褻瀆梅瑟和天主，面容如天使",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_6_.html"
+    },
+    {
+      "ref": "宗徒大事錄 7:1-60",
+      "note": "斯德望講述救恩史，看見天開人子站立，被石頭砸死前寬恕仇人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "耶穌十字架寬恕",
+      "type": "經文",
+      "note": "路加福音 23:34 父啊寬恕他們，與宗 7:60 主不要向他們算這罪呼應"
+    },
+    {
+      "title": "掃祿皈依伏筆",
+      "type": "經文",
+      "note": "宗 7:58 掃祿看守衣服，宗 9 章他在大馬士革路上皈依"
+    },
+    {
+      "title": "殉道種子",
+      "type": "推論",
+      "note": "推論：斯德望之死與教會擴散（宗 8:1-4）串成殉道為種子，屬解經推論"
+    }
+  ],
+  "people": [
+    "斯德望",
+    "掃祿",
+    "公議會"
+  ],
+  "places": [
+    "耶路撒冷",
+    "城外"
+  ],
+  "themes": [
+    "殉道",
+    "聖神",
+    "寬恕",
+    "見證"
+  ]
+}
