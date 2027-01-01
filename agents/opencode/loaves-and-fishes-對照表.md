@@ -144,6 +144,18 @@
 
 ## 5. 來源清單（2027-01-01 實測）
 
+**分工來源（依 `AGENTS.md` 第 2 節與 `docs/開工指令.md`，五個寫死，不自行更換）**
+
+> 硬規則：本檔經文引用一律出自思高聖經，未引用和合本、新譯本、現代中文譯本或其他譯本文字；卷名、人名、地名全用思高譯名。
+
+| 用途 | 來源 | 2027-01-01 連結實測 | 本檔使用情形 |
+|---|---|---|---|
+| 經文主要來源 | 《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版 https://www.ccreadbible.org/chinesebible/sigao | 200 OK | 有。四卷該章 source_url 見第 1 節（瑪 14、路 9、若 6 為 200；谷 6 為 500，如上）；所有經文短句皆出思高。 |
+| 備援查核 | 同站 PDF 版 https://www.ccreadbible.org/chinesebible/pdf-bible | 200 OK | 有。谷 6 以同站 PDF 核對（Mark PDF 下載連結見第 1 節）；不用作網站引用來源。 |
+| 譯名對照 | CCbible 電子聖經 https://bible.catholic.org.tw/ 、對照表 https://bible.catholic.org.tw/bibleref.htm | 200 OK（兩者） | 未使用來作依據。依規則只作天主教／基督教譯名對照；本檔譯名直接採思高譯名，未需交叉對照。 |
+| 引言、註釋、串珠 | 董思高聖經中心「思高聖經」https://sbbible.dsbiblecentre.org/index-n.html | 200 OK | 有。註釋摘述與右欄串珠見第 3 節及下方清單。 |
+| 聆聽離線輔助 | Wordproject 思高繁體聖經 https://www.wordproject.org/bibles/big5_cath/index.htm | 200 OK | 未使用。依規則只供聆聽與朗讀連結，不作來源依據。 |
+
 **思高讀經推廣中心線上版（ccreadbible.org）**
 - 瑪 14：https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_14_.html （200）
 - 谷 6：https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_6_.html （500；備援：同站 PDF https://www.ccreadbible.org/chinesebible/pdf-bible/newtestament/mark_pdf/@@download/file/Vangelo-Marco_zh-t.pdf 及 sbbible）
