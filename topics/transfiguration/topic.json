@@ -1,0 +1,63 @@
+{
+  "id": "transfiguration",
+  "title": "顯聖容",
+  "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
+  "status": "review",
+  "scene": "agents/pudding/transfiguration-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/transfiguration-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 17:1-8",
+      "note": "六天後帶伯多祿雅各伯若望上高山，面容發光如太陽，衣裳潔白如光",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_17_.html"
+    },
+    {
+      "ref": "馬爾谷福音 9:2-8",
+      "note": "衣裳潔白得發亮，世上漂布的漂不出這樣白；伯多祿不知說什麼，因為非常害怕",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_9_.html"
+    },
+    {
+      "ref": "路加福音 9:28-36",
+      "note": "約八天後上山祈禱，祈禱時面容改變；梅瑟厄里亞談論耶穌在耶路撒冷的去世",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_9_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀梅瑟面容發光",
+      "type": "經文",
+      "note": "出34 梅瑟下西乃山面容發光，百姓害怕；耶穌的光榮更勝梅瑟"
+    },
+    {
+      "title": "受洗父的聲音",
+      "type": "經文",
+      "note": "瑪3:17 受洗聲音再現，瑪17:5 加一句你們要聽從他"
+    },
+    {
+      "title": "帳棚與會幕",
+      "type": "推論",
+      "note": "推論：伯多祿搭三座帳棚連到出谷紀會幕與帳棚節，屬解經推論"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "雅各伯",
+    "若望",
+    "梅瑟",
+    "厄里亞"
+  ],
+  "places": [
+    "高山"
+  ],
+  "themes": [
+    "光榮",
+    "愛子",
+    "聽從他"
+  ]
+}

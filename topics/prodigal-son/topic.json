@@ -1,0 +1,51 @@
+{
+  "id": "prodigal-son",
+  "title": "浪子回頭",
+  "subtitle": "路加福音串珠：父親奔跑擁抱、死而復生、失而復得",
+  "status": "review",
+  "scene": "agents/pudding/prodigal-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/prodigal-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 15:11-32",
+      "note": "小兒子分家產遠走耗盡，醒悟回家；父親老遠看見跑去擁抱，大兒子生氣不肯進去",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_15_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "路15 三比喻",
+      "type": "經文",
+      "note": "迷羊、失錢、浪子三比喻同章，失而復得的喜樂層層加深"
+    },
+    {
+      "title": "歐瑟亞 11",
+      "type": "經文",
+      "note": "歐11 天主如父親教厄弗辣因走路，憐愛不忍捨棄"
+    },
+    {
+      "title": "大兒子的功課",
+      "type": "推論",
+      "note": "推論：大兒子對照自認義人者，屬解經推論，非經文原話"
+    }
+  ],
+  "people": [
+    "父親",
+    "小兒子",
+    "大兒子"
+  ],
+  "places": [
+    "父家",
+    "遠方"
+  ],
+  "themes": [
+    "悔改",
+    "慈悲",
+    "失而復得"
+  ]
+}

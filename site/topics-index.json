@@ -58,5 +58,23 @@
     "title": "治癒癱子",
     "subtitle": "三福音串珠：赦罪權柄、起來行走、眾人驚奇讚頌天主",
     "status": "review"
+  },
+  {
+    "id": "walking-on-water",
+    "title": "耶穌步行水面",
+    "subtitle": "三福音串珠：夜海踏浪、伯多祿下船、不要害怕是我",
+    "status": "review"
+  },
+  {
+    "id": "transfiguration",
+    "title": "顯聖容",
+    "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
+    "status": "review"
+  },
+  {
+    "id": "prodigal-son",
+    "title": "浪子回頭",
+    "subtitle": "路加福音串珠：父親奔跑擁抱、死而復生、失而復得",
+    "status": "review"
   }
 ]

@@ -1,0 +1,60 @@
+{
+  "id": "walking-on-water",
+  "title": "耶穌步行水面",
+  "subtitle": "三福音串珠：夜海踏浪、伯多祿下船、不要害怕是我",
+  "status": "review",
+  "scene": "agents/pudding/water-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/water-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 14:22-33",
+      "note": "伯多祿下船步行水面，見風浪害怕下沉，耶穌伸手拉住；船上人朝拜說你真是天主子",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_14_.html"
+    },
+    {
+      "ref": "馬爾谷福音 6:45-52",
+      "note": "耶穌本想走過他們，門徒以為是妖怪；上船後風停，門徒心硬不明白增餅",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_6_.html"
+    },
+    {
+      "ref": "若望福音 6:16-21",
+      "note": "門徒划了約二十五到三十里，見耶穌步行水面；接他上船，船立刻到了目的地",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀過紅海",
+      "type": "經文",
+      "note": "出14 天主分開紅海，以色列人走乾地；耶穌踏海顯出同一位掌管海的主"
+    },
+    {
+      "title": "聖詠 77",
+      "type": "經文",
+      "note": "詠77:20 你的道路經過海洋，你的途徑穿過大水"
+    },
+    {
+      "title": "平息風浪對照",
+      "type": "經文",
+      "note": "瑪8、谷4、路8 耶穌斥責風浪；本事件是踏浪而來，門徒認出天主子"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "門徒"
+  ],
+  "places": [
+    "加里肋亞海"
+  ],
+  "themes": [
+    "信德",
+    "不要害怕",
+    "天主子"
+  ]
+}
