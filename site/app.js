@@ -143,8 +143,8 @@ function renderTagSection(title, eyebrow, values) {
     <section class="topic-section">
       <p class="eyebrow">${escapeHtml(eyebrow)}</p>
       <h2>${escapeHtml(title)}</h2>
-      <style>.tag-link{display:inline-block;cursor:pointer;text-decoration:none;color:inherit;transition:background .15s,color .15s,transform .15s}.tag-link:hover{background:#c9973f;color:#171208;transform:translateY(-1px)}</style>
-      <ul class="tag-list">${items.map((item) => `<li style="padding:0"><a class="tag-link" style="padding:6px 12px;border-radius:999px" href="../index.html?q=${encodeURIComponent(item)}" title="看所有涉及「${escapeHtml(item)}」的主題">${escapeHtml(item)}</a></li>`).join("")}</ul>
+      <style>.tag-list{align-items:center}.tag-list li{padding:0}.tag-link{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 14px;border-radius:999px;font-size:15px;line-height:1.25;white-space:nowrap;cursor:pointer;text-decoration:none;color:inherit;transition:background .15s,color .15s,transform .15s}.tag-link:hover{background:#c9973f;color:#171208;transform:translateY(-1px)}</style>
+      <ul class="tag-list">${items.map((item) => `<li style="padding:0"><a class="tag-link" href="../index.html?q=${encodeURIComponent(item)}" title="看所有涉及「${escapeHtml(item)}」的主題">${escapeHtml(item)}</a></li>`).join("")}</ul>
     </section>
   `;
 }
