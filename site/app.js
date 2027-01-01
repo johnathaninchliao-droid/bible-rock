@@ -1,0 +1,259 @@
+const SOURCE_NAME = "《思高聖經譯釋本》";
+const SOURCE_HOME = "https://www.ccreadbible.org/chinesebible/sigao";
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function asArray(value) {
+  return Array.isArray(value) ? value : [];
+}
+
+function valueLabel(value) {
+  if (typeof value === "string") return value;
+  if (value && typeof value === "object") {
+    return value.title || value.name || value.label || value.ref || value.to || "";
+  }
+  return "";
+}
+
+async function fetchJson(url) {
+  const response = await fetch(url, { cache: "no-store" });
+  if (!response.ok) throw new Error(`無法載入 ${url}（HTTP ${response.status}）`);
+  return response.json();
+}
+
+async function loadTopicIndex() {
+  try {
+    return await fetchJson("./site/topics-index.json");
+  } catch (rootError) {
+    try {
+      return await fetchJson("./topics-index.json");
+    } catch {
+      throw rootError;
+    }
+  }
+}
+
+async function renderTopicIndex() {
+  const index = document.querySelector("#topic-index");
+  if (!index) return;
+
+  try {
+    const topics = await loadTopicIndex();
+    if (!Array.isArray(topics) || topics.length === 0) {
+      index.innerHTML = '<p class="muted">目前沒有可顯示的主題。</p>';
+      return;
+    }
+
+    index.innerHTML = topics.map((topic) => {
+      const title = escapeHtml(topic.title || topic.id);
+      const subtitle = topic.subtitle ? `<p class="muted">${escapeHtml(topic.subtitle)}</p>` : "";
+      return `
+        <article class="topic-card">
+          <h3><a href="./site/topic.html?id=${encodeURIComponent(topic.id)}">${title}</a></h3>
+          ${subtitle}
+        </article>
+      `;
+    }).join("");
+  } catch (error) {
+    index.innerHTML = `<p class="muted">主題索引載入失敗：${escapeHtml(error.message)}</p>`;
+  }
+}
+
+function renderPassages(passages) {
+  const items = asArray(passages);
+  if (items.length === 0) return "";
+
+  const cards = items.map((passage) => {
+    if (!passage || typeof passage !== "object") return "";
+    const book = escapeHtml(passage.book || "");
+    const ref = escapeHtml(passage.ref || "");
+    const sourceUrl = typeof passage.source_url === "string" ? passage.source_url : "";
+    const label = [book, ref].filter(Boolean).join(" ");
+    const heading = sourceUrl
+      ? `<h3><a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener">${label}</a></h3>`
+      : `<h3>${label || "經文段落"}</h3>`;
+
+    const points = asArray(passage.unique_points)
+      .map((point) => `<li>${escapeHtml(point)}</li>`)
+      .join("");
+
+    return `
+      <article class="data-card">
+        ${heading}
+        ${points ? `<ul>${points}</ul>` : ""}
+      </article>
+    `;
+  }).filter(Boolean).join("");
+
+  return cards ? `
+    <section class="topic-section topic-section--wide">
+      <p class="eyebrow">經文段落</p>
+      <h2>四福音／經文對照</h2>
+      <div class="passage-grid">${cards}</div>
+    </section>
+  ` : "";
+}
+
+function renderCrossrefs(crossrefs) {
+  const items = asArray(crossrefs);
+  if (items.length === 0) return "";
+
+  const cards = items.map((crossref) => {
+    if (!crossref || typeof crossref !== "object") return "";
+    const relation = crossref.relation ? `<p><strong>${escapeHtml(crossref.relation)}</strong></p>` : "";
+    const pair = [crossref.from, crossref.to].filter(Boolean).map(escapeHtml).join(" ↔ ");
+    const basis = crossref.basis ? `<p>出處類型：${escapeHtml(crossref.basis)}</p>` : "";
+    const note = crossref.note ? `<p>${escapeHtml(crossref.note)}</p>` : "";
+    const source = crossref.source_url
+      ? `<p><a href="${escapeHtml(crossref.source_url)}" target="_blank" rel="noopener">來源連結</a></p>`
+      : "";
+
+    return `
+      <article class="data-card">
+        ${relation}
+        ${pair ? `<p>${pair}</p>` : ""}
+        ${basis}
+        ${note}
+        ${source}
+      </article>
+    `;
+  }).filter(Boolean).join("");
+
+  return cards ? `
+    <section class="topic-section topic-section--wide">
+      <p class="eyebrow">串珠線</p>
+      <h2>相關連繫</h2>
+      <div class="crossref-grid">${cards}</div>
+    </section>
+  ` : "";
+}
+
+function renderTagSection(title, eyebrow, values) {
+  const items = asArray(values).map(valueLabel).filter(Boolean);
+  if (items.length === 0) return "";
+
+  return `
+    <section class="topic-section">
+      <p class="eyebrow">${escapeHtml(eyebrow)}</p>
+      <h2>${escapeHtml(title)}</h2>
+      <ul class="tag-list">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+    </section>
+  `;
+}
+
+async function renderTopic() {
+  const host = document.querySelector("#topic");
+  if (!host) return;
+
+  const id = new URL(location.href).searchParams.get("id");
+  if (!id) {
+    host.innerHTML = '<p class="muted">未指定主題。</p>';
+    return;
+  }
+
+  try {
+    const topic = await fetchJson(`../topics/${encodeURIComponent(id)}/topic.json`);
+    const title = topic.title || topic.id || id;
+    document.title = `${title}｜聖經小磐石`;
+
+    host.innerHTML = `
+      <header class="topic-header">
+        <p class="eyebrow">${escapeHtml(topic.status || "主題")}</p>
+        <h1>${escapeHtml(title)}</h1>
+        ${topic.subtitle ? `<p class="subtitle">${escapeHtml(topic.subtitle)}</p>` : ""}
+      </header>
+      <div class="topic-content">
+        ${renderPassages(topic.passages)}
+        ${renderCrossrefs(topic.crossrefs)}
+        ${renderTagSection("人物", "人物入口", topic.people)}
+        ${renderTagSection("地點", "地點入口", topic.places)}
+        ${renderTagSection("主題", "主題延續", topic.themes)}
+      </div>
+    `;
+
+    const source = document.querySelector("#topic-source");
+    if (source) {
+      source.innerHTML = `經文來源：<a href="${SOURCE_HOME}" target="_blank" rel="noopener">${SOURCE_NAME}</a>，方濟會思高讀經推廣中心線上版`;
+    }
+  } catch (error) {
+    host.innerHTML = `<p class="muted">主題載入失敗：${escapeHtml(error.message)}</p>`;
+  }
+}
+
+async function searchTopics(query) {
+  const index = await loadTopicIndex();
+  const topics = await Promise.all(asArray(index).map(async (entry) => {
+    try {
+      return await fetchJson(`./topics/${encodeURIComponent(entry.id)}/topic.json`);
+    } catch {
+      return null;
+    }
+  }));
+
+  const normalized = query.trim().toLocaleLowerCase("zh-Hant");
+  if (!normalized) return [];
+
+  return topics.filter(Boolean).filter((topic) => {
+    const searchable = [
+      topic.title,
+      topic.subtitle,
+      topic.id,
+      ...asArray(topic.people).map(valueLabel),
+      ...asArray(topic.places).map(valueLabel),
+      ...asArray(topic.themes).map(valueLabel),
+      ...asArray(topic.passages).flatMap((passage) =>
+        typeof passage === "object" ? [passage.book, passage.ref, ...(passage.unique_points || [])] : []
+      )
+    ].filter(Boolean).join(" ").toLocaleLowerCase("zh-Hant");
+    return searchable.includes(normalized);
+  });
+}
+
+function setupSearch() {
+  const form = document.querySelector("#site-search");
+  const input = document.querySelector("#search-input");
+  const results = document.querySelector("#search-results");
+  if (!form || !input || !results) return;
+
+  const runSearch = async () => {
+    const query = input.value;
+    results.innerHTML = '<p class="muted">搜尋中…</p>';
+
+    try {
+      const matches = await searchTopics(query);
+      if (!query.trim()) {
+        results.innerHTML = '<p class="muted">請輸入關鍵字。</p>';
+        return;
+      }
+      if (matches.length === 0) {
+        results.innerHTML = '<p class="muted">找不到相符主題。</p>';
+        return;
+      }
+
+      results.innerHTML = matches.map((topic) => `
+        <article class="search-card">
+          <h3><a href="./site/topic.html?id=${encodeURIComponent(topic.id)}">${escapeHtml(topic.title || topic.id)}</a></h3>
+          ${topic.subtitle ? `<p class="muted">${escapeHtml(topic.subtitle)}</p>` : ""}
+        </article>
+      `).join("");
+    } catch (error) {
+      results.innerHTML = `<p class="muted">搜尋失敗：${escapeHtml(error.message)}</p>`;
+    }
+  };
+
+  form.onsubmit = (event) => {
+    event.preventDefault();
+    runSearch();
+  };
+}
+
+renderTopicIndex();
+renderTopic();
+setupSearch();
