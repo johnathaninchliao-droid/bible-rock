@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大使命｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>大使命</h1><p>場景反推：加里肋亞山上、十一位門徒俯伏敬拜、復活耶穌站立舉手派遣、遠山晨光。</p>
+<img class="scene" src="commission-scene.webp" alt="大使命主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+<section class="card"><h2>福音翻牌對照</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+<section class="card"><h2>串珠摺疊</h2>
+<details><summary>宗徒大事錄 1 升天與見證（經文）</summary><p>宗1耶穌許諾聖神、你們要做我的見證直到地極，承接大使命</p></details>
+<details><summary>創世紀 12 萬民祝福（推論）</summary><p>推論：萬民因亞巴郎得祝福，與使萬民成為門徒對讀屬推論</p></details>
+</section>
+<section class="card"><h2>四福音覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。只列本主題涉及的四福音。</p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈瑪竇福音〉第 28 章、〈馬爾谷福音〉第 16 章、〈路加福音〉第 24 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["十一位門徒到加里肋亞耶穌指定的山上（瑪28:16）", "他們俯伏敬拜，有人還疑惑（瑪28:17）", "天上地下的一切權柄都賜給了我（瑪28:18）", "你們要去使萬民成為門徒、因父及子及聖神之名授洗（瑪28:19）", "教訓他們遵守我吩咐的一切（瑪28:20）", "看，我同你們天天在一起，直到今世終結（瑪28:20）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["瑪竇 28:16-20", "山上俯伏、萬民門徒、三位一體授洗、同在應許"], ["馬爾谷 16:14-20", "責備不信、普天下宣傳、信而受洗"], ["路加 24:44-53", "開明心竅、悔改罪赦傳萬邦、伯達尼祝福升天"], ["宗徒 1:8", "領受聖神、見證直到地極"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["瑪竇福音", 28, [1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 28]], ["馬爾谷福音", 16, [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]], ["路加福音", 24, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 18, 19, 20, 21, 22, 23, 24]], ["若望福音", 21, [1, 2, 3, 4, 6, 11, 12, 13, 18, 19, 20, 21]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name;cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent=`已錨定 ${doneTotal} / ${total} 章，待補 ${total-doneTotal} 章。`;
+</script></body></html>

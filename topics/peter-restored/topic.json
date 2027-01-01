@@ -1,0 +1,48 @@
+{
+  "id": "peter-restored",
+  "title": "伯多祿三次愛主",
+  "subtitle": "若望福音串珠：加里肋亞海邊、炭火魚餅、你愛我嗎、餵養我的羊、跟隨我",
+  "status": "review",
+  "scene": "agents/pudding/restored-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/restored-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 21:1-25",
+      "note": "提庇黎雅海邊門徒整夜捕不到魚，耶穌指引撒網得一百五十三條大魚；岸上炭火魚餅；耶穌三次問伯多祿你愛我嗎，託付餵養羔羊與羊；預言伯多祿老年伸手被束；以跟隨我作結",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_21_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "路加福音 22 伯多祿否認",
+      "type": "經文",
+      "note": "路22伯多祿三次否認主，與若21三次愛主告白對照串連"
+    },
+    {
+      "title": "若望福音 10 善牧",
+      "type": "經文",
+      "note": "若10耶穌自稱善牧，與若21餵養我的羊託付串連"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "若望",
+    "門徒"
+  ],
+  "places": [
+    "加里肋亞海",
+    "提庇黎雅海邊"
+  ],
+  "themes": [
+    "復活顯現",
+    "愛主",
+    "餵養羊群",
+    "跟隨"
+  ]
+}

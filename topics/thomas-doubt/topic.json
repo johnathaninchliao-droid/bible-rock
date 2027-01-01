@@ -1,0 +1,46 @@
+{
+  "id": "thomas-doubt",
+  "title": "耶穌顯現給多默",
+  "subtitle": "若望福音串珠：門窗關閉、把指頭伸到這裡、我主我天主、沒有看見而相信的真有福",
+  "status": "review",
+  "scene": "agents/pudding/thomas-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thomas-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 20:24-29",
+      "note": "多默不在場時不信；八天後門窗關閉，耶穌站在中間說願你們平安，邀多默伸指探看釘孔與肋旁；多默答我主我天主；耶穌說沒有看見而相信的真有福",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 20 瑪利亞瑪達肋納",
+      "type": "經文",
+      "note": "同章前段瑪利亞先見復活主並去報告門徒，與多默後見對照（若20:11-18）"
+    },
+    {
+      "title": "路加福音 24 顯現",
+      "type": "經文",
+      "note": "路24復活耶穌顯現給門徒、邀看手腳，與若20探傷互相串連"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "多默",
+    "門徒"
+  ],
+  "places": [
+    "耶路撒冷",
+    "門窗關閉的屋內"
+  ],
+  "themes": [
+    "復活顯現",
+    "信德",
+    "我主我天主"
+  ]
+}

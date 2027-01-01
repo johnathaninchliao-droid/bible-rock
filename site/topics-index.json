@@ -418,5 +418,23 @@
     "title": "耶穌受審比拉多",
     "subtitle": "四福音串珠：你是猶太人的君王嗎、巴辣巴、洗手、看這個人",
     "status": "review"
+  },
+  {
+    "id": "thomas-doubt",
+    "title": "耶穌顯現給多默",
+    "subtitle": "若望福音串珠：門窗關閉、把指頭伸到這裡、我主我天主、沒有看見而相信的真有福",
+    "status": "review"
+  },
+  {
+    "id": "peter-restored",
+    "title": "伯多祿三次愛主",
+    "subtitle": "若望福音串珠：加里肋亞海邊、炭火魚餅、你愛我嗎、餵養我的羊、跟隨我",
+    "status": "review"
+  },
+  {
+    "id": "great-commission",
+    "title": "大使命",
+    "subtitle": "三福音串珠：加里肋亞山上、你們要去使萬民成為門徒、因父及子及聖神之名授洗、我同你們天天在一起",
+    "status": "review"
   }
 ]
