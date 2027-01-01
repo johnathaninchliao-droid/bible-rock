@@ -1,0 +1,57 @@
+{
+  "id": "canaanite-woman",
+  "title": "客納罕婦人",
+  "subtitle": "瑪谷串珠：提洛西冬邊境、跪求、桌下小狗、信德之大",
+  "status": "review",
+  "scene": "agents/pudding/canaanite-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/canaanite-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 15:21-28",
+      "note": "客納罕婦人喊達味之子可憐我，女兒被魔鬼纏身；耶穌先不答，門徒求打發她；耶穌說只奉差遣到以色列家迷失的羊，婦人跪拜求助，答小狗也吃桌上掉下的碎屑，耶穌稱讚信德之大，女兒即刻痊癒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_15_.html"
+    },
+    {
+      "ref": "馬爾谷福音 7:24-30",
+      "note": "獨有細節：敘利腓尼基婦人，耶穌進屋不願人知道卻隱藏不住；耶穌說先讓兒女吃飽，婦人答小狗在桌子底下也吃碎屑；耶穌說因這句話魔鬼已離開女兒，回家見孩子躺床上魔鬼已出",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "瑪谷平行記載",
+      "type": "經文",
+      "note": "瑪15、谷7 各卷獨有細節不混寫"
+    },
+    {
+      "title": "依撒意亞56：外邦人加入",
+      "type": "經文",
+      "note": "依56:6-7 外邦人依附上主，我的殿宇要稱為萬民的祈禱所"
+    },
+    {
+      "title": "百夫長的信德對照",
+      "type": "經文",
+      "note": "瑪8:10 耶穌驚奇外邦百夫長信德之大，與本段婦人同為外邦信德典範"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "客納罕婦人",
+    "門徒"
+  ],
+  "places": [
+    "提洛",
+    "西冬"
+  ],
+  "themes": [
+    "信德",
+    "外邦人",
+    "祈求",
+    "憐憫"
+  ]
+}

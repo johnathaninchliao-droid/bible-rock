@@ -1,0 +1,61 @@
+{
+  "id": "peter-confession",
+  "title": "伯多祿認信",
+  "subtitle": "三福音串珠：斐理伯凱撒勒雅、你是默西亞、磐石與鑰匙",
+  "status": "review",
+  "scene": "agents/pudding/confession-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/confession-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 16:13-20",
+      "note": "伯多祿答你是默西亞、永生天主之子；耶穌稱他有福、你是伯多祿，在這磐石上建立教會，陰府之門不能戰勝，給天國鑰匙，地上捆綁釋放天上亦然",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_16_.html"
+    },
+    {
+      "ref": "馬爾谷福音 8:27-30",
+      "note": "獨有細節：路上問人說我是誰，答若翰、厄里亞、先知之一；伯多祿答你是默西亞；耶穌嚴厲囑咐不要告訴人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_8_.html"
+    },
+    {
+      "ref": "路加福音 9:18-21",
+      "note": "獨有細節：耶穌獨自祈禱門徒同在時發問；伯多祿答天主的默西亞；耶穌嚴厲囑咐不要告訴人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_9_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "三福音平行記載",
+      "type": "經文",
+      "note": "瑪16、谷8、路9 各卷獨有細節不混寫；磐石鑰匙只在瑪竇"
+    },
+    {
+      "title": "依撒意亞22：厄里雅金鑰匙",
+      "type": "經文",
+      "note": "依22:22 把達味家室的鑰匙放在他肩上，他開了無人能關"
+    },
+    {
+      "title": "認信後首次預言受難",
+      "type": "經文",
+      "note": "瑪16:21-23、谷8:31-33 緊接預言受難，伯多祿諫阻被斥退到我後面去"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "門徒"
+  ],
+  "places": [
+    "斐理伯凱撒勒雅"
+  ],
+  "themes": [
+    "默西亞",
+    "磐石",
+    "鑰匙",
+    "教會"
+  ]
+}
