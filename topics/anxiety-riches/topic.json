@@ -1,0 +1,45 @@
+{
+  "id": "anxiety-riches",
+  "title": "耶穌論財富與憂慮",
+  "subtitle": "兩福音串珠：天上的寶藏、飛鳥百合、糊塗富翁、不要憂慮",
+  "status": "review",
+  "scene": "agents/pudding/anxiety-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/anxiety-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 6:19-34",
+      "note": "登山寶訓：不要積蓄地上的寶藏、眼睛是身體的燈、不能事奉天主又事奉錢財、看飛鳥百合不要憂慮",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_6_.html"
+    },
+    {
+      "ref": "路加福音 12",
+      "note": "路加獨有糊塗富翁比喻：拆倉房蓋更大的，當夜靈魂被索去；接不要憂慮與警醒僕人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "箴言 30 不要貧窮也不要富裕",
+      "type": "推論",
+      "note": "推論：箴30求不貧不富、只給所需，與不要憂慮衣食的教導對讀，屬主題推論，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "糊塗富翁"
+  ],
+  "places": [
+    "加里肋亞田野"
+  ],
+  "themes": [
+    "財富",
+    "憂慮",
+    "天主的照顧"
+  ]
+}

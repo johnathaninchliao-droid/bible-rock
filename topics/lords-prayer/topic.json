@@ -1,0 +1,44 @@
+{
+  "id": "lords-prayer",
+  "title": "耶穌教導祈禱與天主經",
+  "subtitle": "兩福音串珠：不要多言、我們的天父、求餅、敲門的比喻",
+  "status": "review",
+  "scene": "agents/pudding/prayer-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/prayer-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 6:5-15",
+      "note": "登山寶訓中教祈禱：不要如假善人、進內室關門、天主經全文、寬恕人的過犯",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_6_.html"
+    },
+    {
+      "ref": "路加福音 11:1-13",
+      "note": "路加獨有開場：門徒見耶穌祈禱後求教，天主經較簡短，接半夜敲門求餅的比喻與求聖神",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_11_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 130 深淵中呼號",
+      "type": "推論",
+      "note": "推論：詠130從深淵呼號、等候上主，與天主經的信賴祈禱對讀，屬主題推論，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒"
+  ],
+  "places": [
+    "加里肋亞山坡"
+  ],
+  "themes": [
+    "天主經",
+    "祈禱",
+    "寬恕"
+  ]
+}

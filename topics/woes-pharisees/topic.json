@@ -1,0 +1,46 @@
+{
+  "id": "woes-pharisees",
+  "title": "禍哉法利塞人",
+  "subtitle": "兩福音串珠：寬經匣長繸、七禍、粉飾的墳墓、耶路撒冷哀歌",
+  "status": "review",
+  "scene": "agents/pudding/woes-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/woes-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 23",
+      "note": "整章斥責：經師與法利塞人坐在梅瑟的座位上、寬經匣長繸、七禍、粉飾的墳墓，末了哀嘆耶路撒冷殺害先知",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_23_.html"
+    },
+    {
+      "ref": "路加福音 11:37-54",
+      "note": "路加獨有場景：耶穌在法利塞人家吃飯未先洗手而起爭論，席間斥責法利塞人與經師，眾人開始懷恨盤問",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_11_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 5 葡萄園與禍哉",
+      "type": "推論",
+      "note": "推論：依5連串「禍哉」斥責貪婪與顛倒是非，與瑪23七禍的斥責形式對讀，屬主題推論，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "法利塞人",
+    "經師",
+    "群眾"
+  ],
+  "places": [
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "假善",
+    "禍哉",
+    "粉飾的墳墓"
+  ]
+}

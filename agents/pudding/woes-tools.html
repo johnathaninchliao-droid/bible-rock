@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>禍哉法利塞人｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>禍哉法利塞人</h1><p>場景反推：聖殿柱廊，法利塞人寬經匣長繸，耶穌伸手斥責</p>
+<img class="scene" src="woes-scene.webp" alt="禍哉法利塞人主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+<section class="card"><h2>翻牌對照</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+<section class="card"><h2>串珠摺疊</h2><details><summary>依撒意亞 5 葡萄園與禍哉（推論）</summary><p>推論：依5連串「禍哉」斥責貪婪與顛倒是非，與瑪23七禍的斥責形式對讀，屬主題推論，非經文直接引用</p></details></section>
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。本頁只列涉及書卷：瑪竇福音、路加福音。<a href="coverage-all.html">全站總覆蓋表</a></p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈瑪竇福音〉第 23 章、〈路加福音〉第 11 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["經師與法利塞人坐在梅瑟的座位上，只說不做（瑪23:2-3）", "寬經匣、長繸，愛坐首席、受人稱師傅（瑪23:5-7）", "你們是瞎眼的嚮導，濾出蠓蟲、吞下駱駝（瑪23:24）", "外表似粉飾的墳墓，裡面滿是死人的骨頭（瑪23:27）", "路加席間：只洗杯盤外表，裡面滿是劫奪與邪惡（路11:39）", "耶路撒冷啊，我多少次願意聚集你的子女（瑪23:37）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["瑪竇 23 整章", "聖殿公開斥責、七禍、粉飾墳墓、耶路撒冷哀歌"], ["路加 11:37-54", "法利塞人家飯席、未洗手爭論、席間斥責、懷恨盤問"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["瑪竇福音", 28, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]], ["路加福音", 24, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name+'（'+done.length+' / '+n+'）';cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent='本頁涉及書卷已錨定 '+books.reduce((s,b)=>s+b[2].length,0)+' / '+books.reduce((s,b)=>s+b[1],0)+' 章，逐章補串珠直到全覆蓋。';
+</script></body></html>
