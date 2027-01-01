@@ -1,0 +1,59 @@
+{
+  "id": "calming-storm",
+  "title": "平息風浪",
+  "subtitle": "三福音串珠：夜海風暴、耶穌斥責風浪、門徒驚奇",
+  "status": "review",
+  "scene": "agents/pudding/storm-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/storm-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 8:23-27",
+      "note": "門徒先求救：主，救命啊，我們要喪亡了；耶穌先責備小信德的人，再斥責風和海",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_8_.html"
+    },
+    {
+      "ref": "馬爾谷福音 4:35-41",
+      "note": "傍晚渡到對岸，耶穌在船尾枕著枕頭睡覺；斥責風說不要作聲，平靜罷",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_4_.html"
+    },
+    {
+      "ref": "路加福音 8:22-25",
+      "note": "耶穌睡著，門徒喚醒他說師傅，我們要喪亡了；他斥責風和波浪",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_8_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "約納先知書 1 章風浪",
+      "type": "經文",
+      "note": "約納在船上沉睡、海上大風浪，與耶穌船上睡覺對照"
+    },
+    {
+      "title": "聖詠 107:23-32",
+      "type": "經文",
+      "note": "天主使風暴平息、海浪靜止"
+    },
+    {
+      "title": "耶穌步行水面",
+      "type": "經文",
+      "note": "瑪 14:22-33 再次在海上顯出權柄，伯多祿下沉"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒"
+  ],
+  "places": [
+    "加里肋亞海"
+  ],
+  "themes": [
+    "信德",
+    "風浪",
+    "權柄"
+  ]
+}

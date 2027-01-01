@@ -1,0 +1,56 @@
+{
+  "id": "sower-parable",
+  "title": "撒種比喻",
+  "subtitle": "三福音串珠：路邊、石地、荊棘、好土四種心田",
+  "status": "review",
+  "scene": "agents/pudding/sower-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/sower-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 13:1-23",
+      "note": "耶穌坐在船上向岸邊群眾講比喻，好土結實一百倍、六十倍、三十倍",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_13_.html"
+    },
+    {
+      "ref": "馬爾谷福音 4:1-20",
+      "note": "獨有細節：撒種者所撒的是聖言，撒旦立刻奪去路邊的種子",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_4_.html"
+    },
+    {
+      "ref": "路加福音 8:4-15",
+      "note": "獨有細節：種子是天主的話，好土以善良誠實的心保存，忍耐結實",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_8_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 6:9-10",
+      "type": "經文",
+      "note": "三福音都引用：聽是聽，卻不了解，看是看，卻不明白"
+    },
+    {
+      "title": "依撒意亞 55:10-11",
+      "type": "經文",
+      "note": "天主的話如雨雪從天降下，不空空回去"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "群眾",
+    "門徒"
+  ],
+  "places": [
+    "加里肋亞海邊",
+    "田野"
+  ],
+  "themes": [
+    "聖言",
+    "心田",
+    "結實"
+  ]
+}

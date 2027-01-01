@@ -1,0 +1,56 @@
+{
+  "id": "healing-paralytic",
+  "title": "治癒癱子",
+  "subtitle": "三福音串珠：赦罪權柄、起來行走、眾人驚奇讚頌天主",
+  "status": "review",
+  "scene": "agents/pudding/paralytic-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/paralytic-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 9:1-8",
+      "note": "有人用床抬來癱子，耶穌說孩子，放心，你的罪赦了；眾人讚頌天主把權柄賜給人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_9_.html"
+    },
+    {
+      "ref": "馬爾谷福音 2:1-12",
+      "note": "獨有細節：四個人抬癱子，拆開屋頂把床縋下；耶穌看見他們的信德",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_2_.html"
+    },
+    {
+      "ref": "路加福音 5:17-26",
+      "note": "獨有細節：法利塞人和經師從各村來，天主的能力使耶穌行治癒；拆瓦縋下床",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 35:6",
+      "type": "經文",
+      "note": "那時瘸子必要跳躍如鹿，默西亞時代的記號"
+    },
+    {
+      "title": "赦罪權柄",
+      "type": "經文",
+      "note": "人子在地上有權柄赦罪，治癒是可見的證據"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "癱子",
+    "經師",
+    "抬床的人"
+  ],
+  "places": [
+    "葛法翁"
+  ],
+  "themes": [
+    "赦罪",
+    "信德",
+    "治癒"
+  ]
+}

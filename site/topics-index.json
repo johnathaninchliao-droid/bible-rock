@@ -40,5 +40,23 @@
     "title": "曠野試探",
     "subtitle": "三福音串珠：石頭變餅、聖殿頂、萬國榮華",
     "status": "review"
+  },
+  {
+    "id": "calming-storm",
+    "title": "平息風浪",
+    "subtitle": "三福音串珠：夜海風暴、耶穌斥責風浪、門徒驚奇",
+    "status": "review"
+  },
+  {
+    "id": "sower-parable",
+    "title": "撒種比喻",
+    "subtitle": "三福音串珠：路邊、石地、荊棘、好土四種心田",
+    "status": "review"
+  },
+  {
+    "id": "healing-paralytic",
+    "title": "治癒癱子",
+    "subtitle": "三福音串珠：赦罪權柄、起來行走、眾人驚奇讚頌天主",
+    "status": "review"
   }
 ]
