@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>耶穌受洗｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>耶穌受洗</h1><p>場景反推：約旦河清晨、蘆葦礁石、若翰捧水、天開光束、聖神如鴿下降。</p>
+<img class="scene" src="baptism-scene.webp" alt="耶穌受洗主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+
+<section class="card"><h2>四福音翻牌對照</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+
+<section class="card"><h2>串珠摺疊</h2>
+<details><summary>曠野試探緊接（經文）</summary><p>受洗後聖神引耶穌到曠野受試探：瑪 4、谷 1:12-13、路 4。</p></details>
+<details><summary>父的聲音再現（經文）</summary><p>顯聖容瑪 17:5「這是我的愛子，你們要聽從他」，與受洗聲音呼應。</p></details>
+<details><summary>天主的羔羊（經文）</summary><p>若 1:29 若翰作證，連到出谷紀逾越羔羊與依撒意亞受苦僕人。</p></details>
+<details><summary>鴿子與新創造（推論）</summary><p>推論：創 1:2 與創 8 鴿子串到受洗屬解經推論，非經文原話。</p></details>
+</section>
+
+<section class="card"><h2>四福音覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。含五餅二魚與耶穌受洗兩主題。</p>
+<div id="cov"></div><p id="covMsg"></p></section>
+
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈瑪竇福音〉第 3 章、〈馬爾谷福音〉第 1 章、〈路加福音〉第 3 章、〈若望福音〉第 1 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["若翰在約旦河宣講悔改的洗禮（瑪 3:1-12）","耶穌從加里肋亞來到約旦河（瑪 3:13）","若翰推辭：我本來需要受你的洗（瑪 3:14）","耶穌受洗後從水裡上來，天開了（瑪 3:16）","聖神如鴿子降下，停在他身上（若 1:32）","父的聲音：這是我的愛子，我所喜悅的（瑪 3:17）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["瑪竇 3:13-17","若翰推辭、滿全義德、聲音對眾人說這是我的愛子"],
+["馬爾谷 1:9-11","天裂開、聲音直接對耶穌說你是我的愛子"],
+["路加 3:21-22","眾百姓受洗、耶穌祈禱中天開、聖神形如鴿子"],
+["若望 1:29-34","若翰作證天主的羔羊、看見聖神停在他身上"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["瑪竇福音",28,[3,4,14,15,17,26]],["馬爾谷福音",16,[1,6,8,14]],["路加福音",24,[3,4,9,22]],["若望福音",21,[1,6]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name;cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent=`已錨定 ${doneTotal} / ${total} 章，待補 ${total-doneTotal} 章。`;
+</script></body></html>
