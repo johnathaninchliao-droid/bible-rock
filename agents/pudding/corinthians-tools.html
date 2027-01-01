@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格林多前後書｜串珠與覆蓋表</title>
+<style>
+body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.sub{color:#6b5636;line-height:1.6}
+.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+button{border:0;background:#c9973f;color:#171208;font-weight:700;border-radius:999px;padding:10px 18px;font-size:1rem;cursor:pointer;margin:4px}
+.dominoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.domino{background:#fff8ea;border:2px solid #c9973f;border-radius:14px;padding:16px;min-height:130px;transition:transform .5s,background .5s;transform-origin:bottom right}
+.domino.fall{transform:rotate(7deg);background:#fde8e8;border-color:#c0392b}
+.grid{display:flex;flex-wrap:wrap;gap:6px}.cell{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#e8dcc0;font-weight:700}
+.cell.done{background:#8fd18b}.cell.todo{background:#f2b879}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}img{width:100%;border-radius:16px}
+</style></head><body><main>
+<h1>格林多前後書｜串珠</h1>
+<p class="sub">事件入口：保祿寫信、派人送信、教會回應。串珠連出去，覆蓋表確保經文不漏。</p>
+<figure style="margin:0"><img src="corinthians-scene.webp" alt="格林多前後書主場景示意圖">
+<figcaption class="sub">主場景示意圖：保祿寫信、弟茂德與弟鐸準備送信、募款錢袋、格林多港（示意圖）</figcaption></figure>
+
+<section class="card"><h2>邏輯骨牌（格前 15 章）</h2>
+<div class="dominoes" id="dominoes"></div>
+<button id="push">推倒第一張骨牌</button><button id="reset">重新立起</button><p id="msg"></p></section>
+
+<section class="card"><h2>六條串珠線</h2><div id="lines"></div></section>
+
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被串珠錨定，橘＝待補。格前 16 章、格後 13 章逐章標記，不漏經文。</p>
+<h3>格林多前書</h3><div class="grid" id="cov1"></div>
+<h3>格林多後書</h3><div class="grid" id="cov2"></div>
+<p id="covMsg"></p></section>
+
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈格林多前書〉〈格林多後書〉。</footer>
+</main><script>
+const dominoData=[["前提","若基督沒有復活"],["後果 01","我們的宣講便是空的（15:14）"],["後果 02","你們的信仰也是空的（15:14）"],["後果 03","亡者也喪亡了（15:18）"],["終極結論","信仰根基全盤崩塌"]];
+const D=document.getElementById('dominoes');
+dominoData.forEach(([a,b])=>{const d=document.createElement('div');d.className='domino';d.innerHTML=`<b>${a}</b><br>${b}`;D.appendChild(d)});
+document.getElementById('push').onclick=()=>{[...D.children].forEach((d,i)=>setTimeout(()=>d.classList.add('fall'),i*350));
+setTimeout(()=>document.getElementById('msg').textContent='骨牌全數倒下！若無復活，信仰根基將全盤崩塌。',dominoData.length*350)};
+document.getElementById('reset').onclick=()=>{[...D.children].forEach(d=>d.classList.remove('fall'));document.getElementById('msg').textContent='骨牌已重新立起。'};
+
+const lines=[["人物線","保祿、弟茂德（格前 16:10）、弟鐸（格後 7:6）、史德法納一家（格前 16:15）、阿頗羅（格前 3:6）"],
+["募款線","格前 16:1-4 交代 → 格後 8-9 章催辦，前後對照"],
+["復活線","格前 15 章論證 → 格後 4-5 章苦難與復活盼望"],
+["聖體線","格前 10-11 章 → 最後晚餐（瑪 26、谷 14、路 22）"],
+["使徒權柄線","格前 9 章自辯 → 格後 10-13 章更激烈"],
+["紀律與寬恕線","格前 5 章處置 → 格後 2 章寬恕復合"]];
+const L=document.getElementById('lines');
+lines.forEach(([a,b])=>{const d=document.createElement('details');d.style.padding='10px 0';d.innerHTML=`<summary style="cursor:pointer;font-weight:700">${a}</summary><p>${b}</p>`;L.appendChild(d)});
+
+const done1=new Set([3,5,9,10,11,15,16]);const done2=new Set([2,4,5,7,8,9,10,11,12,13]);
+function cov(id,n,done){const g=document.getElementById(id);for(let i=1;i<=n;i++){const c=document.createElement('div');c.className='cell '+(done.has(i)?'done':'todo');c.textContent=i;c.title=done.has(i)?'已錨定':'待補';g.appendChild(c)}}
+cov('cov1',16,done1);cov('cov2',13,done2);
+document.getElementById('covMsg').textContent=`已錨定 ${done1.size+done2.size} / 29 章，待補 ${29-done1.size-done2.size} 章，逐章補串珠直到全覆蓋。`;
+</script></body></html>

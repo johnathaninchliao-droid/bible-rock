@@ -1,0 +1,41 @@
+{
+  "id": "corinthians",
+  "title": "格林多前後書串珠",
+  "subtitle": "保祿寫信、派人送信、教會回應；事件入口加卷章覆蓋表",
+  "status": "review",
+  "passages": [
+    {
+      "book": "格林多前書",
+      "ref": "15:12-58",
+      "unique_points": [
+        "復活論證骨牌",
+        "七重對照"
+      ],
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao"
+    },
+    {
+      "book": "格林多後書",
+      "ref": "8-9",
+      "unique_points": [
+        "募款催辦"
+      ],
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao"
+    }
+  ],
+  "crossrefs": [],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "弟鐸",
+    "史德法納"
+  ],
+  "places": [
+    "格林多",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "復活",
+    "募款",
+    "聖體"
+  ]
+}

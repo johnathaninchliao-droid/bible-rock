@@ -3,6 +3,12 @@
     "id": "loaves-and-fishes",
     "title": "五餅二魚",
     "subtitle": "四福音串珠",
-    "status": "draft"
+    "status": "review"
+  },
+  {
+    "id": "corinthians",
+    "title": "格林多前後書串珠",
+    "subtitle": "保祿寫信、派人送信、教會回應；事件入口加卷章覆蓋表",
+    "status": "review"
   }
 ]
