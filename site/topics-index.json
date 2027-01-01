@@ -210,9 +210,27 @@
     "status": "review"
   },
   {
+    "id": "paul-ephesus",
+    "title": "保祿厄弗所與阿爾特米",
+    "subtitle": "宗徒大事錄串珠：若翰門徒受聖神、提郎諾學堂、銀匠底默特琉、劇場暴動",
+    "status": "review"
+  },
+  {
     "id": "paul-athens",
     "title": "保祿在雅典",
     "subtitle": "宗徒大事錄串珠：滿城偶像、未識之神祭壇、阿勒約帕哥演講、復活爭論",
+    "status": "review"
+  },
+  {
+    "id": "philippi-prison",
+    "title": "保祿西拉斐理伯監獄",
+    "subtitle": "宗徒大事錄串珠：里狄雅受洗、占卜婢女、夜半歌唱地震、獄卒全家受洗",
+    "status": "review"
+  },
+  {
+    "id": "paul-corinth",
+    "title": "保祿格林多與加里雍",
+    "subtitle": "宗徒大事錄串珠：帳棚作坊、會堂辯論、夜間神視不要害怕、加里雍不受理",
     "status": "review"
   },
   {

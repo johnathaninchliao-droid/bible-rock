@@ -1,0 +1,53 @@
+{
+  "id": "paul-corinth",
+  "title": "保祿格林多與加里雍",
+  "subtitle": "宗徒大事錄串珠：帳棚作坊、會堂辯論、夜間神視不要害怕、加里雍不受理",
+  "status": "review",
+  "scene": "agents/pudding/corinthstay-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/corinthstay-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 18:1-17",
+      "note": "保祿到格林多，住阿桂拉與普黎史拉家同作帳棚，每安息日在會堂辯論；主夜間神視說不要害怕、這城有許多我的人；猶太人拉他到加里雍法庭，總督不受理宗教爭論",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "織帳棚的手",
+      "type": "推論",
+      "note": "宗 18:3 同業織帳棚，推論串依撒意亞 41 天主扶持僕人——經文未明引，標推論"
+    },
+    {
+      "title": "不要害怕",
+      "type": "經文",
+      "note": "宗 18:9-10 夜間神視，對照宗 27:24 保祿在風暴中同得安慰"
+    },
+    {
+      "title": "格林多教會起頭",
+      "type": "經文",
+      "note": "宗 18:8 會堂長克黎斯頗全家信主，對照格前 1 保祿寫給格林多教會"
+    }
+  ],
+  "people": [
+    "保祿",
+    "阿桂拉",
+    "普黎史拉",
+    "加里雍"
+  ],
+  "places": [
+    "格林多",
+    "會堂",
+    "法庭"
+  ],
+  "themes": [
+    "帳棚",
+    "不要害怕",
+    "法庭"
+  ]
+}

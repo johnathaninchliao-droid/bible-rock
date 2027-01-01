@@ -1,0 +1,53 @@
+{
+  "id": "paul-ephesus",
+  "title": "保祿厄弗所與阿爾特米",
+  "subtitle": "宗徒大事錄串珠：若翰門徒受聖神、提郎諾學堂、銀匠底默特琉、劇場暴動",
+  "status": "review",
+  "scene": "agents/pudding/ephesusriot-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephesusriot-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 19:1-41",
+      "note": "保祿到厄弗所，十二名若翰門徒領受聖神；提郎諾學堂辯論兩年，行奇蹟、焚燒邪術書；銀匠底默特琉怕阿爾特米神廟生意受損，煽動群眾擠進劇場喊厄弗所人的阿爾特米偉大，書記勸散",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_19_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "人手造的偶像",
+      "type": "推論",
+      "note": "宗 19:26 保祿說人手造的不是神，推論串聖詠 115 偶像有口不能言——經文未明引，標推論"
+    },
+    {
+      "title": "焚燒邪術書",
+      "type": "經文",
+      "note": "宗 19:19 書價五萬銀錢公開焚燒，對照申 18 禁行邪術"
+    },
+    {
+      "title": "厄弗所教會",
+      "type": "經文",
+      "note": "宗 19 兩年教導，對照厄弗所書寫給此教會、默 2 厄弗所教會書信"
+    }
+  ],
+  "people": [
+    "保祿",
+    "底默特琉",
+    "阿桂拉",
+    "普黎史拉"
+  ],
+  "places": [
+    "厄弗所",
+    "劇場",
+    "阿爾特米神廟"
+  ],
+  "themes": [
+    "聖神",
+    "偶像",
+    "暴動"
+  ]
+}

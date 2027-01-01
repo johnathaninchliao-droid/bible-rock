@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保祿西拉斐理伯監獄｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>保祿西拉斐理伯監獄</h1><p>場景反推：夜裡石牢中保祿與西拉腳上木枷歌唱，地震鎖鏈鬆開，獄卒舉燈跪下。</p>
+<img class="scene" src="philippi-scene.webp" alt="保祿西拉斐理伯監獄主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+<section class="card"><h2>重點翻牌</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+<section class="card"><h2>串珠摺疊</h2>
+<details><summary>夜裡歌頌的天主（推論）</summary><p>宗 16:25 夜半祈禱歌唱，推論串聖詠 34 讚頌拯救者——經文未明引，標推論</p></details>
+<details><summary>羅馬公民身分（經文）</summary><p>宗 16:37 保祿指出未審先鞭打羅馬公民，對照宗 22:25 再次主張公民權</p></details>
+<details><summary>里狄雅與獄卒兩家（經文）</summary><p>宗 16:15 與 16:33 兩次全家受洗，斐理伯教會由此兩家起頭</p></details>
+</section>
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。本頁只列涉及書卷：宗徒大事錄。<a href="coverage-all.html">全站總覆蓋表</a></p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈宗徒大事錄〉第 16 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["保祿渡海到馬其頓，來到斐理伯，河邊向婦女講道（宗 16:11-13）", "里狄雅心開領受，全家受洗，請保祿住她家（宗 16:14-15）", "占卜婢女被趕出惡神，主人失去收入，誣告保祿西拉（宗 16:16-21）", "二人被鞭打下獄，腳上木枷（宗 16:22-24）", "夜半祈禱歌唱，地震、牢門全開、鎖鏈鬆開（宗 16:25-26）", "獄卒要自殺被攔住，全家受洗；保祿主張羅馬公民權，官長親自送出（宗 16:27-40）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["里狄雅", "賣紫紅布的婦人，全家受洗（宗 16:14-15）"], ["夜半歌唱", "木枷中祈禱歌唱，囚犯都側耳聽（宗 16:25）"], ["我該做什麼", "獄卒問：我該做什麼才可得救？答：信主耶穌（宗 16:30-31）"], ["公民權", "未審先打羅馬公民，官長害怕親自送出（宗 16:37-39）"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["宗徒大事錄", 28, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name+'（已錨定 '+done.length+' / '+n+' 章）';cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent='本頁涉及書卷已錨定 '+books.reduce((s,b)=>s+b[2].length,0)+' / '+books.reduce((s,b)=>s+b[1],0)+' 章，逐章補串珠直到全覆蓋。';
+</script></body></html>

@@ -1,0 +1,52 @@
+{
+  "id": "philippi-prison",
+  "title": "保祿西拉斐理伯監獄",
+  "subtitle": "宗徒大事錄串珠：里狄雅受洗、占卜婢女、夜半歌唱地震、獄卒全家受洗",
+  "status": "review",
+  "scene": "agents/pudding/philippi-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/philippi-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 16:11-40",
+      "note": "保祿到斐理伯，里狄雅全家受洗；趕出占卜婢女的惡神後與西拉被鞭打下獄，夜半祈禱歌唱時地震、牢門全開，獄卒全家信主受洗，次日官長親自送出",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_16_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "夜裡歌頌的天主",
+      "type": "推論",
+      "note": "宗 16:25 夜半祈禱歌唱，推論串聖詠 34 讚頌拯救者——經文未明引，標推論"
+    },
+    {
+      "title": "羅馬公民身分",
+      "type": "經文",
+      "note": "宗 16:37 保祿指出未審先鞭打羅馬公民，對照宗 22:25 再次主張公民權"
+    },
+    {
+      "title": "里狄雅與獄卒兩家",
+      "type": "經文",
+      "note": "宗 16:15 與 16:33 兩次全家受洗，斐理伯教會由此兩家起頭"
+    }
+  ],
+  "people": [
+    "保祿",
+    "西拉",
+    "里狄雅"
+  ],
+  "places": [
+    "斐理伯",
+    "監獄"
+  ],
+  "themes": [
+    "歌唱",
+    "地震",
+    "受洗",
+    "公民權"
+  ]
+}
