@@ -54,9 +54,27 @@
     "status": "review"
   },
   {
+    "id": "paul-athens",
+    "title": "保祿在雅典",
+    "subtitle": "宗徒大事錄串珠：滿城偶像、未識之神祭壇、阿勒約帕哥演講、復活爭論",
+    "status": "review"
+  },
+  {
     "id": "paul-first-journey",
     "title": "保祿第一次傳教旅程",
     "subtitle": "宗徒大事錄串珠：安提約基雅出發、塞浦路斯、丕息狄雅、呂斯特辣",
+    "status": "review"
+  },
+  {
+    "id": "paul-arrest",
+    "title": "保祿被捕與上訴凱撒",
+    "subtitle": "宗徒大事錄串珠：聖殿騷動、台階申辯、公議會分裂、費斯托前上訴凱撒",
+    "status": "review"
+  },
+  {
+    "id": "jerusalem-council",
+    "title": "耶路撒冷會議",
+    "subtitle": "宗徒大事錄串珠：外邦人是否守梅瑟法律、伯多祿作證、雅各伯裁決、會議書信",
     "status": "review"
   },
   {

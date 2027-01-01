@@ -1,0 +1,52 @@
+{
+  "id": "paul-athens",
+  "title": "保祿在雅典",
+  "subtitle": "宗徒大事錄串珠：滿城偶像、未識之神祭壇、阿勒約帕哥演講、復活爭論",
+  "status": "review",
+  "scene": "agents/pudding/athens-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/athens-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 17:16-34",
+      "note": "保祿見滿城偶像心神煩惱，在會堂與市集辯論，厄丕鳩魯與斯多噶哲學家帶他到阿勒約帕哥；他從未識之神祭壇講起，宣講創造天地的主、死人復活，有人譏笑、有人信從",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_17_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創造天地的主",
+      "type": "經文",
+      "note": "宗 17:24-25 創造宇宙及其中萬有的天主不住人手建的殿宇，串創世紀 1 創造"
+    },
+    {
+      "title": "外邦人的光明",
+      "type": "經文",
+      "note": "依撒意亞 42:6 立你作萬民的光明，保祿在外邦文化中心宣講"
+    },
+    {
+      "title": "復活的絆腳石",
+      "type": "經文",
+      "note": "宗 17:32 一聽死人復活有人譏笑，對照格前 15 復活宣講"
+    }
+  ],
+  "people": [
+    "保祿",
+    "狄約尼削",
+    "達瑪黎"
+  ],
+  "places": [
+    "雅典",
+    "阿勒約帕哥"
+  ],
+  "themes": [
+    "未識之神",
+    "創造",
+    "復活",
+    "哲學家"
+  ]
+}

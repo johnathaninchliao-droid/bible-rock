@@ -1,0 +1,74 @@
+{
+  "id": "paul-arrest",
+  "title": "保祿被捕與上訴凱撒",
+  "subtitle": "宗徒大事錄串珠：聖殿騷動、台階申辯、公議會分裂、費斯托前上訴凱撒",
+  "status": "review",
+  "scene": "agents/pudding/arrest-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/arrest-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 21:27-22:29",
+      "note": "亞細亞猶太人煽動群眾，保祿在聖殿被捕，千夫長救出；在台階上用希伯來話申辯述皈依經過，群眾聽到外邦人就喊除掉他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_21_.html"
+    },
+    {
+      "ref": "宗徒大事錄 23:1-35",
+      "note": "公議會前因復活盼望法利塞人與撒杜塞人分裂，主夜間顯現勉勵往羅馬作證；姪子揭發暗殺陰謀，護送往凱撒勒雅",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_23_.html"
+    },
+    {
+      "ref": "宗徒大事錄 24:1-27",
+      "note": "斐理斯總督前受審，拖延兩年盼賄賂，保祿講正義節制將來審判使總督恐懼",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_24_.html"
+    },
+    {
+      "ref": "宗徒大事錄 25:1-27",
+      "note": "費斯托繼任，保祿拒回耶路撒冷受審，正式上訴凱撒；阿格黎帕王來訪聽審",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_25_.html"
+    },
+    {
+      "ref": "宗徒大事錄 26:1-32",
+      "note": "阿格黎帕前申辯述大馬士革異象與復活盼望，王說你險些說服我作基督徒；若不上訴凱撒本可釋放",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_26_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "耶穌受審的對照",
+      "type": "推論",
+      "note": "推論：宗 21-26 保祿在耶路撒冷被捕、公議會、總督前受審，與路 23 耶穌受審場景平行，是敘事對照推論，非經文原話"
+    },
+    {
+      "title": "捆鎖中的福音",
+      "type": "經文",
+      "note": "斐理伯書 1:12-14 保祿說我的遭遇更促進福音，捆鎖為基督已彰明"
+    },
+    {
+      "title": "往羅馬作證",
+      "type": "經文",
+      "note": "宗 23:11 主說你在耶路撒冷作證，也須在羅馬作證"
+    }
+  ],
+  "people": [
+    "保祿",
+    "千夫長",
+    "斐理斯",
+    "費斯托",
+    "阿格黎帕"
+  ],
+  "places": [
+    "耶路撒冷聖殿",
+    "凱撒勒雅"
+  ],
+  "themes": [
+    "上訴凱撒",
+    "復活盼望",
+    "作證",
+    "捆鎖"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jerusalem-council",
+  "title": "耶路撒冷會議",
+  "subtitle": "宗徒大事錄串珠：外邦人是否守梅瑟法律、伯多祿作證、雅各伯裁決、會議書信",
+  "status": "review",
+  "scene": "agents/pudding/council-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/council-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 15:1-35",
+      "note": "安提約基雅爭論割損，保祿巴爾納伯上耶路撒冷；伯多祿述天主給外邦人聖神，雅各伯引亞毛斯先知裁決，只囑戒避偶像祭物、血、窒死物與姦淫，會議書信送安提約基雅",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_15_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "迦拉達書的對照",
+      "type": "經文",
+      "note": "迦 2 保祿自述上耶路撒冷與柱石握手，外邦人傳教託付與他"
+    },
+    {
+      "title": "科爾乃略事件為據",
+      "type": "經文",
+      "note": "宗 10 伯多祿在科爾乃略家見聖神降在外邦人身上，宗 15:7-9 引為證據"
+    },
+    {
+      "title": "亞毛斯先知的預言",
+      "type": "經文",
+      "note": "宗 15:16-17 雅各伯引亞毛斯 9:11-12 重建達味帳幕，外邦人尋求上主"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "雅各伯",
+    "保祿",
+    "巴爾納伯"
+  ],
+  "places": [
+    "耶路撒冷",
+    "安提約基雅"
+  ],
+  "themes": [
+    "外邦人",
+    "割損",
+    "會議書信",
+    "聖神"
+  ]
+}
