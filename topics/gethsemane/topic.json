@@ -1,0 +1,68 @@
+{
+  "id": "gethsemane",
+  "title": "山園祈禱",
+  "subtitle": "三福音串珠：革責瑪尼、俯伏祈禱、門徒睡著",
+  "status": "review",
+  "scene": "agents/pudding/gethsemane-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/gethsemane-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 26:36-46",
+      "note": "革責瑪尼莊園，三次祈禱：我父，若是可能，免去這杯罷；門徒三次睡著",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_26_.html"
+    },
+    {
+      "ref": "馬爾谷福音 14:32-42",
+      "note": "稱阿爸，父啊；心靈固然切願，肉體卻軟弱",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_14_.html"
+    },
+    {
+      "ref": "路加福音 22:39-46",
+      "note": "獨有天使顯現加強他，汗如血滴滴在地上；只記一次祈禱",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_22_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠42憂悶",
+      "type": "經文",
+      "note": "聖詠42:6 我的靈魂，你為什麼憂悶，為什麼焦躁不安"
+    },
+    {
+      "title": "希伯來書5:7",
+      "type": "經文",
+      "note": "希5:7 基督大聲哀號流淚祈禱，因虔敬而蒙垂允"
+    },
+    {
+      "title": "受洗與顯聖容的父聲",
+      "type": "經文",
+      "note": "瑪3:17、17:5 父的聲音之後，山園是沉默中的順服"
+    },
+    {
+      "title": "亞當在園中與耶穌在園中",
+      "type": "推論",
+      "note": "推論：創3伊甸園不順服對照革責瑪尼順服屬解經推論"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "伯多祿",
+    "雅各伯",
+    "若望"
+  ],
+  "places": [
+    "革責瑪尼",
+    "橄欖山"
+  ],
+  "themes": [
+    "祈禱",
+    "順服",
+    "這杯",
+    "警醒"
+  ]
+}
