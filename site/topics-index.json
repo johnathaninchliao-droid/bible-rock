@@ -36,9 +36,21 @@
     "status": "review"
   },
   {
+    "id": "nicodemus",
+    "title": "尼苛德摩夜訪",
+    "subtitle": "若望串珠：夜裡來訪、由上而生、風隨意吹、舉起人子",
+    "status": "review"
+  },
+  {
     "id": "calming-storm",
     "title": "平息風浪",
     "subtitle": "三福音串珠：夜海風暴、耶穌斥責風浪、門徒驚奇",
+    "status": "review"
+  },
+  {
+    "id": "centurion-faith",
+    "title": "百夫長的信德",
+    "subtitle": "瑪路串珠：僕人癱瘓、托人求情、只說一句話、信德之大",
     "status": "review"
   },
   {
@@ -237,6 +249,12 @@
     "id": "triumphal-entry",
     "title": "榮進耶路撒冷",
     "subtitle": "四福音串珠：騎驢駒入城、棕櫚枝、賀三納、達味之子",
+    "status": "review"
+  },
+  {
+    "id": "samaritan-woman",
+    "title": "撒瑪黎雅婦人",
+    "subtitle": "若望串珠：正午井邊、活水、五個丈夫、朝拜父",
     "status": "review"
   },
   {

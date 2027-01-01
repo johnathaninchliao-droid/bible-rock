@@ -1,0 +1,51 @@
+{
+  "id": "samaritan-woman",
+  "title": "撒瑪黎雅婦人",
+  "subtitle": "若望串珠：正午井邊、活水、五個丈夫、朝拜父",
+  "status": "review",
+  "scene": "agents/pudding/wellwoman-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/wellwoman-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 4:1-42",
+      "note": "耶穌途經撒瑪黎雅，正午坐在雅各伯井旁，向婦人要水喝；誰喝我賜的水永遠不渴；婦人有過五個丈夫；時候到了，真正的朝拜者以心神以真理朝拜父；許多撒瑪黎雅人信了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀井邊相遇",
+      "type": "推論",
+      "note": "推論：創24 亞巴郎僕人在井邊遇黎貝加、創29 雅各伯井邊遇辣黑耳，井邊相遇是舊約敘事模式，串到若4屬推論"
+    },
+    {
+      "title": "依撒意亞救恩泉源",
+      "type": "經文",
+      "note": "依12:3 你們要愉快地從救恩的泉源汲水，與活水呼應"
+    },
+    {
+      "title": "聖神活水再現",
+      "type": "經文",
+      "note": "若7:37-39 誰渴到我這裡來喝，活水的江河從他心中流出，指聖神"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "撒瑪黎雅婦人"
+  ],
+  "places": [
+    "雅各伯井",
+    "息哈爾",
+    "撒瑪黎雅"
+  ],
+  "themes": [
+    "活水",
+    "朝拜",
+    "默西亞"
+  ]
+}

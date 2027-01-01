@@ -1,0 +1,54 @@
+{
+  "id": "centurion-faith",
+  "title": "百夫長的信德",
+  "subtitle": "瑪路串珠：僕人癱瘓、托人求情、只說一句話、信德之大",
+  "status": "review",
+  "scene": "agents/pudding/centurion-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/centurion-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 8:5-13",
+      "note": "百夫長親自來求：主，我的僕人癱瘓躺在家裡；我當不起你到我舍下來，只要你說一句話；耶穌驚奇說在以色列沒見過這樣大的信德",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_8_.html"
+    },
+    {
+      "ref": "路加福音 7:1-10",
+      "note": "百夫長托猶太長老去求，長老說他愛護民族、給我們修建會堂；又托朋友說我當不起你親自來；耶穌驚奇，僕人已痊癒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "瑪路平行記載",
+      "type": "經文",
+      "note": "瑪8百夫長親自來，路7托長老與朋友，獨有細節不混寫"
+    },
+    {
+      "title": "外邦人信德",
+      "type": "經文",
+      "note": "瑪15:28 客納罕婦人信德大，與百夫長同為外邦人信德範例"
+    },
+    {
+      "title": "依撒意亞萬民",
+      "type": "推論",
+      "note": "推論：依49:6 作萬民的光明，串到百夫長是推論，非經文原話"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "百夫長"
+  ],
+  "places": [
+    "葛法翁"
+  ],
+  "themes": [
+    "信德",
+    "權柄",
+    "外邦人"
+  ]
+}

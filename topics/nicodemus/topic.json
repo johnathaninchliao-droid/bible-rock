@@ -1,0 +1,50 @@
+{
+  "id": "nicodemus",
+  "title": "尼苛德摩夜訪",
+  "subtitle": "若望串珠：夜裡來訪、由上而生、風隨意吹、舉起人子",
+  "status": "review",
+  "scene": "agents/pudding/nicodemus-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/nicodemus-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 3:1-21",
+      "note": "法利塞人尼苛德摩夜裡來見耶穌；人除非由上而生，不能見天主的國；風隨意向那裡吹；梅瑟舉蛇，人子也要被舉起；天主這樣愛了世界",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "戶籍紀銅蛇",
+      "type": "經文",
+      "note": "戶21 梅瑟舉起銅蛇，被咬的人一瞻仰就得生存；若3:14 耶穌明引此事"
+    },
+    {
+      "title": "厄則克耳新心新神",
+      "type": "經文",
+      "note": "則36:26-27 賜新心、注入新神；若3 由水和聖神而生與此呼應"
+    },
+    {
+      "title": "尼苛德摩後續",
+      "type": "經文",
+      "note": "若7:50-51 他在公議會為耶穌說話；若19:39 他帶沒藥沉香來安葬耶穌"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "尼苛德摩"
+  ],
+  "places": [
+    "耶路撒冷"
+  ],
+  "themes": [
+    "重生",
+    "聖神",
+    "永生",
+    "光與黑暗"
+  ]
+}
