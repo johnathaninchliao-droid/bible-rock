@@ -143,7 +143,8 @@ function renderTagSection(title, eyebrow, values) {
     <section class="topic-section">
       <p class="eyebrow">${escapeHtml(eyebrow)}</p>
       <h2>${escapeHtml(title)}</h2>
-      <ul class="tag-list">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+      <style>.tag-link{display:inline-block;cursor:pointer;text-decoration:none;color:inherit;transition:background .15s,color .15s,transform .15s}.tag-link:hover{background:#c9973f;color:#171208;transform:translateY(-1px)}</style>
+      <ul class="tag-list">${items.map((item) => `<li style="padding:0"><a class="tag-link" style="padding:6px 12px;border-radius:999px" href="../index.html?q=${encodeURIComponent(item)}" title="看所有涉及「${escapeHtml(item)}」的主題">${escapeHtml(item)}</a></li>`).join("")}</ul>
     </section>
   `;
 }
@@ -251,8 +252,20 @@ function setupSearch() {
 
   form.onsubmit = (event) => {
     event.preventDefault();
+    const query = input.value.trim();
+    const url = new URL(location.href);
+    if (query) url.searchParams.set("q", query); else url.searchParams.delete("q");
+    history.replaceState(null, "", url);
     runSearch();
   };
+
+  const initialQuery = new URL(location.href).searchParams.get("q");
+  if (initialQuery) {
+    input.value = initialQuery;
+    runSearch().then(() => {
+      results.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
 }
 
 renderTopicIndex();
