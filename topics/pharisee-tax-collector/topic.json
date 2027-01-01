@@ -1,0 +1,41 @@
+{
+  "id": "pharisee-tax-collector",
+  "title": "法利塞人與稅吏祈禱",
+  "subtitle": "路加獨有串珠：聖殿兩人祈禱，一昂首自誇、一捶胸求憐，成義回家的是稅吏",
+  "status": "review",
+  "scene": "agents/pudding/taxprayer-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/taxprayer-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 18:9-14",
+      "note": "路加獨有：耶穌向自以為義而輕視別人的人講比喻；法利塞人站著自言自語祈禱，感謝天主自己不像別人勒索、不義、犯姦淫，也不像那稅吏，一週兩次禁食、什一捐獻；稅吏遠遠站著，連舉目望天都不敢，捶著胸說天主可憐我這個罪人；耶穌說稅吏回家比法利塞人更成義，凡高舉自己的必被貶抑，貶抑自己的必被高舉",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 51 痛悔者的祈禱",
+      "type": "推論",
+      "note": "推論：詠51痛悔者求天主按仁慈憐憫、洗淨罪過，與稅吏捶胸求憐的祈禱相呼應，屬主題推論，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "法利塞人",
+    "稅吏"
+  ],
+  "places": [
+    "聖殿"
+  ],
+  "themes": [
+    "祈禱",
+    "謙卑",
+    "成義",
+    "自義"
+  ]
+}
