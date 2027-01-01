@@ -1,0 +1,68 @@
+{
+  "id": "triumphal-entry",
+  "title": "榮進耶路撒冷",
+  "subtitle": "四福音串珠：騎驢駒入城、棕櫚枝、賀三納、達味之子",
+  "status": "review",
+  "scene": "agents/pudding/entry-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/entry-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 21:1-11",
+      "note": "牽驢和驢駒，群眾鋪衣砍樹枝，喊賀三納於達味之子；全城震動問這是誰",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_21_.html"
+    },
+    {
+      "ref": "馬爾谷福音 11:1-10",
+      "note": "驢駒從來沒有人騎過；前行後隨的人喊賀三納，達味祖先的王國應受讚頌",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_11_.html"
+    },
+    {
+      "ref": "路加福音 19:28-40",
+      "note": "門徒歡呼讚頌天主；法利塞人要求斥責門徒，耶穌說石頭也要呼喊；路加獨有",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_19_.html"
+    },
+    {
+      "ref": "若望福音 12:12-19",
+      "note": "群眾拿棕櫚枝迎接，喊賀三納、以色列的君王；門徒起初不明白，耶穌受光榮後才想起；若望獨有",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "君王騎驢而來",
+      "type": "經文",
+      "note": "匝加利亞9:9 看，你的君王到你這裡來，謙遜地騎著驢駒"
+    },
+    {
+      "title": "賀三納出處",
+      "type": "經文",
+      "note": "聖詠118:25-26 上主，求你救助；因上主之名而來的應受讚頌"
+    },
+    {
+      "title": "凱旋與十字架對照",
+      "type": "推論",
+      "note": "推論：入城歡呼與一週後十字架對照屬解經推論"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "群眾",
+    "法利塞人"
+  ],
+  "places": [
+    "耶路撒冷",
+    "橄欖山",
+    "貝特法革"
+  ],
+  "themes": [
+    "君王",
+    "賀三納",
+    "謙遜"
+  ]
+}

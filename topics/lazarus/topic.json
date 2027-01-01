@@ -1,0 +1,53 @@
+{
+  "id": "lazarus",
+  "title": "拉匝祿復活",
+  "subtitle": "若望福音串珠：我是復活、墳墓口呼喚、拉匝祿出來罷",
+  "status": "review",
+  "scene": "agents/pudding/lazarus-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/lazarus-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 11:1-44",
+      "note": "拉匝祿病死四天；瑪爾大宣信你是默西亞；耶穌哭了；移開石頭，呼喚拉匝祿出來罷，死者裹布走出（若望獨有）",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_11_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "枯骨復生",
+      "type": "經文",
+      "note": "厄則克耳37章 枯骨聽天主的話，氣息進入而復活"
+    },
+    {
+      "title": "死者聽見天主子的聲音",
+      "type": "經文",
+      "note": "若5:25-29 死者要聽見天主子的聲音，聽見的就要生存"
+    },
+    {
+      "title": "復活的初果",
+      "type": "推論",
+      "note": "推論：拉匝祿復活預示耶穌復活但拉匝祿仍會再死，屬解經推論"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "拉匝祿",
+    "瑪爾大",
+    "瑪利亞",
+    "多默"
+  ],
+  "places": [
+    "伯達尼",
+    "墳墓"
+  ],
+  "themes": [
+    "復活",
+    "生命",
+    "信德"
+  ]
+}

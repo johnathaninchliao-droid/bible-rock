@@ -76,5 +76,23 @@
     "title": "浪子回頭",
     "subtitle": "路加福音串珠：父親奔跑擁抱、死而復生、失而復得",
     "status": "review"
+  },
+  {
+    "id": "good-samaritan",
+    "title": "善良的撒瑪黎雅人",
+    "subtitle": "路加福音串珠：誰是我的近人、動了憐憫的心、你去照樣做罷",
+    "status": "review"
+  },
+  {
+    "id": "lazarus",
+    "title": "拉匝祿復活",
+    "subtitle": "若望福音串珠：我是復活、墳墓口呼喚、拉匝祿出來罷",
+    "status": "review"
+  },
+  {
+    "id": "triumphal-entry",
+    "title": "榮進耶路撒冷",
+    "subtitle": "四福音串珠：騎驢駒入城、棕櫚枝、賀三納、達味之子",
+    "status": "review"
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "id": "good-samaritan",
+  "title": "善良的撒瑪黎雅人",
+  "subtitle": "路加福音串珠：誰是我的近人、動了憐憫的心、你去照樣做罷",
+  "status": "review",
+  "scene": "agents/pudding/samaritan-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/samaritan-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 10:25-37",
+      "note": "法學士問誰是我的近人；司祭與肋未人繞道而過，撒瑪黎雅人動了憐憫的心，包紮、扶上驢、帶到客店照料；耶穌說你去照樣做罷（路加獨有）",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_10_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "愛天主在萬有之上",
+      "type": "經文",
+      "note": "申6:5 你當全心、全靈、全力愛上主你的天主，法學士答覆引用"
+    },
+    {
+      "title": "愛人如己",
+      "type": "經文",
+      "note": "肋19:18 應愛人如己，比喻把近人定義翻轉為主動施憐憫的人"
+    },
+    {
+      "title": "憐憫的心腸",
+      "type": "推論",
+      "note": "推論：撒瑪黎雅人動憐憫與耶穌多次動憐憫用詞相連，屬解經推論，非經文原話"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "法學士",
+    "撒瑪黎雅人",
+    "司祭",
+    "肋未人",
+    "客店主人"
+  ],
+  "places": [
+    "耶路撒冷",
+    "耶里哥",
+    "客店"
+  ],
+  "themes": [
+    "近人",
+    "憐憫",
+    "愛人如己"
+  ]
+}
