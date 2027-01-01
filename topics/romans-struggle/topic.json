@@ -1,0 +1,49 @@
+{
+  "id": "romans-struggle",
+  "title": "羅馬書：內心交戰",
+  "subtitle": "保祿書信串珠：我所願意的善我不去行，所不願意的惡我倒去做；誰能救我",
+  "status": "review",
+  "scene": "agents/pudding/struggle-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/struggle-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 7:1-25",
+      "note": "法律是神聖的，卻使罪顯露；我所願意的善我不去行，所不願意的惡我倒去做；感謝天主，藉我們的主耶穌基督",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 20 十誡",
+      "type": "經文",
+      "note": "羅 7:7 引十誡不可貪戀：法律叫人認識罪，法律本身是神聖、公義、良善的"
+    },
+    {
+      "title": "創世紀 3 原祖犯罪",
+      "type": "推論",
+      "note": "推論：羅 7 罪藉誡命誘惑人的寫法，與創 3 蛇的誘惑相呼應，非經文直接引用"
+    },
+    {
+      "title": "羅馬書 8 聖神釋放",
+      "type": "經文",
+      "note": "羅 7 的哀號在羅 8:1-2 得到回答：在基督內已不定罪，聖神的法律使人自由"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "法律",
+    "罪",
+    "內心交戰",
+    "釋放"
+  ]
+}

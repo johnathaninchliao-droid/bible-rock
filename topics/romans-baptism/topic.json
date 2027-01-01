@@ -1,0 +1,49 @@
+{
+  "id": "romans-baptism",
+  "title": "羅馬書：洗禮與新生命",
+  "subtitle": "保祿書信串珠：受洗歸於基督的死，與他同葬同復活，不再作罪的奴隸",
+  "status": "review",
+  "scene": "agents/pudding/romansbaptism-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/romansbaptism-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 6:1-23",
+      "note": "我們受洗歸於基督耶穌，就是受洗歸於他的死；與他同葬，是為度新生活；罪的工資是死亡，天主的恩賜是在基督內的永生",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "哥羅森書 2:12 同葬同復活",
+      "type": "經文",
+      "note": "哥 2:12 你們既因洗禮與基督一同埋葬，也因信德與他一同復活，與羅 6 同一意象"
+    },
+    {
+      "title": "格林多前書 12:13 一個聖神受洗",
+      "type": "經文",
+      "note": "格前 12:13 我們眾人都因一個聖神受了洗，成為一個身體"
+    },
+    {
+      "title": "若望福音 3:5 水和聖神而生",
+      "type": "經文",
+      "note": "若 3:5 人除非由水和聖神而生，不能進天主的國"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "洗禮",
+    "新生命",
+    "復活",
+    "恩寵"
+  ]
+}

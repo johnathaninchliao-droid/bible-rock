@@ -1,0 +1,50 @@
+{
+  "id": "romans-abraham",
+  "title": "羅馬書：亞巴郎的信德",
+  "subtitle": "保祿書信串珠：亞巴郎信了天主，算為他的正義；應許靠信德不靠法律",
+  "status": "review",
+  "scene": "agents/pudding/abraham-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/abraham-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 4:1-25",
+      "note": "亞巴郎信了天主，天主就以此算為他的正義；成義在受割損之前，應許是因信德而得，不是因法律",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 15 亞巴郎信了天主",
+      "type": "經文",
+      "note": "羅 4:3 直接引用創 15:6：亞巴郎信了天主，天主就以此算為他的正義"
+    },
+    {
+      "title": "創世紀 17 割損的盟約",
+      "type": "經文",
+      "note": "羅 4:11 說割損是信德正義的印記，亞巴郎先信後受割損"
+    },
+    {
+      "title": "迦拉達書 3 亞巴郎的子孫",
+      "type": "經文",
+      "note": "迦 3:7-9 有信德的人才是亞巴郎的子孫，與羅 4 同一論證"
+    }
+  ],
+  "people": [
+    "保祿",
+    "亞巴郎",
+    "撒辣"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "信德",
+    "應許",
+    "因信成義"
+  ]
+}

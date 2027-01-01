@@ -742,5 +742,23 @@
     "title": "羅馬書：聖神與嘆息",
     "subtitle": "保祿書信串珠：受造界一同嘆息，聖神親自代禱，愛永不隔絕",
     "status": "review"
+  },
+  {
+    "id": "romans-abraham",
+    "title": "羅馬書：亞巴郎的信德",
+    "subtitle": "保祿書信串珠：亞巴郎信了天主，算為他的正義；應許靠信德不靠法律",
+    "status": "review"
+  },
+  {
+    "id": "romans-baptism",
+    "title": "羅馬書：洗禮與新生命",
+    "subtitle": "保祿書信串珠：受洗歸於基督的死，與他同葬同復活，不再作罪的奴隸",
+    "status": "review"
+  },
+  {
+    "id": "romans-struggle",
+    "title": "羅馬書：內心交戰",
+    "subtitle": "保祿書信串珠：我所願意的善我不去行，所不願意的惡我倒去做；誰能救我",
+    "status": "review"
   }
 ]
