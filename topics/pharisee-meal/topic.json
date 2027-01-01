@@ -1,0 +1,48 @@
+{
+  "id": "pharisee-meal",
+  "title": "耶穌與法利塞人筵席",
+  "subtitle": "路加串珠：罪婦香液抹腳淚洗、五百與五十的債、筵席座位與請客之道",
+  "status": "review",
+  "scene": "agents/pudding/pharisee-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pharisee-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 7:36-50",
+      "note": "路加獨有：法利塞人西滿請耶穌吃飯，城裡罪婦帶玉瓶香液，站在耶穌背後腳邊哭，以淚濕他的腳、用頭髮擦乾、親吻腳並抹香液；西滿心裡嘀咕，耶穌講五百與五十德納兩個債戶的比喻，指出西滿沒給水洗腳、沒親吻、沒抹油，婦人卻樣樣做了；她的許多罪得了赦免，因為她愛得多",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_7_.html"
+    },
+    {
+      "ref": "路加福音 14:1-24",
+      "note": "路加獨有：安息日法利塞人首領家吃飯，耶穌治好水臌病人，教赴婚宴不要坐首位、免得被請到末位；請客不要只請親友富鄰，要請貧窮殘廢瘸腿瞎眼的人；大筵席比喻被請的人推辭，主人叫僕人到街巷領窮人進來坐滿屋子",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_14_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 51 懺悔與痛悔的心",
+      "type": "推論",
+      "note": "推論：詠51「天主你不輕看痛悔和謙卑的赤心」與罪婦淚洗腳的痛悔相呼應，屬主題推論，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "西滿",
+    "罪婦",
+    "法利塞人"
+  ],
+  "places": [
+    "法利塞人家",
+    "筵席"
+  ],
+  "themes": [
+    "赦罪",
+    "愛得多",
+    "謙卑",
+    "筵席"
+  ]
+}

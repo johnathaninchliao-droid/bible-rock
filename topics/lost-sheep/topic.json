@@ -1,0 +1,50 @@
+{
+  "id": "lost-sheep",
+  "title": "迷失的羊與失錢",
+  "subtitle": "路加瑪竇串珠：百羊失一牧人去找、十錢失一點燈掃地、找到歡喜請鄰人同樂",
+  "status": "review",
+  "scene": "agents/pudding/lostsheep-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/lostsheep-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 15:1-10",
+      "note": "路加獨有：稅吏罪人接近耶穌，法利塞人經師抱怨他接待罪人又同他們吃飯；耶穌講百羊失一，牧人留下九十九隻去找，找到了歡喜扛在肩上回家，請朋友鄰人同樂；婦人十個達瑪失一個，點燈打掃房子仔細尋找，找到請女友鄰人同樂；天上為一個罪人悔改的喜樂也是如此",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_15_.html"
+    },
+    {
+      "ref": "瑪竇福音 18:12-14",
+      "note": "瑪竇獨有：迷羊比喻放在小子與教會勸誡脈絡，牧人留下九十九隻上山找迷失的一隻，找到了比那九十九隻更歡喜；天父不願這些小子中任何一個喪亡（瑪18獨有收尾）",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄則克耳 34 天主親自尋找羊",
+      "type": "經文",
+      "note": "則34天主責備牧人只牧養自己，親自尋找失散的羊、領回、包紮受傷的；與迷羊比喻的牧人尋找同屬一線"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "牧人",
+    "婦人",
+    "法利塞人",
+    "稅吏"
+  ],
+  "places": [
+    "曠野",
+    "羊群",
+    "婦人家"
+  ],
+  "themes": [
+    "失而復得",
+    "悔改",
+    "喜樂",
+    "尋找"
+  ]
+}

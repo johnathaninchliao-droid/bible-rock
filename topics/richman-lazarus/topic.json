@@ -1,0 +1,46 @@
+{
+  "id": "richman-lazarus",
+  "title": "不義管家與富翁拉匝祿",
+  "subtitle": "路加獨有串珠：管家減債交友、不能事奉天主又事奉錢財、富翁門口拉匝祿",
+  "status": "review",
+  "scene": "agents/pudding/richlazarus-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/richlazarus-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 16:1-31",
+      "note": "路加獨有：不義管家被主人辭退前叫債戶減債交友，主人稱讚他精明；耶穌教以不義錢財交朋友、不能事奉天主又事奉錢財，法利塞人嗤笑；富翁穿紫紅袍天天奢華宴樂，窮人拉匝祿滿身瘡躺在門口想吃桌上碎屑，狗來舔瘡；兩人死後拉匝祿在亞巴郎懷裡得安慰，富翁在陰間受苦求水，深淵固定不能越過，亞巴郎說他們有梅瑟和先知聽從就夠了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_16_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "亞毛斯 6 安逸者的禍",
+      "type": "推論",
+      "note": "推論：亞6責備躺象牙床、宴樂飲酒卻不關心若瑟災難的安逸者，與富翁奢華不顧門口窮人相呼應，屬主題推論，非經文直接引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "管家",
+    "富翁",
+    "拉匝祿",
+    "亞巴郎",
+    "法利塞人"
+  ],
+  "places": [
+    "富翁家門口",
+    "亞巴郎懷裡",
+    "陰間"
+  ],
+  "themes": [
+    "錢財",
+    "精明",
+    "憐憫窮人",
+    "死後審判"
+  ]
+}
