@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>迦納婚宴｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>迦納婚宴</h1><p>場景反推：加里肋亞婚宴廳夜晚油燈、長桌賓客、前景六口石缸、僕人舀水、母親在旁。</p>
+<img class="scene" src="cana-scene.webp" alt="迦納婚宴主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+
+<section class="card"><h2>神蹟細節翻牌</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+
+<section class="card"><h2>串珠摺疊</h2>
+<details><summary>出谷紀水變血（經文）</summary><p>出 7 梅瑟使尼羅河水變血；迦納水變酒同為水被轉化，方向由災禍轉為喜樂。</p></details>
+<details><summary>最後晚餐的酒（經文）</summary><p>瑪 26:27-28、路 22:20「這是我的血」，迦納的酒預先指向聖體。</p></details>
+<details><summary>默示錄羔羊婚宴（經文）</summary><p>默 19:7-9 羔羊的婚宴到了，迦納婚宴是終末婚宴的預像。</p></details>
+<details><summary>母親在十字架下（經文）</summary><p>若 19:25-27 母親站在十字架旁；與迦納「我的時刻還沒有到」首尾呼應。</p></details>
+<details><summary>石缸潔淨禮儀的轉化（推論）</summary><p>推論：六口石缸原為取潔禮儀用水（若 2:6），水變酒象徵舊禮儀被新酒充滿，屬解經推論，非經文原話。</p></details>
+</section>
+
+<section class="card"><h2>四福音覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。含五餅二魚、耶穌受洗、曠野試探、迦納婚宴四主題。</p>
+<div id="cov"></div><p id="covMsg"></p></section>
+
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈若望福音〉第 2 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["第三天，加里肋亞迦納有婚宴，耶穌的母親在場（若 2:1）","酒缺了，母親對耶穌說：他們沒有酒了（若 2:3）","耶穌說：我的時刻還沒有到；母親對僕人說：他吩咐你們什麼，你們就做什麼（若 2:4-5）","六口石缸盛滿水，直到缸口（若 2:6-7）","僕人舀出來送給司席，水已變成酒（若 2:8-9）","這是耶穌所行的第一個神蹟，顯示了他的光榮，門徒信了他（若 2:11）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["六口石缸","原為猶太人取潔禮儀用水，每口可容兩三桶（若 2:6）"],
+["母親的話","他吩咐你們什麼，你們就做什麼（若 2:5）"],
+["司席的驚訝","你倒把好酒留到現在（若 2:10）"],
+["第一個神蹟","顯示了他的光榮，門徒信了他（若 2:11）"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["瑪竇福音",28,[3,4,14,15,17,26]],["馬爾谷福音",16,[1,6,8,14]],["路加福音",24,[3,4,9,22]],["若望福音",21,[1,2,6]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name;cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent=`已錨定 ${doneTotal} / ${total} 章，待補 ${total-doneTotal} 章。`;
+</script></body></html>
