@@ -1,0 +1,60 @@
+{
+  "id": "john-baptist",
+  "title": "若翰洗者宣講",
+  "subtitle": "三福音串珠：曠野呼聲、悔改結好果子、我用水洗他用聖神洗",
+  "status": "review",
+  "scene": "agents/pudding/johnbaptist-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/johnbaptist-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 3:1-12",
+      "note": "若翰在猶太曠野宣講天國臨近，穿駱駝毛衣腰束皮帶，吃蝗蟲野蜜；責法利塞撒杜塞毒蛇的種類，要結與悔改相稱的果子；我用水洗，那在我以後來的要用聖神及火洗",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_3_.html"
+    },
+    {
+      "ref": "馬爾谷福音 1:1-8",
+      "note": "福音起頭引依撒意亞曠野呼聲；全猶太耶路撒冷人出去，在約旦河受洗承認罪過；若翰說那比我強的在我以後來，我連俯身解鞋帶也不配",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html"
+    },
+    {
+      "ref": "路加福音 3:1-18",
+      "note": "凱撒提庇留十五年天主的話臨於若翰；宣講悔改的洗禮，群眾稅吏士兵逐一問我們該做什麼，答分衣分糧、不多索、不勒索；百姓猜他是否默西亞",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 40:3 曠野呼聲",
+      "type": "經文",
+      "note": "依40:3 有呼聲喊說在曠野預備上主的道路；三福音皆引為若翰身分"
+    },
+    {
+      "title": "瑪拉基亞 3 預備道路的使者",
+      "type": "經文",
+      "note": "拉3:1 看我派我的使者在我前面預備道路；谷1:2 與瑪11:10 引用"
+    },
+    {
+      "title": "若1 若翰作證天主羔羊",
+      "type": "經文",
+      "note": "若1:29 看天主的羔羊，除免世罪者；若翰指向耶穌"
+    }
+  ],
+  "people": [
+    "若翰洗者",
+    "耶穌"
+  ],
+  "places": [
+    "約旦河",
+    "猶太曠野"
+  ],
+  "themes": [
+    "悔改",
+    "洗禮",
+    "預備道路"
+  ]
+}

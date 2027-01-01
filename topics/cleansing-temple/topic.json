@@ -1,0 +1,65 @@
+{
+  "id": "cleansing-temple",
+  "title": "潔淨聖殿",
+  "subtitle": "四福音串珠：推翻兌換商桌子、我的殿是祈禱之所、拆毀這殿三天重建",
+  "status": "review",
+  "scene": "agents/pudding/cleansing-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/cleansing-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 21:12-17",
+      "note": "榮進耶路撒冷後入聖殿，趕走買賣的人，推翻兌換商桌子和賣鴿子的凳子，引經我的殿應稱為祈禱之所；瞎子瘸子來得治癒，兒童喊賀三納，司祭長經師惱怒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_21_.html"
+    },
+    {
+      "ref": "馬爾谷福音 11:15-19",
+      "note": "推翻桌子凳子，不許人拿器皿穿過聖殿；教訓引依56:7 與耶7:11 我的殿是萬民祈禱之所，你們竟作成賊窩；司祭長經師圖謀殺他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_11_.html"
+    },
+    {
+      "ref": "路加福音 19:45-48",
+      "note": "入聖殿趕走買賣的人，說我的殿是祈禱之所你們作成賊窩；天天在殿內教訓，百姓都懸心聽他，司祭長經師尋機下手",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_19_.html"
+    },
+    {
+      "ref": "若望福音 2:13-22",
+      "note": "逾越節前上耶路撒冷，用繩索作鞭趕牛羊，倒兌換商錢幣推翻桌子，對賣鴿子說不要把我父的殿宇作成市場；門徒想起詠69熱愛你殿宇之火；耶穌說拆毀這殿三天重建，指自己的身體",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 56:7 萬民祈禱之所",
+      "type": "經文",
+      "note": "依56:7 我的殿宇將稱為萬民的祈禱所；谷11:17 引用"
+    },
+    {
+      "title": "聖詠 69:10 熱愛你殿宇",
+      "type": "經文",
+      "note": "詠69:10 我對你殿宇的熱忱把我耗盡；若2:17 門徒想起此句"
+    },
+    {
+      "title": "耶肋米亞 7:11 賊窩",
+      "type": "經文",
+      "note": "耶7:11 這座歸我名下的殿宇在你們眼中成了賊窩嗎；對觀三卷引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "司祭長",
+    "經師"
+  ],
+  "places": [
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "祈禱之所",
+    "熱忱",
+    "聖殿身體"
+  ]
+}

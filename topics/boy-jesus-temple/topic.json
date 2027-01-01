@@ -1,0 +1,51 @@
+{
+  "id": "boy-jesus-temple",
+  "title": "耶穌十二歲在聖殿",
+  "subtitle": "路加福音串珠：逾越節上耶路撒冷、三天後聖殿尋獲、我必須在我父那裡",
+  "status": "review",
+  "scene": "agents/pudding/boyjesus-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/boyjesus-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 2:41-52",
+      "note": "每年逾越節父母上耶路撒冷；十二歲那年節後耶穌留下，父母走一天路才發現，三天後在聖殿教師中間尋獲，他聆聽發問，眾人驚奇；他說我必須在我父那裡，隨後同他們回納匝肋，順從他們，智慧身量增長",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "撒慕爾紀上 3 撒慕爾蒙召",
+      "type": "推論",
+      "note": "推論：少年撒慕爾在聖殿聽見天主呼喚、少年耶穌在聖殿顯露父子關係，兩者對照是解經推論，非經文原話"
+    },
+    {
+      "title": "路2:49 我必須在我父那裡",
+      "type": "經文",
+      "note": "路2:49 耶穌首次自稱天主為父；與若5:17-18 父子關係爭論串連"
+    },
+    {
+      "title": "路2:19,51 瑪利亞默存心中",
+      "type": "經文",
+      "note": "路2:19 與 2:51 兩次記瑪利亞把一切默存在心中反覆思想"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪利亞",
+    "若瑟"
+  ],
+  "places": [
+    "耶路撒冷聖殿",
+    "納匝肋"
+  ],
+  "themes": [
+    "聖殿",
+    "天父",
+    "智慧增長"
+  ]
+}

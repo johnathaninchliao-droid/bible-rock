@@ -102,6 +102,12 @@
     "status": "review"
   },
   {
+    "id": "boy-jesus-temple",
+    "title": "耶穌十二歲在聖殿",
+    "subtitle": "路加福音串珠：逾越節上耶路撒冷、三天後聖殿尋獲、我必須在我父那裡",
+    "status": "review"
+  },
+  {
     "id": "ascension",
     "title": "耶穌升天",
     "subtitle": "路加與宗徒大事錄串珠：橄欖山祝福、雲彩遮蔽、等候聖神",
@@ -141,6 +147,12 @@
     "id": "john-god-is-love",
     "title": "若望一書：天主是愛",
     "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
+    "status": "review"
+  },
+  {
+    "id": "john-baptist",
+    "title": "若翰洗者宣講",
+    "subtitle": "三福音串珠：曠野呼聲、悔改結好果子、我用水洗他用聖神洗",
     "status": "review"
   },
   {
@@ -231,6 +243,12 @@
     "id": "sower-parable",
     "title": "撒種比喻",
     "subtitle": "三福音串珠：路邊、石地、荊棘、好土四種心田",
+    "status": "review"
+  },
+  {
+    "id": "cleansing-temple",
+    "title": "潔淨聖殿",
+    "subtitle": "四福音串珠：推翻兌換商桌子、我的殿是祈禱之所、拆毀這殿三天重建",
     "status": "review"
   },
   {

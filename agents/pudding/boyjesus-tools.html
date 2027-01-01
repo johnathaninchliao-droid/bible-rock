@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>耶穌十二歲在聖殿｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>耶穌十二歲在聖殿</h1><p>場景反推（路2:41-52）：聖殿柱廊、少年耶穌坐教師中間聆聽發問、瑪利亞若瑟尋來。</p>
+<img class="scene" src="boyjesus-scene.webp" alt="耶穌十二歲在聖殿主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+<section class="card"><h2>翻牌對照</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+<section class="card"><h2>串珠摺疊</h2><details><summary>撒慕爾紀上 3 撒慕爾蒙召（推論）</summary><p>推論：少年撒慕爾在聖殿聽見天主呼喚、少年耶穌在聖殿顯露父子關係，兩者對照是解經推論，非經文原話</p></details><details><summary>路2:49 我必須在我父那裡（經文）</summary><p>路2:49 耶穌首次自稱天主為父；與若5:17-18 父子關係爭論串連</p></details><details><summary>路2:19,51 瑪利亞默存心中（經文）</summary><p>路2:19 與 2:51 兩次記瑪利亞把一切默存在心中反覆思想</p></details></section>
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被串珠錨定，橘＝待補。四福音 49/89、宗徒大事錄 17/28、默示錄 7/22，書信逐卷標記。</p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈路加福音〉第 2 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["父母每年逾越節上耶路撒冷，耶穌十二歲同行（路2:41-42）", "節期過後耶穌留下，父母走了一天路才發現不在隊伍中（路2:43-44）", "回耶路撒冷尋找，三天後在聖殿尋獲（路2:45-46）", "他坐在教師中間，聆聽他們，也向他們發問，眾人驚奇（路2:46-47）", "母親說你父親和我一直痛苦地找你；他答我必須在我父那裡（路2:48-49）", "同父母回納匝肋順從他們，智慧和身量增長（路2:51-52）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["路2 逾越節隊伍", "同鄉親戚結隊往返，孩童混在隊中"], ["路2 三天尋獲", "一天路程去、一天回、一日尋獲"], ["路2 教師中間", "聆聽又發問，聽眾驚奇他的智慧"], ["路2 父那裡", "首次表明與天父的獨特關係"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["瑪竇福音", 28, [1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 17, 21, 26, 27, 28]], ["馬爾谷福音", 16, [1, 2, 4, 6, 8, 9, 11, 14, 15, 16]], ["路加福音", 24, [1, 2, 3, 4, 5, 6, 8, 9, 10, 15, 19, 22, 23, 24]], ["若望福音", 21, [1, 2, 6, 11, 12, 13, 19, 20]], ["宗徒大事錄", 28, [1, 2, 3, 6, 7, 9, 10, 13, 14, 15, 17, 21, 22, 23, 24, 25, 26]], ["羅馬書", 16, [1, 3, 8]], ["迦拉達書", 6, [5]], ["厄弗所書", 6, [6]], ["斐理伯書", 4, [2, 4]], ["哥羅森書", 4, [1]], ["希伯來書", 13, [11, 12]], ["雅各伯書", 5, [2, 3]], ["伯多祿前書", 5, [2, 5]], ["若望一書", 5, [1, 4]], ["默示錄", 22, [1, 2, 3, 4, 5, 21, 22]]];[["瑪竇福音", 28, [1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 17, 21, 26, 27, 28]], ["馬爾谷福音", 16, [1, 2, 4, 6, 8, 9, 11, 14, 15, 16]], ["路加福音", 24, [1, 2, 3, 4, 5, 6, 8, 9, 10, 15, 19, 22, 23, 24]], ["若望福音", 21, [1, 2, 6, 11, 12, 13, 19, 20]], ["宗徒大事錄", 28, [1, 2, 3, 6, 7, 9, 10, 13, 14, 15, 17, 21, 22, 23, 24, 25, 26]], ["羅馬書", 16, [1, 3, 8]], ["迦拉達書", 6, [5]], ["厄弗所書", 6, [6]], ["斐理伯書", 4, [2, 4]], ["哥羅森書", 4, [1]], ["希伯來書", 13, [11, 12]], ["雅各伯書", 5, [2, 3]], ["伯多祿前書", 5, [2, 5]], ["若望一書", 5, [1, 4]], ["默示錄", 22, [1, 2, 3, 4, 5, 21, 22]]];
+const cov=document.getElementById('cov');let msgs=[];
+books.forEach(([name,n,done])=>{msgs.push(name+' '+done.length+'/'+n);
+const h=document.createElement('h3');h.textContent=name;cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent='已錨定：'+msgs.join('、')+'。';
+</script></body></html>
