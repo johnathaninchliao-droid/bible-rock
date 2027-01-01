@@ -1,0 +1,62 @@
+{
+  "id": "pilate-trial",
+  "title": "耶穌受審比拉多",
+  "subtitle": "四福音串珠：你是猶太人的君王嗎、巴辣巴、洗手、看這個人",
+  "status": "review",
+  "scene": "agents/pudding/pilate-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pilate-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 27:11-26",
+      "note": "比拉多問你是猶太人的君王嗎；群眾選巴辣巴，比拉多洗手說我對這義人的血無罪",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_27_.html"
+    },
+    {
+      "ref": "馬爾谷福音 15:1-15",
+      "note": "司祭長控告許多事，耶穌不再回答；比拉多為討好群眾釋放巴辣巴",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_15_.html"
+    },
+    {
+      "ref": "路加福音 23:1-25",
+      "note": "先送黑落德處受戲弄穿白衣送回；比拉多三次說查不出罪，群眾喊釘他在十字架上",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_23_.html"
+    },
+    {
+      "ref": "若望福音 18:28-19:16",
+      "note": "我的國不屬於這世界；比拉多問什麼是真理，鞭打後說看，這個人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞受苦僕人",
+      "type": "經文",
+      "note": "依53:7 被欺壓仍謙遜，猶如被牽去待宰的羔羊，不開口"
+    },
+    {
+      "title": "聖詠22義人受苦",
+      "type": "經文",
+      "note": "詠22 串到受難，瑪27:46 明引"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "比拉多",
+    "巴辣巴",
+    "黑落德"
+  ],
+  "places": [
+    "總督府",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "受審",
+    "真理",
+    "君王"
+  ]
+}

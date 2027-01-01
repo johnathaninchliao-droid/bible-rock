@@ -1,0 +1,61 @@
+{
+  "id": "anointing-bethany",
+  "title": "伯達尼傅油",
+  "subtitle": "三福音串珠：打破玉瓶、香液澆頭、門徒不悅、為安葬預先傅抹",
+  "status": "review",
+  "scene": "agents/pudding/anointing-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/anointing-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 26:6-13",
+      "note": "伯達尼癩病人西滿家，婦人把珍貴香液澆在耶穌頭上；門徒不悅，耶穌說她為安葬預先傅抹",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_26_.html"
+    },
+    {
+      "ref": "馬爾谷福音 14:3-9",
+      "note": "婦人打破玉瓶把香液澆在頭上；有人惱怒浪費，耶穌說她做了能做的，福音傳到哪裡都要述說她",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_14_.html"
+    },
+    {
+      "ref": "若望福音 12:1-8",
+      "note": "逾越節前六天在伯達尼，瑪利亞用一斤珍貴香液抹耶穌的腳並用頭髮擦乾，屋裡充滿香氣；猶達斯反對",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "雅歌香液意象",
+      "type": "推論",
+      "note": "推論：歌1香液馨香串到傅油是意象聯想，非經文原話"
+    },
+    {
+      "title": "安葬預先傅抹",
+      "type": "經文",
+      "note": "瑪26:12、谷14:8 耶穌親自把傅油連到自己的安葬"
+    },
+    {
+      "title": "窮人常與你們在一起",
+      "type": "經文",
+      "note": "瑪26:11、谷14:7、若12:8 三卷皆有此話"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪利亞",
+    "猶達斯",
+    "西滿"
+  ],
+  "places": [
+    "伯達尼"
+  ],
+  "themes": [
+    "傅油",
+    "安葬",
+    "香液"
+  ]
+}

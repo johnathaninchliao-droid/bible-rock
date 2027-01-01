@@ -1,0 +1,61 @@
+{
+  "id": "judas-peter-denial",
+  "title": "猶達斯出賣與伯多祿否認",
+  "subtitle": "福音串珠：親吻記號、三十銀錢、火堆旁三次否認、雞鳴痛哭",
+  "status": "review",
+  "scene": "agents/pudding/denial-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/denial-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 26:47-75",
+      "note": "猶達斯以親吻作記號交出耶穌；伯多祿在庭院三次否認，雞叫後想起耶穌的話，出去痛哭",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_26_.html"
+    },
+    {
+      "ref": "路加福音 22:47-62",
+      "note": "猶達斯走近要親吻，耶穌問你用親吻出賣人子嗎；主轉身注視伯多祿，伯多祿出去痛哭",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_22_.html"
+    },
+    {
+      "ref": "若望福音 18:1-27",
+      "note": "猶達斯領兵到園子，耶穌說我就是；伯多祿在門口與火旁三次否認，雞就叫了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "匝加利亞三十銀錢",
+      "type": "經文",
+      "note": "匝11:12-13 三十銀錢丟給陶工，瑪27:9-10 明引"
+    },
+    {
+      "title": "伯多祿復職",
+      "type": "經文",
+      "note": "若21:15-17 三次問你愛我嗎，對應三次否認"
+    },
+    {
+      "title": "猶達斯結局",
+      "type": "經文",
+      "note": "瑪27:3-5 後悔退銀自縊；宗1:18-19 另一記載，不混寫"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "猶達斯",
+    "伯多祿"
+  ],
+  "places": [
+    "革責瑪尼",
+    "大司祭庭院"
+  ],
+  "themes": [
+    "出賣",
+    "否認",
+    "痛哭"
+  ]
+}
