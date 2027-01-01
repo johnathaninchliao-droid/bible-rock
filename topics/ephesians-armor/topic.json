@@ -1,0 +1,55 @@
+{
+  "id": "ephesians-armor",
+  "title": "厄弗所書：天主的軍裝",
+  "subtitle": "保祿書信串珠：穿上天主的全副軍裝、抵抗魔鬼的陰謀、站穩",
+  "status": "review",
+  "scene": "agents/pudding/ephesians-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephesians-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "厄弗所書 6:10-18",
+      "note": "你們要穿上天主的全副軍裝，為能抵抗魔鬼的陰謀；以真理作帶束腰，以正義作護心甲，以和平的福音作鞋，拿信德作盾牌，戴救恩作頭盔，拿聖神作利劍，即天主的話",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 59:17 天主的軍裝",
+      "type": "經文",
+      "note": "依 59:17 天主穿上正義作護心甲，戴救恩作頭盔；弗 6 的軍裝圖像源自此處"
+    },
+    {
+      "title": "得撒洛尼前書 5:8 信德與愛德的護心甲",
+      "type": "經文",
+      "note": "得前 5:8 戴上信德和愛德作護心甲，以得救的希望作頭盔"
+    },
+    {
+      "title": "厄弗所書 2 在基督內的新人",
+      "type": "經文",
+      "note": "弗 2:10 我們是天主的化工，在基督耶穌內受造；軍裝是新人的裝備"
+    },
+    {
+      "title": "士兵圖像的來源",
+      "type": "推論",
+      "note": "推論：保祿寫信時身邊有羅馬士兵看守，軍裝比喻可能取材眼前所見，是推論，非經文原話"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄弗所信友"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "天主的軍裝",
+    "站穩",
+    "信德盾牌",
+    "天主的話"
+  ]
+}

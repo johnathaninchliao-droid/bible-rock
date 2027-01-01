@@ -1,0 +1,60 @@
+{
+  "id": "galatians-freedom",
+  "title": "迦拉達書：自由與聖神果實",
+  "subtitle": "保祿書信串珠：基督使我們獲得自由、不要再負奴隸的軛、聖神的果實",
+  "status": "review",
+  "scene": "agents/pudding/galatians-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/galatians-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "迦拉達書 5:1",
+      "note": "基督解救了我們，是為使我們獲得自由；所以你們要站穩，不要再讓奴隸的軛束縛住你們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_5_.html"
+    },
+    {
+      "ref": "迦拉達書 5:16-25",
+      "note": "隨聖神的引導行事，就不會滿足本性的私慾；聖神的果實是仁愛、喜樂、平安、忍耐、良善、溫和、忠信、柔和、節制",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀的自由",
+      "type": "推論",
+      "note": "推論：迦 5:1 自由與奴隸的軛，串到出谷紀以色列脫離埃及奴役，是解經推論，非經文原話"
+    },
+    {
+      "title": "若望福音 15 葡萄樹與枝條",
+      "type": "經文",
+      "note": "若 15:5 誰住在我內，我也住在他內，他就結許多果實，與聖神果實呼應"
+    },
+    {
+      "title": "羅馬書 8 聖神的生活",
+      "type": "經文",
+      "note": "羅 8:14 凡受天主聖神引導的，都是天主的子女，與迦 5 隨聖神行事同一路線"
+    },
+    {
+      "title": "迦拉達書 4 奴隸與子女",
+      "type": "經文",
+      "note": "迦 4:7 你已不再是奴隸，而是兒子；自由的身分先於自由的生活"
+    }
+  ],
+  "people": [
+    "保祿",
+    "迦拉達信友"
+  ],
+  "places": [
+    "迦拉達"
+  ],
+  "themes": [
+    "自由",
+    "聖神果實",
+    "奴隸的軛",
+    "隨聖神行事"
+  ]
+}

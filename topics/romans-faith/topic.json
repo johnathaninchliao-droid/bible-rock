@@ -1,0 +1,66 @@
+{
+  "id": "romans-faith",
+  "title": "羅馬書：因信成義",
+  "subtitle": "保祿書信串珠：福音是天主的德能、因信成義、聖神內的新生活",
+  "status": "review",
+  "scene": "agents/pudding/romans-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/romans-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 1:16-17",
+      "note": "我不以福音為恥，因為福音正是天主的德能，為使一切有信仰的人獲得救恩；義人因信德而生活",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_1_.html"
+    },
+    {
+      "ref": "羅馬書 3:21-26",
+      "note": "天主的正義藉對耶穌基督的信德，賜給一切信仰的人，不分彼此；眾人都犯了罪，都因基督的救贖白白成義",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_3_.html"
+    },
+    {
+      "ref": "羅馬書 8:1-39",
+      "note": "在基督耶穌內的人已不定罪；聖神使人成為天主的子女，呼喊阿爸，父啊；什麼也不能使我們與天主的愛隔絕",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_8_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "哈巴谷先知書 2:4 義人因信德而生活",
+      "type": "經文",
+      "note": "羅 1:17 直接引用哈 2:4，義人因信德而生活"
+    },
+    {
+      "title": "創世紀 15 亞巴郎的信德",
+      "type": "經文",
+      "note": "羅 4 引創 15:6 亞巴郎信了天主，天主就以此算為他的正義"
+    },
+    {
+      "title": "迦拉達書因信成義",
+      "type": "經文",
+      "note": "迦 2:16 人成義不是由於遵行法律，而是由於信耶穌基督，與羅馬書同一主題"
+    },
+    {
+      "title": "宗徒大事錄往羅馬作證",
+      "type": "經文",
+      "note": "宗 23:11 主說保祿須在羅馬作證；羅馬書是他未到羅馬前先寄去的信"
+    }
+  ],
+  "people": [
+    "保祿",
+    "亞巴郎"
+  ],
+  "places": [
+    "羅馬",
+    "格林多"
+  ],
+  "themes": [
+    "因信成義",
+    "福音",
+    "聖神",
+    "天主的愛"
+  ]
+}

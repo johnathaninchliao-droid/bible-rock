@@ -12,6 +12,12 @@
     "status": "review"
   },
   {
+    "id": "ephesians-armor",
+    "title": "厄弗所書：天主的軍裝",
+    "subtitle": "保祿書信串珠：穿上天主的全副軍裝、抵抗魔鬼的陰謀、站穩",
+    "status": "review"
+  },
+  {
     "id": "emmaus",
     "title": "厄瑪烏路上",
     "subtitle": "路加福音串珠：同行講解聖經、擘餅認出、心火熱",
@@ -108,6 +114,12 @@
     "status": "review"
   },
   {
+    "id": "galatians-freedom",
+    "title": "迦拉達書：自由與聖神果實",
+    "subtitle": "保祿書信串珠：基督使我們獲得自由、不要再負奴隸的軛、聖神的果實",
+    "status": "review"
+  },
+  {
     "id": "cana",
     "title": "迦納婚宴",
     "subtitle": "若望福音串珠：水變酒、六口石缸、第一個神蹟",
@@ -177,6 +189,12 @@
     "id": "temptation",
     "title": "曠野試探",
     "subtitle": "三福音串珠：石頭變餅、聖殿頂、萬國榮華",
+    "status": "review"
+  },
+  {
+    "id": "romans-faith",
+    "title": "羅馬書：因信成義",
+    "subtitle": "保祿書信串珠：福音是天主的德能、因信成義、聖神內的新生活",
     "status": "review"
   },
   {
