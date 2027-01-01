@@ -202,5 +202,23 @@
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
     "status": "review"
+  },
+  {
+    "id": "philippians-joy",
+    "title": "斐理伯書：喜樂與基督頌",
+    "subtitle": "監獄書信串珠：基督空虛自己、十字架、萬膝跪拜、主內常喜樂",
+    "status": "review"
+  },
+  {
+    "id": "colossians-christ",
+    "title": "哥羅森書：基督居首位",
+    "subtitle": "基督頌串珠：不可見天主的肖像、萬有受造、教會的頭、萬有與他和好",
+    "status": "review"
+  },
+  {
+    "id": "hebrews-faith",
+    "title": "希伯來書：信德的見證人",
+    "subtitle": "信德串珠：亞巴郎獻子、歷代見證人如雲彩、注視耶穌奔跑賽程",
+    "status": "review"
   }
 ]

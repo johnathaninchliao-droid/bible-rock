@@ -1,0 +1,57 @@
+{
+  "id": "philippians-joy",
+  "title": "斐理伯書：喜樂與基督頌",
+  "subtitle": "監獄書信串珠：基督空虛自己、十字架、萬膝跪拜、主內常喜樂",
+  "status": "review",
+  "scene": "agents/pudding/philippians-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/philippians-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "斐理伯書 2:5-11",
+      "note": "基督雖具有天主的形體，卻空虛自己取了奴僕形體，聽命至死且死在十字架上；天主舉揚他，萬膝跪拜、萬舌明認耶穌基督是主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "斐理伯書 4:4-7",
+      "note": "你們在主內應當常常喜樂；不要掛慮，祈禱懇求感謝，天主的平安保衛心思念慮",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 45 萬膝跪拜",
+      "type": "經文",
+      "note": "依45:23 萬膝向我跪拜，斐2:10-11 直接呼應"
+    },
+    {
+      "title": "若望福音 13 洗腳",
+      "type": "推論",
+      "note": "推論：基督取奴僕形體與洗腳奴僕姿態相串，屬解經推論，非經文原話"
+    },
+    {
+      "title": "宗徒大事錄 16 斐理伯監獄",
+      "type": "經文",
+      "note": "宗16 保祿在斐理伯被囚半夜祈禱唱歌，與喜樂書信背景相連"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "厄帕洛狄托"
+  ],
+  "places": [
+    "斐理伯",
+    "羅馬監獄"
+  ],
+  "themes": [
+    "喜樂",
+    "空虛自己",
+    "十字架",
+    "平安"
+  ]
+}

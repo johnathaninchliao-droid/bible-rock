@@ -1,0 +1,51 @@
+{
+  "id": "colossians-christ",
+  "title": "哥羅森書：基督居首位",
+  "subtitle": "基督頌串珠：不可見天主的肖像、萬有受造、教會的頭、萬有與他和好",
+  "status": "review",
+  "scene": "agents/pudding/colossians-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/colossians-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "哥羅森書 1:15-20",
+      "note": "他是不可見的天主的肖像，萬有在天上地上都藉他受造；他是教會身體的頭，萬有藉他與天主和好",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 1 創造",
+      "type": "經文",
+      "note": "創1 天主創造天地，哥1:16 萬有藉基督受造"
+    },
+    {
+      "title": "若望福音 1 聖言",
+      "type": "經文",
+      "note": "若1:1-3 萬有是藉聖言造成的，與哥1呼應"
+    },
+    {
+      "title": "厄弗所書 1 基督為首",
+      "type": "經文",
+      "note": "弗1:22 天主使基督作教會的元首"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "厄帕夫辣"
+  ],
+  "places": [
+    "哥羅森"
+  ],
+  "themes": [
+    "基督居首位",
+    "創造",
+    "教會的頭",
+    "和好"
+  ]
+}

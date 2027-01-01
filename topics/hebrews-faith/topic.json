@@ -1,0 +1,58 @@
+{
+  "id": "hebrews-faith",
+  "title": "希伯來書：信德的見證人",
+  "subtitle": "信德串珠：亞巴郎獻子、歷代見證人如雲彩、注視耶穌奔跑賽程",
+  "status": "review",
+  "scene": "agents/pudding/hebrews-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/hebrews-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "希伯來書 11",
+      "note": "信德是所希望之事的擔保；亞巴郎因信德獻上依撒格，歷代聖祖先知因信德行事",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_11_.html"
+    },
+    {
+      "ref": "希伯來書 12:1-2",
+      "note": "有如雲彩的見證人圍繞，卸下重擔與罪，堅忍奔跑賽程，注視信德的創始者耶穌",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 22 亞巴郎獻子",
+      "type": "經文",
+      "note": "創22 亞巴郎獻依撒格，希11:17-19 直接引用"
+    },
+    {
+      "title": "哈巴谷 2:4 義人因信德生活",
+      "type": "經文",
+      "note": "希10:38 引用哈2:4"
+    },
+    {
+      "title": "格林多前書 9 競賽",
+      "type": "推論",
+      "note": "推論：格前9:24 競技場賽跑意象與希12賽程相串，屬解經推論"
+    }
+  ],
+  "people": [
+    "亞巴郎",
+    "梅瑟",
+    "辣哈布",
+    "耶穌"
+  ],
+  "places": [
+    "競技場",
+    "摩黎雅山"
+  ],
+  "themes": [
+    "信德",
+    "見證人",
+    "堅忍",
+    "注視耶穌"
+  ]
+}
