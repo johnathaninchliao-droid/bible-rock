@@ -170,8 +170,7 @@ async function renderTopic() {
         ${topic.subtitle ? `<p class="subtitle">${escapeHtml(topic.subtitle)}</p>` : ""}
       </header>
       ${topic.scene ? `<figure style="margin:0 0 20px"><img src="../${escapeHtml(topic.scene)}" alt="主場景示意圖" style="width:100%;border-radius:16px;display:block"><figcaption class="muted">主場景示意圖（人物外貌與場景為想像）</figcaption></figure>` : ""}
-      <p style="display:flex;gap:10px;flex-wrap:wrap">${asArray(topic.tools).map(t=>`<a href="../${escapeHtml(t.href)}" style="background:#c9973f;color:#171208;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none">${escapeHtml(t.label)}</a>`).join("")}</p>
-      <p style="margin-top:28px"><a href="../agents/antigravity/index.html" style="background:#3d2c55;color:#f5ead6;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none">Antigravity 入口（1/8 回來做加分工具）</a></p><div class="topic-content">
+      <p style="display:flex;gap:10px;flex-wrap:wrap">${asArray(topic.tools).map(t=>`<a href="../${escapeHtml(t.href)}" style="background:#c9973f;color:#171208;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none">${escapeHtml(t.label)}</a>`).join("")}</p><div class="topic-content">
         ${renderPassages(topic.passages)}
         ${renderCrossrefs(topic.crossrefs)}
         ${renderTagSection("人物", "人物入口", topic.people)}
