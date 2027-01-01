@@ -1,0 +1,55 @@
+{
+  "id": "john-god-is-love",
+  "title": "若望一書：天主是愛",
+  "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
+  "status": "review",
+  "scene": "agents/pudding/johnlove-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/johnlove-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望一書 4:7-21",
+      "note": "親愛的，我們應該彼此相愛，因為愛是出於天主；天主是愛，那存留在愛內的，就存留在天主內；愛內沒有懼怕",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_4_.html"
+    },
+    {
+      "ref": "若望一書 1:5-7",
+      "note": "天主是光，在他內沒有一點黑暗；若在光中行走，如同他在光中一樣，我們彼此相通",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 13 新命令",
+      "type": "經文",
+      "note": "若13:34 我給你們一條新命令：你們該彼此相愛，若一4 承接"
+    },
+    {
+      "title": "格林多前書 13 愛的頌歌",
+      "type": "經文",
+      "note": "格前13 愛是含忍慈祥，永存不朽"
+    },
+    {
+      "title": "若望福音 15 彼此相愛",
+      "type": "經文",
+      "note": "若15:12 你們該彼此相愛，如同我愛了你們"
+    }
+  ],
+  "people": [
+    "若望",
+    "信徒團體"
+  ],
+  "places": [
+    "共融餐桌",
+    "石屋"
+  ],
+  "themes": [
+    "天主是愛",
+    "天主是光",
+    "彼此相愛"
+  ]
+}

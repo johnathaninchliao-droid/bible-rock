@@ -220,5 +220,23 @@
     "title": "希伯來書：信德的見證人",
     "subtitle": "信德串珠：亞巴郎獻子、歷代見證人如雲彩、注視耶穌奔跑賽程",
     "status": "review"
+  },
+  {
+    "id": "james-faith-works",
+    "title": "雅各伯書：信德與行為",
+    "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
+    "status": "review"
+  },
+  {
+    "id": "peter-living-stone",
+    "title": "伯多祿前書：活石與受苦",
+    "subtitle": "公函串珠：你們是活石、被棄的石頭成了屋角石、受苦後天主必堅固",
+    "status": "review"
+  },
+  {
+    "id": "john-god-is-love",
+    "title": "若望一書：天主是愛",
+    "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
+    "status": "review"
   }
 ]

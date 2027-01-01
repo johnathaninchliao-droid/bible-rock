@@ -1,0 +1,56 @@
+{
+  "id": "peter-living-stone",
+  "title": "伯多祿前書：活石與受苦",
+  "subtitle": "公函串珠：你們是活石、被棄的石頭成了屋角石、受苦後天主必堅固",
+  "status": "review",
+  "scene": "agents/pudding/peter-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/peter-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿前書 2:4-10",
+      "note": "親近活石基督，你們也如活石建為屬神的殿宇；被棄的石頭成了屋角石；你們是特選的種族、王家的司祭",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_2_.html"
+    },
+    {
+      "ref": "伯多祿前書 5:6-11",
+      "note": "在天主大能的手下自謙自卑，將一切掛慮交託；魔鬼如咆哮獅子尋找吞噬；受苦後天主必親自成全堅固",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 118 屋角石",
+      "type": "經文",
+      "note": "詠118:22 匠人棄而不用的石頭，反而成了屋角的基石，伯前2:7 引用"
+    },
+    {
+      "title": "依撒意亞 28 基石",
+      "type": "經文",
+      "note": "依28:16 我在熙雍安放一塊基石，伯前2:6 引用"
+    },
+    {
+      "title": "出谷紀 19 特選種族",
+      "type": "經文",
+      "note": "出19:5-6 司祭的國度，伯前2:9 承接"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "基督活石"
+  ],
+  "places": [
+    "耶路撒冷",
+    "屬神殿宇"
+  ],
+  "themes": [
+    "活石",
+    "受苦",
+    "堅固",
+    "王家司祭"
+  ]
+}

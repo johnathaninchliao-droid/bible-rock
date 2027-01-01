@@ -1,0 +1,56 @@
+{
+  "id": "james-faith-works",
+  "title": "雅各伯書：信德與行為",
+  "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
+  "status": "review",
+  "scene": "agents/pudding/james-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/james-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "雅各伯書 2:14-26",
+      "note": "人說自己有信德卻沒有行為有什麼益處；信德若沒有行為，本身便是死的；亞巴郎獻依撒格，辣哈布接待使者",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_2_.html"
+    },
+    {
+      "ref": "雅各伯書 3:1-12",
+      "note": "舌頭是小肢體卻能誇大；大船靠小舵轉向，小火能燃大森林；頌讚與咒罵不應同出於一口",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 22 亞巴郎獻子",
+      "type": "經文",
+      "note": "創22 亞巴郎獻依撒格，雅2:21 直接引用，信德與行為同行"
+    },
+    {
+      "title": "瑪竇福音 7 聽道行道",
+      "type": "經文",
+      "note": "瑪7:21-27 不是口稱主啊而是承行父旨意，建屋在磐石上"
+    },
+    {
+      "title": "魔鬼也信卻戰慄",
+      "type": "經文",
+      "note": "雅2:19 你信天主只有一個，魔鬼也信，卻戰慄"
+    }
+  ],
+  "people": [
+    "雅各伯",
+    "亞巴郎",
+    "辣哈布"
+  ],
+  "places": [
+    "地中海船",
+    "森林"
+  ],
+  "themes": [
+    "信德與行為",
+    "舌頭",
+    "成義"
+  ]
+}
