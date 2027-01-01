@@ -1,0 +1,41 @@
+{
+  "id": "good-shepherd",
+  "title": "耶穌是善牧",
+  "subtitle": "若望獨有串珠：羊的門、善牧捨掉性命、僱工與狼、別的羊",
+  "status": "review",
+  "scene": "agents/pudding/shepherd-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/shepherd-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望福音 10",
+      "note": "若望獨有：耶穌說我就是羊的門，凡從我進來的必得安全、找到草場；我是善牧，善牧為羊捨掉自己的性命，僱工看見狼來便棄羊逃跑；我認識我的羊，我的羊也認識我；我還有別的羊不在這羊棧裡，也該領他們來，合成一群歸一個牧人；耶穌又說我與父原是一體，猶太人拿石頭要砸他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_10_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄則克耳 34 天主親自牧養",
+      "type": "經文",
+      "note": "則34天主責備以色列牧人只牧養自己，宣佈要親自尋找、牧養自己的羊，並立一位牧人；若10耶穌自稱善牧承接此許諾"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "羊",
+    "僱工"
+  ],
+  "places": [
+    "耶路撒冷",
+    "羊圈"
+  ],
+  "themes": [
+    "善牧",
+    "羊的門",
+    "捨命"
+  ]
+}
