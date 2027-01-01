@@ -1,0 +1,54 @@
+{
+  "id": "peter-john-council",
+  "title": "伯多祿若望公議會前",
+  "subtitle": "宗徒大事錄串珠：公議會答辯、除他以外沒有救援、我們不得不說、團體祈禱地動",
+  "status": "review",
+  "scene": "agents/pudding/council-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/council-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 4:1-37",
+      "note": "伯多祿若望被捕，次日公議會前答辯；釋放後團體祈禱，地方震動，眾人一心一意分享財物",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠2君王與受傅者",
+      "type": "經文",
+      "note": "宗 4:25-26 團體祈禱引用詠2：萬國為什麼喧嚷，君王起來圖謀反抗上主與他的受傅者"
+    },
+    {
+      "title": "匠人棄石",
+      "type": "經文",
+      "note": "宗 4:11 引詠118：棄石成了屋角基石"
+    },
+    {
+      "title": "巴爾納伯賣田",
+      "type": "經文",
+      "note": "宗 4:36-37 巴爾納伯賣田把錢放在宗徒腳前，與後來阿納尼雅對照"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "若望",
+    "亞納斯",
+    "蓋法",
+    "巴爾納伯"
+  ],
+  "places": [
+    "耶路撒冷",
+    "公議會"
+  ],
+  "themes": [
+    "坦然宣講",
+    "耶穌的名",
+    "聖神",
+    "團體祈禱"
+  ]
+}

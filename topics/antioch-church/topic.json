@@ -1,0 +1,54 @@
+{
+  "id": "antioch-church",
+  "title": "安提約基雅教會與巴爾納伯",
+  "subtitle": "宗徒大事錄串珠：外邦人歸主、巴爾納伯找掃祿、門徒稱為基督徒、阿加波預言饑荒",
+  "status": "review",
+  "scene": "agents/pudding/antioch-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/antioch-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 11:1-30",
+      "note": "伯多祿向耶路撒冷解釋外邦人領聖神；分散門徒在安提約基雅向希臘人宣講，巴爾納伯往塔爾索找掃祿，一年教導，門徒稱為基督徒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_11_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞49外邦人之光",
+      "type": "推論",
+      "note": "依 49:6 作外邦人的光明、救恩達地極，與安提約基雅向希臘人宣講呼應，屬推論串連"
+    },
+    {
+      "title": "科爾乃略事件",
+      "type": "經文",
+      "note": "宗 11 章前半是宗10的覆述與辯護"
+    },
+    {
+      "title": "第一次傳教旅程",
+      "type": "經文",
+      "note": "宗 13 章安提約基雅教會差遣巴爾納伯與掃祿出發"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "巴爾納伯",
+    "掃祿",
+    "阿加波"
+  ],
+  "places": [
+    "安提約基雅",
+    "耶路撒冷",
+    "塔爾索"
+  ],
+  "themes": [
+    "基督徒",
+    "外邦人",
+    "教導",
+    "捐助"
+  ]
+}

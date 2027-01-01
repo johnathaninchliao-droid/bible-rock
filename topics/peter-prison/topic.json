@@ -1,0 +1,54 @@
+{
+  "id": "peter-prison",
+  "title": "伯多祿出監與雅各伯殉道",
+  "subtitle": "宗徒大事錄串珠：雅各伯被殺、伯多祿被囚、教會切切祈禱、天使解鎖鏈、黑落德被蟲咬死",
+  "status": "review",
+  "scene": "agents/pudding/prison-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/prison-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 12:1-25",
+      "note": "黑落德王殺雅各伯，囚伯多祿；教會切切祈禱，天使夜間領他出監；黑落德後在凱撒勒雅被蟲咬死",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀逾越夜",
+      "type": "推論",
+      "note": "宗12事發無酵節期間、天使夜間領出，與出12逾越夜出埃及呼應，屬推論串連"
+    },
+    {
+      "title": "伯多祿再被救",
+      "type": "經文",
+      "note": "宗 5:19 天使夜間開監門領宗徒出來，本章重演"
+    },
+    {
+      "title": "天主的話發揚",
+      "type": "經文",
+      "note": "宗 12:24 迫害者死，聖言卻發揚光大，與宗6:7、19:20同句式"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "雅各伯",
+    "黑落德",
+    "羅德",
+    "若望馬爾谷"
+  ],
+  "places": [
+    "耶路撒冷",
+    "凱撒勒雅"
+  ],
+  "themes": [
+    "祈禱",
+    "天使",
+    "迫害",
+    "出監"
+  ]
+}
