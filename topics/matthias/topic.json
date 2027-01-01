@@ -1,0 +1,48 @@
+{
+  "id": "matthias",
+  "title": "宗徒選立瑪弟亞",
+  "subtitle": "宗徒大事錄串珠：樓房祈禱、伯多祿講解聖經、抽籤選立第十二位宗徒",
+  "status": "review",
+  "scene": "agents/pudding/matthias-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/matthias-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 1:15-26",
+      "note": "伯多祿在約一百二十位弟兄中站起來，講解猶達斯的結局，提出候選人條件：從若翰施洗到耶穌升天一直與宗徒同行、作復活見證的人；眾人祈禱後抽籤，瑪弟亞被選，列入十一位宗徒中",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 69 與 109 應驗",
+      "type": "經文",
+      "note": "宗 1:20 明引聖詠：「願他的住所變成荒涼」與「願另一人取得他的職分」，伯多祿以此說明補選的必要"
+    },
+    {
+      "title": "復活見證人的條件",
+      "type": "經文",
+      "note": "宗 1:21-22 候選人須從若翰施洗起陪伴耶穌，直到升天，作復活的見證人，與宗 1:8「你們要作我的見證人」呼應"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "瑪弟亞",
+    "巴爾撒巴",
+    "猶達斯"
+  ],
+  "places": [
+    "耶路撒冷",
+    "樓房"
+  ],
+  "themes": [
+    "祈禱",
+    "揀選",
+    "見證",
+    "十二宗徒"
+  ]
+}
