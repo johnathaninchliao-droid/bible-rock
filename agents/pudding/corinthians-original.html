@@ -1,76 +1,1020 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>格林多前書 15–16 章｜小磐石搬入版</title>
-<style>
-body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
-main{max-width:980px;margin:auto;padding:20px 16px 48px}.sub{color:#6b5636;line-height:1.6}
-.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-button{border:0;background:#c9973f;color:#171208;font-weight:700;border-radius:999px;padding:10px 18px;font-size:1rem;cursor:pointer;margin:4px}
-.dominoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.domino{background:#fff8ea;border:2px solid #c9973f;border-radius:14px;padding:16px;min-height:120px;transition:transform .5s,background .5s;transform-origin:bottom right}
-.domino.fall{transform:rotate(7deg);background:#fde8e8;border-color:#c0392b}
-.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.flip{min-height:130px;border-radius:16px;padding:16px;background:#efe4cc;cursor:pointer;text-align:left;width:100%}
-.flip.back{background:#dff3df;border:2px solid #4a7c4a}
-details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
-.nodes{display:flex;gap:10px;flex-wrap:wrap}.node{background:#efe4cc}
-.node.on{background:#1d2b4a;color:#f5ead6}
-input[type=range]{width:100%}footer{color:#8a7550;line-height:1.7;font-size:.92rem}
-</style></head><body><main>
-<h1>格林多前書 15–16 章</h1>
-<p class="sub">小磐石原三頁搬入新站：復活圖解、復活神學與群體實踐、保祿書信人物關係圖。工具照原手感重建。</p>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>聖經小磐石｜格林多前書 15–16 章（補充互動工具頁）</title>
+  <style>
+    /* =========================================
+       1. 設計變數與基礎樣式 (零外部依賴)
+       ========================================= */
+    :root {
+      --bg-cream: #f8f6f1;
+      --bg-card: #ffffff;
+      --bg-soft: #f1ede4;
+      --navy: #1e3a5f;
+      --navy-dark: #152944;
+      --navy-light: #e8eef5;
+      --gold: #b88a44;
+      --gold-dark: #8e6628;
+      --gold-light: #fbf5e9;
+      --text-main: #2b343c;
+      --text-muted: #5d6873;
+      --border: #e5dfd3;
+      --shadow-sm: 0 2px 10px rgba(30, 58, 95, 0.05);
+      --shadow-md: 0 8px 24px rgba(30, 58, 95, 0.09);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
 
-<section class="card"><h2>邏輯骨牌模擬器</h2><div class="dominoes" id="dominoes"></div>
-<button id="push">推倒第一張骨牌</button><button id="reset">重新立起</button><p id="msg"></p></section>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-<section class="card"><h2>七重對照翻牌器</h2><div class="flipgrid" id="flips"></div>
-<button id="flipAll">全部翻轉／翻回</button></section>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 48px;
+    }
 
-<section class="card"><h2>論證 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
-<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
 
-<section class="card"><h2>Before / After 滑桿</h2>
-<input type="range" id="ba" min="0" max="100" value="50">
-<p id="baText">50/50 對照：亞當的有限生命 ↔ 穿上基督的榮耀</p></section>
+    /* =========================================
+       2. Hero 標題區
+       ========================================= */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #2a4f7c 100%);
+      color: #ffffff;
+      padding: 36px 24px;
+      border-radius: var(--radius-lg);
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 34px;
+      position: relative;
+      overflow: hidden;
+    }
 
-<section class="card"><h2>群體角色關係圖</h2><div class="nodes" id="nodes"></div><p id="nodeText"></p></section>
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(184, 138, 68, 0.26), transparent 55%);
+      pointer-events: none;
+    }
 
-<section class="card"><h2>群體實踐與檢核（16 章）</h2>
-<label><input type="checkbox" class="chk"> 募款連帶：每週第一日儲蓄（16:2）</label><br>
-<label><input type="checkbox" class="chk"> 差遣與接納：平安接待弟茂德（16:10-11）</label><br>
-<label><input type="checkbox" class="chk"> 敬重典範：史德法納一家（16:15-18）</label><br>
-<label><input type="checkbox" class="chk"> 一切事都應以愛而行（16:14）</label>
-<p id="prog">0 / 4 已完成</p><button id="draw">抽一題今日反思</button><p id="drawText"></p></section>
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fce7bd;
+      border: 1px solid rgba(252, 231, 189, 0.35);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 5px 15px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 1;
+    }
 
-<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
-經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈格林多前書〉第 15、16 章。原頁：自我練習架站之聖經小磐石。</footer>
-</main><script>
-const dominoData=[["前提","若基督沒有復活"],["後果 01","宣講便是空的（15:14）"],["後果 02","信仰也是空的（15:14）"],["後果 03","亡者也喪亡了（15:18）"],["終極結論","信仰根基全盤崩塌"]];
-const D=document.getElementById('dominoes');
-dominoData.forEach(([a,b])=>{const d=document.createElement('div');d.className='domino';d.innerHTML=`<b>${a}</b><br>${b}`;D.appendChild(d)});
-document.getElementById('push').onclick=()=>{[...D.children].forEach((d,i)=>setTimeout(()=>d.classList.add('fall'),i*350));
-setTimeout(()=>msg.textContent='骨牌全數倒下！若無復活，信仰根基將全盤崩塌。',1750)};
-document.getElementById('reset').onclick=()=>{[...D.children].forEach(d=>d.classList.remove('fall'));msg.textContent='骨牌已重新立起。'};
+    .hero h1 {
+      font-size: clamp(1.45rem, 3.6vw, 2.05rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
 
-const pairs=[["可朽壞的","不可朽壞的"],["恥辱的","光榮的"],["軟弱的","強健的"],["屬生靈的身體","屬神的身體"],["第一個亞當","最後的亞當：基督"],["屬土的","屬天的"],["死亡","勝利吞滅死亡"]];
-const F=document.getElementById('flips');
-pairs.forEach(([a,b],i)=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=`對照 0${i+1}・現在肉身／${a}（點我翻面）`;
-btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?`對照 0${i+1}・復活身體／${b}`:`對照 0${i+1}・現在肉身／${a}（點我翻面）`};F.appendChild(btn)});
-document.getElementById('flipAll').onclick=()=>{[...F.children].forEach(b=>b.click())};
+    .hero p {
+      font-size: clamp(0.94rem, 2vw, 1.04rem);
+      color: #e2e8f0;
+      max-width: 660px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
 
-const steps=["懷疑起點：有人說沒有死人復活（15:12）","骨牌反證：若無復活，信仰崩塌（15:14-19）","歷史初果：基督已復活，作亡者的初果（15:20）","轉化比喻：種子種下，復活榮耀（15:35-44）","勝利凱歌：死亡被勝利吞滅（15:54-57）","行動總結：堅定不移，多行主工（15:58）"];
-let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
-prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+    /* =========================================
+       3. 區塊通用標題與按鈕
+       ========================================= */
+    .section {
+      margin-bottom: 42px;
+    }
 
-ba.oninput=()=>{const v=+ba.value;baText.textContent=v<40?'看現在：亞當的有限生命':v>60?'看復活後：穿上基督的榮耀':'50/50 對照：亞當的有限生命 ↔ 穿上基督的榮耀'};
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+    }
 
-const nodesData=[["保祿","寫信者，募款與差遣的中心"],["耶路撒冷母會","募款回報的對象（16:3）"],["格林多教會","收信群體，平安接待弟茂德（16:10-11）"],["弟茂德","被差遣前往，勿使他畏懼（16:10）"],["史德法納一家","阿哈雅初果，服從敬重（16:15-18）"]];
-const N=document.getElementById('nodes');
-nodesData.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='node';btn.textContent=a;
-btn.onclick=()=>{[...N.children].forEach(x=>x.classList.remove('on'));btn.classList.add('on');nodeText.textContent=a+'：'+b};N.appendChild(btn)});
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
 
-document.querySelectorAll('.chk').forEach(c=>c.onchange=()=>{const n=[...document.querySelectorAll('.chk')].filter(x=>x.checked).length;prog.textContent=n+' / 4 已完成'});
-const draws=["奉獻習慣：我每週第一日為誰儲蓄？","四大奇恩：神健、神透、神速、神光，哪個最觸動我？","我接待弟茂德式的人嗎？","一切事以愛而行，今天具體一件是什麼？"];
-draw.onclick=()=>{drawText.textContent=draws[Math.floor(Math.random()*draws.length)]};
-</script></body></html>
+    .section-num {
+      background: var(--gold);
+      color: #ffffff;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--navy-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--navy);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover:not(:disabled) {
+      border-color: var(--navy);
+      background: var(--navy-light);
+    }
+
+    .btn-outline.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .btn-outline:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* =========================================
+       4. 區塊一：論證進度條 Stepper
+       ========================================= */
+    .stepper-track-wrap {
+      position: relative;
+      margin-bottom: 24px;
+      padding: 8px 0;
+    }
+
+    .stepper-progress-bg {
+      position: absolute;
+      top: 26px;
+      left: 8%;
+      right: 8%;
+      height: 4px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      z-index: 0;
+    }
+
+    .stepper-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .stepper-nodes {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+
+    @media (max-width: 640px) {
+      .stepper-progress-bg {
+        display: none;
+      }
+      .stepper-nodes {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+    }
+
+    .step-node {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+      padding: 4px;
+      transition: var(--transition);
+    }
+
+    .step-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .step-node.completed .step-circle {
+      background: var(--navy-light);
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .step-node.active .step-circle {
+      background: var(--navy);
+      border-color: var(--gold);
+      color: #ffffff;
+      transform: scale(1.12);
+      box-shadow: 0 0 0 4px rgba(184, 138, 68, 0.22);
+    }
+
+    .step-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .step-node.active .step-label {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .stepper-panel {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      min-height: 150px;
+      transition: var(--transition);
+    }
+
+    .step-meta {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      background: var(--gold-light);
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .stepper-panel h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .stepper-panel p {
+      font-size: 0.98rem;
+      color: var(--text-main);
+    }
+
+    .stepper-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 18px;
+      gap: 12px;
+    }
+
+    .step-counter {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       5. 區塊二：Before / After 對比滑桿
+       ========================================= */
+    .compare-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      justify-content: center;
+    }
+
+    .compare-stage {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      user-select: none;
+    }
+
+    @media (max-width: 600px) {
+      .compare-stage {
+        min-height: 410px;
+      }
+    }
+
+    .compare-layer {
+      position: absolute;
+      inset: 0;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* 右側底層：將來／屬天 */
+    .layer-after {
+      background: linear-gradient(135deg, var(--navy) 0%, #244875 100%);
+      color: #ffffff;
+      text-align: right;
+    }
+
+    /* 左側上層：現在／屬地 (用 clip-path 裁切) */
+    .layer-before {
+      background: linear-gradient(135deg, #f3efe7 0%, #e7e1d5 100%);
+      color: #3a352f;
+      text-align: left;
+      clip-path: inset(0 50% 0 0);
+      z-index: 2;
+    }
+
+    .layer-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      width: fit-content;
+    }
+
+    .layer-before .layer-badge {
+      background: rgba(58, 53, 47, 0.12);
+      color: #4f483e;
+    }
+
+    .layer-after .layer-badge {
+      background: rgba(184, 138, 68, 0.3);
+      color: #fce7bd;
+      margin-left: auto;
+    }
+
+    .compare-layer h3 {
+      font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+      margin-bottom: 14px;
+    }
+
+    .compare-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: clamp(0.9rem, 1.9vw, 1rem);
+      font-weight: 600;
+    }
+
+    .compare-list li {
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    .layer-before .compare-list li {
+      background: rgba(255, 255, 255, 0.65);
+      border-left: 3px solid #8a8072;
+      max-width: 78%;
+    }
+
+    .layer-after .compare-list li {
+      background: rgba(255, 255, 255, 0.12);
+      border-right: 3px solid var(--gold);
+      max-width: 78%;
+      margin-left: auto;
+    }
+
+    /* 中央分隔線 */
+    .compare-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: var(--gold);
+      z-index: 3;
+      pointer-events: none;
+      transform: translateX(-50%);
+    }
+
+    .compare-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      border: 2px solid #ffffff;
+    }
+
+    .slider-bar {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .slider-bar span {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .slider-bar input[type="range"] {
+      flex: 1;
+      accent-color: var(--gold);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    /* =========================================
+       6. 區塊三：群體網絡與角色關係圖
+       ========================================= */
+    .network-wrap {
+      position: relative;
+      width: 100%;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+
+    .network-svg-box {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .network-svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .net-node {
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .net-node rect {
+      transition: all 0.25s ease;
+    }
+
+    .net-node:hover rect {
+      stroke: var(--gold);
+      stroke-width: 3;
+    }
+
+    .net-node.active rect {
+      fill: var(--navy);
+      stroke: var(--gold);
+      stroke-width: 3.5;
+    }
+
+    .net-node.active text {
+      fill: #ffffff;
+    }
+
+    .net-node.active text.sub {
+      fill: #fce7bd;
+    }
+
+    .role-detail {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--navy);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      animation: fadeIn 0.28s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .role-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+    }
+
+    .role-detail h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .role-detail p {
+      font-size: 0.96rem;
+      color: var(--text-main);
+    }
+
+    /* 頁尾 */
+    .footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero 標題區 -->
+    <header class="hero">
+      <div class="hero-badge">聖經小磐石 · 補充互動工具頁</div>
+      <h1>《格林多前書》15–16 章</h1>
+      <p>論證進度條（15:12–58）、身體轉化對比滑桿（15:42–54）與群體角色關係圖（16 章）</p>
+    </header>
+
+    <!-- =====================================
+         區塊一：論證進度條 Stepper
+         ===================================== -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">1</span>
+          論證進度條 Stepper（格前 15:12–58）
+        </h2>
+      </div>
+      <p class="section-desc">點擊上方任意節點，或使用「上一步／下一步」按鈕，逐步掌握保祿談論復活的六步邏輯推進。</p>
+
+      <div class="card">
+        <div class="stepper-track-wrap">
+          <div class="stepper-progress-bg">
+            <div class="stepper-progress-fill" id="stepperFill"></div>
+          </div>
+          <div class="stepper-nodes" id="stepperNodes" role="tablist" aria-label="論證六步驟">
+            <button type="button" class="step-node active" data-step="0" role="tab" aria-selected="true">
+              <span class="step-circle">1</span>
+              <span class="step-label">懷疑起點</span>
+            </button>
+            <button type="button" class="step-node" data-step="1" role="tab" aria-selected="false">
+              <span class="step-circle">2</span>
+              <span class="step-label">骨牌反證</span>
+            </button>
+            <button type="button" class="step-node" data-step="2" role="tab" aria-selected="false">
+              <span class="step-circle">3</span>
+              <span class="step-label">歷史初果</span>
+            </button>
+            <button type="button" class="step-node" data-step="3" role="tab" aria-selected="false">
+              <span class="step-circle">4</span>
+              <span class="step-label">轉化比喻</span>
+            </button>
+            <button type="button" class="step-node" data-step="4" role="tab" aria-selected="false">
+              <span class="step-circle">5</span>
+              <span class="step-label">勝利凱歌</span>
+            </button>
+            <button type="button" class="step-node" data-step="5" role="tab" aria-selected="false">
+              <span class="step-circle">6</span>
+              <span class="step-label">行動總結</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="stepper-panel" id="stepperPanel" aria-live="polite">
+          <span class="step-meta" id="stepMeta">步驟 1 · 格前 15:12</span>
+          <h3 id="stepTitle">懷疑起點</h3>
+          <p id="stepBody">格林多人受希臘二元論影響，否認死者復活。</p>
+        </div>
+
+        <div class="stepper-nav">
+          <button type="button" class="btn btn-outline" id="prevStepBtn" disabled>← 上一步</button>
+          <span class="step-counter" id="stepCounter">1 / 6</span>
+          <button type="button" class="btn btn-primary" id="nextStepBtn">下一步 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         區塊二：Before / After 對比滑桿
+         ===================================== -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">2</span>
+          Before / After 對比滑桿（格前 15:42–54）
+        </h2>
+      </div>
+      <p class="section-desc">左右拖曳滑桿或點選快捷按鈕，直觀對照「地上的肉身（現在／屬地）」與「復活的身體（將來／屬天）」的轉變。</p>
+
+      <div class="card">
+        <div class="compare-controls">
+          <button type="button" class="btn btn-outline" data-slider="100">看現在</button>
+          <button type="button" class="btn btn-outline active" data-slider="50">50/50 對照</button>
+          <button type="button" class="btn btn-outline" data-slider="0">看復活後</button>
+        </div>
+
+        <div class="compare-stage" id="compareStage">
+          <!-- 右側底層：將來／屬天 -->
+          <div class="compare-layer layer-after">
+            <span class="layer-badge">將來／屬天（復活的身體）</span>
+            <h3>穿上基督的榮耀</h3>
+            <ul class="compare-list">
+              <li>不可朽壞的</li>
+              <li>光榮的</li>
+              <li>強健的</li>
+              <li>屬神的身體</li>
+              <li>屬天的肖像（基督）</li>
+              <li>必穿上不死的</li>
+            </ul>
+          </div>
+
+          <!-- 左側上層：現在／屬地 -->
+          <div class="compare-layer layer-before" id="layerBefore">
+            <span class="layer-badge">現在／屬地（地上的肉身）</span>
+            <h3>亞當的有限生命</h3>
+            <ul class="compare-list">
+              <li>可朽壞的</li>
+              <li>恥辱的</li>
+              <li>軟弱的</li>
+              <li>屬生靈的身體</li>
+              <li>出於泥土的肖像（亞當）</li>
+              <li>必死的</li>
+            </ul>
+          </div>
+
+          <!-- 中央分隔線 -->
+          <div class="compare-divider" id="compareDivider">
+            <div class="compare-handle">⇄</div>
+          </div>
+        </div>
+
+        <div class="slider-bar">
+          <span>屬地（現在）</span>
+          <input type="range" id="compareRange" min="0" max="100" value="50" aria-label="地上的肉身與復活的身體對比滑桿" />
+          <span>屬天（復活後）</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         區塊三：群體網絡與角色關係圖
+         ===================================== -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">3</span>
+          群體網絡與角色關係圖（格前 16 章）
+        </h2>
+      </div>
+      <p class="section-desc">點擊下方關係圖中的任一角色或群體節點，即可高亮並檢視其在格林多前書第 16 章的行動定位與經文依據。</p>
+
+      <div class="card">
+        <div class="network-wrap">
+          <div class="network-svg-box">
+            <svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="格林多前書16章角色關係圖">
+              <!-- 連線 -->
+              <g stroke="#b88a44" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.75">
+                <!-- 保祿 - 耶路撒冷母會 -->
+                <line x1="380" y1="68" x2="140" y2="170" />
+                <!-- 保祿 - 格林多教會 -->
+                <line x1="380" y1="68" x2="380" y2="175" />
+                <!-- 保祿 - 弟茂德 -->
+                <line x1="380" y1="68" x2="620" y2="170" />
+                <!-- 格林多教會 - 耶路撒冷母會 (募款) -->
+                <line x1="290" y1="190" x2="220" y2="190" stroke="#1e3a5f" stroke-dasharray="none" stroke-width="3" />
+                <!-- 格林多教會 - 弟茂德 (接待) -->
+                <line x1="470" y1="190" x2="540" y2="190" stroke="#1e3a5f" stroke-dasharray="none" stroke-width="3" />
+                <!-- 格林多教會 - 史德法納一家 (服事/敬重) -->
+                <line x1="380" y1="225" x2="380" y2="275" stroke="#1e3a5f" stroke-dasharray="none" stroke-width="3" />
+              </g>
+
+              <!-- 連線小標籤 -->
+              <g font-size="12" fill="#5d6873" font-weight="600" text-anchor="middle">
+                <text x="255" y="180">募款回報</text>
+                <text x="505" y="180">平安接待</text>
+                <text x="418" y="256">服從敬重</text>
+              </g>
+
+              <!-- 節點 1：保祿 -->
+              <g class="net-node active" data-role="paul" role="button" tabindex="0" aria-label="保祿">
+                <rect x="290" y="24" width="180" height="64" rx="14" fill="#ffffff" stroke="#1e3a5f" stroke-width="2" />
+                <text x="380" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a5f">保祿</text>
+                <text class="sub" x="380" y="73" text-anchor="middle" font-size="12" fill="#8e6628">差遣與牧養者</text>
+              </g>
+
+              <!-- 節點 2：耶路撒冷母會 -->
+              <g class="net-node" data-role="jerusalem" role="button" tabindex="0" aria-label="耶路撒冷母會">
+                <rect x="35" y="158" width="185" height="64" rx="14" fill="#ffffff" stroke="#1e3a5f" stroke-width="2" />
+                <text x="127" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a5f">耶路撒冷母會</text>
+                <text class="sub" x="127" y="207" text-anchor="middle" font-size="12" fill="#8e6628">受助與信仰源頭</text>
+              </g>
+
+              <!-- 節點 3：格林多教會 -->
+              <g class="net-node" data-role="corinth" role="button" tabindex="0" aria-label="格林多教會">
+                <rect x="290" y="158" width="180" height="64" rx="14" fill="#ffffff" stroke="#1e3a5f" stroke-width="2" />
+                <text x="380" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a5f">格林多教會</text>
+                <text class="sub" x="380" y="207" text-anchor="middle" font-size="12" fill="#8e6628">實踐群體</text>
+              </g>
+
+              <!-- 節點 4：弟茂德 -->
+              <g class="net-node" data-role="timothy" role="button" tabindex="0" aria-label="弟茂德">
+                <rect x="540" y="158" width="185" height="64" rx="14" fill="#ffffff" stroke="#1e3a5f" stroke-width="2" />
+                <text x="632" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a5f">弟茂德</text>
+                <text class="sub" x="632" y="207" text-anchor="middle" font-size="12" fill="#8e6628">年輕忠信同工</text>
+              </g>
+
+              <!-- 節點 5：史德法納一家與同工 -->
+              <g class="net-node" data-role="stephanas" role="button" tabindex="0" aria-label="史德法納一家與同工">
+                <rect x="255" y="275" width="250" height="66" rx="14" fill="#ffffff" stroke="#1e3a5f" stroke-width="2" />
+                <text x="380" y="304" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a5f">史德法納一家與同工</text>
+                <text class="sub" x="380" y="325" text-anchor="middle" font-size="12" fill="#8e6628">群體典範</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="role-detail" id="roleDetail" aria-live="polite">
+          <span class="role-tag" id="roleTag">差遣與牧養者 · 格前 16:1–18</span>
+          <h3 id="roleTitle">保祿</h3>
+          <p id="roleDesc">叮嚀募款安排、保護年輕同工弟茂德、勸勉敬重服事典範（16:1–18）。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      聖經小磐石 · 格林多前書補充互動頁（思高聖經繁體版）
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // =========================================
+      // 1. 論證進度條 Stepper
+      // =========================================
+      const steps = [
+        {
+          meta: '步驟 1 · 格前 15:12',
+          title: '懷疑起點',
+          body: '格林多人受希臘二元論影響，否認死者復活。'
+        },
+        {
+          meta: '步驟 2 · 格前 15:13–19',
+          title: '骨牌反證',
+          body: '若無復活，基督沒復活、傳道與信德皆空、仍在罪中、亡者全滅亡。'
+        },
+        {
+          meta: '步驟 3 · 格前 15:20–28',
+          title: '歷史初果',
+          body: '基督是死者中初熟之果，從亞當帶入死亡，到基督帶入生命。'
+        },
+        {
+          meta: '步驟 4 · 格前 15:35–49',
+          title: '轉化比喻',
+          body: '以種籽先死後生、天體光輝，說明屬生靈的身體轉化為屬神的身體。'
+        },
+        {
+          meta: '步驟 5 · 格前 15:50–57',
+          title: '勝利凱歌',
+          body: '必朽壞的穿上不可朽壞，死亡的毒刺被勝利吞滅。'
+        },
+        {
+          meta: '步驟 6 · 格前 15:58',
+          title: '行動總結',
+          body: '在主的工程上竭力工作，因為你們的辛勞在主內決不會落空。'
+        }
+      ];
+
+      let currentStep = 0;
+      const stepNodes = document.querySelectorAll('#stepperNodes .step-node');
+      const stepperFill = document.getElementById('stepperFill');
+      const stepMeta = document.getElementById('stepMeta');
+      const stepTitle = document.getElementById('stepTitle');
+      const stepBody = document.getElementById('stepBody');
+      const stepCounter = document.getElementById('stepCounter');
+      const prevBtn = document.getElementById('prevStepBtn');
+      const nextBtn = document.getElementById('nextStepBtn');
+
+      function renderStep(idx) {
+        currentStep = idx;
+        const s = steps[idx];
+        stepMeta.textContent = s.meta;
+        stepTitle.textContent = s.title;
+        stepBody.textContent = s.body;
+        stepCounter.textContent = `${idx + 1} / ${steps.length}`;
+        stepperFill.style.width = `${(idx / (steps.length - 1)) * 100}%`;
+
+        stepNodes.forEach((node, i) => {
+          node.classList.remove('active', 'completed');
+          node.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+          if (i === idx) node.classList.add('active');
+          else if (i < idx) node.classList.add('completed');
+        });
+
+        prevBtn.disabled = idx === 0;
+        nextBtn.disabled = idx === steps.length - 1;
+      }
+
+      stepNodes.forEach(node => {
+        node.addEventListener('click', () => {
+          renderStep(parseInt(node.dataset.step, 10));
+        });
+      });
+
+      prevBtn.addEventListener('click', () => {
+        if (currentStep > 0) renderStep(currentStep - 1);
+      });
+
+      nextBtn.addEventListener('click', () => {
+        if (currentStep < steps.length - 1) renderStep(currentStep + 1);
+      });
+
+      renderStep(0);
+
+      // =========================================
+      // 2. Before / After 對比滑桿
+      // =========================================
+      const compareRange = document.getElementById('compareRange');
+      const layerBefore = document.getElementById('layerBefore');
+      const compareDivider = document.getElementById('compareDivider');
+      const compareBtns = document.querySelectorAll('.compare-controls .btn-outline');
+
+      function updateCompare(val) {
+        const num = Math.max(0, Math.min(100, parseInt(val, 10)));
+        compareRange.value = num;
+        layerBefore.style.clipPath = `inset(0 ${100 - num}% 0 0)`;
+        compareDivider.style.left = `${num}%`;
+
+        compareBtns.forEach(btn => {
+          btn.classList.toggle('active', parseInt(btn.dataset.slider, 10) === num);
+        });
+      }
+
+      compareRange.addEventListener('input', (e) => {
+        updateCompare(e.target.value);
+      });
+
+      compareBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          updateCompare(btn.dataset.slider);
+        });
+      });
+
+      updateCompare(50);
+
+      // =========================================
+      // 3. 群體網絡與角色關係圖
+      // =========================================
+      const roleData = {
+        paul: {
+          tag: '差遣與牧養者 · 格前 16:1–18',
+          title: '保祿',
+          desc: '叮嚀募款安排、保護年輕同工弟茂德、勸勉敬重服事典範（16:1–18）。'
+        },
+        jerusalem: {
+          tag: '受助與信仰源頭 · 格前 16:1–4；羅 15:25–27',
+          title: '耶路撒冷母會',
+          desc: '猶太基督徒群體，外邦信徒透過募款回報屬靈恩典，見證教會合一（16:1–4；羅 15:25–27）。'
+        },
+        corinth: {
+          tag: '實踐群體 · 格前 16:1–18',
+          title: '格林多教會',
+          desc: '被呼召以每週首日積存捐款、平安接待弟茂德、並服從敬重忠信服事者（16:1–18）。'
+        },
+        timothy: {
+          tag: '年輕忠信同工 · 格前 16:10–11',
+          title: '弟茂德',
+          desc: '保祿擔心他受輕視，叮嚀群體讓他「平安無懼」地做主的工程（16:10–11）。'
+        },
+        stephanas: {
+          tag: '群體典範 · 格前 16:15–18',
+          title: '史德法納一家與同工',
+          desc: '亞加雅的初果，含福爾圖納托與阿乃科佛，專務服事聖徒、修補群體裂痕（16:15–18）。'
+        }
+      };
+
+      const netNodes = document.querySelectorAll('.net-node');
+      const roleTag = document.getElementById('roleTag');
+      const roleTitle = document.getElementById('roleTitle');
+      const roleDesc = document.getElementById('roleDesc');
+      const roleDetail = document.getElementById('roleDetail');
+
+      function selectRole(key) {
+        const data = roleData[key];
+        if (!data) return;
+        netNodes.forEach(n => {
+          n.classList.toggle('active', n.dataset.role === key);
+        });
+        roleTag.textContent = data.tag;
+        roleTitle.textContent = data.title;
+        roleDesc.textContent = data.desc;
+        roleDetail.style.animation = 'none';
+        void roleDetail.offsetWidth;
+        roleDetail.style.animation = 'fadeIn 0.28s ease';
+      }
+
+      netNodes.forEach(node => {
+        node.addEventListener('click', () => selectRole(node.dataset.role));
+        node.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectRole(node.dataset.role);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
