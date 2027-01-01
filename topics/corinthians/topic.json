@@ -37,5 +37,24 @@
     "復活",
     "募款",
     "聖體"
+  ],
+  "scene": "agents/pudding/corinthians-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/corinthians-tools.html"
+    },
+    {
+      "label": "格林多前書 15:12-58",
+      "href": "agents/pudding/corinthians-15.html"
+    },
+    {
+      "label": "15:35-58 與 16 章",
+      "href": "agents/pudding/corinthians-15-16.html"
+    },
+    {
+      "label": "15-16 補充工具頁",
+      "href": "agents/pudding/corinthians-original.html"
+    }
   ]
 }

@@ -160,5 +160,20 @@
     "聖體",
     "生命之糧"
   ],
-  "status": "review"
+  "status": "review",
+  "scene": "agents/pudding/loaves-and-fishes-scene.webp",
+  "tools": [
+    {
+      "label": "串珠探索器",
+      "href": "agents/pudding/loaves-and-fishes-explorer.html"
+    },
+    {
+      "label": "串珠總圖",
+      "href": "agents/pudding/loaves-and-fishes-map.html"
+    },
+    {
+      "label": "互動式經文工具",
+      "href": "agents/pudding/loaves-and-fishes-tools.html"
+    }
+  ]
 }
