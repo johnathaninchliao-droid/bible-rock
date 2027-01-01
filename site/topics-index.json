@@ -36,6 +36,12 @@
     "status": "review"
   },
   {
+    "id": "cornelius",
+    "title": "伯多祿與科爾乃略",
+    "subtitle": "宗徒大事錄串珠：屋頂大布異象、外邦人領受聖神、教會跨界",
+    "status": "review"
+  },
+  {
     "id": "lazarus",
     "title": "拉匝祿復活",
     "subtitle": "若望福音串珠：我是復活、墳墓口呼喚、拉匝祿出來罷",
@@ -45,6 +51,12 @@
     "id": "healing-paralytic",
     "title": "治癒癱子",
     "subtitle": "三福音串珠：赦罪權柄、起來行走、眾人驚奇讚頌天主",
+    "status": "review"
+  },
+  {
+    "id": "paul-first-journey",
+    "title": "保祿第一次傳教旅程",
+    "subtitle": "宗徒大事錄串珠：安提約基雅出發、塞浦路斯、丕息狄雅、呂斯特辣",
     "status": "review"
   },
   {
@@ -93,6 +105,12 @@
     "id": "prodigal-son",
     "title": "浪子回頭",
     "subtitle": "路加福音串珠：父親奔跑擁抱、死而復生、失而復得",
+    "status": "review"
+  },
+  {
+    "id": "paul-conversion",
+    "title": "掃祿皈依",
+    "subtitle": "宗徒大事錄串珠：大馬士革強光、跌倒失明、阿納尼雅按手",
     "status": "review"
   },
   {

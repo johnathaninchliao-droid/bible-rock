@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伯多祿與科爾乃略｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>伯多祿與科爾乃略</h1><p>場景反推：凱撒勒雅百夫長庭院聚會、伯多祿宣講、屋頂大布異象隱現天空。</p>
+<img class="scene" src="cornelius-scene.webp" alt="伯多祿與科爾乃略主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+
+<section class="card"><h2>重點翻牌</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+
+<section class="card"><h2>串珠摺疊</h2>
+<details><summary>肋未紀潔淨食物（經文）</summary><p>肋 11 章是伯多祿推辭的背景。</p></details>
+<details><summary>耶路撒冷會議（經文）</summary><p>宗 15 章重述此事，決議不加重擔子。</p></details>
+<details><summary>教會跨界（經文）</summary><p>福音正式進入外邦人家庭。</p></details>
+</section>
+
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。四福音 45/89 章不變，宗徒大事錄已錨定 9/28 章（第 1、2、3、6、7、9、10、13、14 章）。</p>
+<div id="cov"></div><p id="covMsg"></p></section>
+
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈宗徒大事錄〉第 10 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["科爾乃略虔誠敬畏天主，見天使異象（宗 10:1-6）", "伯多祿在約培屋頂祈禱，餓了（宗 10:9-10）", "大布降下，聲音說起來宰了吃（宗 10:11-13）", "伯多祿推辭，聲音說天主所潔淨的不可稱污穢（宗 10:14-15）", "伯多祿進外邦人家：天主不看情面（宗 10:28-35）", "聖神降在聽眾身上，眾人受洗（宗 10:44-48）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["大布異象", "各類動物的大布四角垂下（宗 10:11-12）"], ["不可稱污穢", "天主所潔淨的，人不可稱污穢（宗 10:15）"], ["天主不看情面", "凡敬畏他行正義的都中悅（宗 10:34-35）"], ["外邦人領聖神", "如五旬節一樣，眾人驚奇（宗 10:44-46）"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["瑪竇福音",28,[3,4,5,6,7,8,9,13,14,15,17,21,26,27,28]],["馬爾谷福音",16,[1,2,4,6,8,9,11,14,15,16]],["路加福音",24,[3,4,5,6,8,9,10,15,19,22,23,24]],["若望福音",21,[1,2,6,11,12,13,19,20]],["宗徒大事錄",28,[1,2,3,6,7,9,10,13,14]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name+'（已錨定 '+done.length+' / '+n+' 章）';cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent='四福音已錨定 45 / 89 章，宗徒大事錄已錨定 9 / 28 章，逐章補串珠直到全覆蓋。';
+</script></body></html>

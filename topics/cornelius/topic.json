@@ -1,0 +1,52 @@
+{
+  "id": "cornelius",
+  "title": "伯多祿與科爾乃略",
+  "subtitle": "宗徒大事錄串珠：屋頂大布異象、外邦人領受聖神、教會跨界",
+  "status": "review",
+  "scene": "agents/pudding/cornelius-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/cornelius-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 10:1-48",
+      "note": "凱撒勒雅百夫長科爾乃略見天使，伯多祿屋頂異象大布降下，往外邦人家宣講，聖神降在聽眾身上受洗",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_10_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀潔淨食物",
+      "type": "經文",
+      "note": "肋 11 章分潔與不潔的動物，是伯多祿異象中推辭的背景"
+    },
+    {
+      "title": "耶路撒冷會議",
+      "type": "經文",
+      "note": "宗 15 章伯多祿重述科爾乃略事件，會議決議不加重外邦信徒的擔子"
+    },
+    {
+      "title": "天主不看情面",
+      "type": "經文",
+      "note": "宗 10:34-35 伯多祿說天主不看情面，凡敬畏他行正義的都中悅"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "科爾乃略",
+    "科爾乃略家人親友"
+  ],
+  "places": [
+    "凱撒勒雅",
+    "約培"
+  ],
+  "themes": [
+    "外邦人",
+    "聖神",
+    "潔與不潔",
+    "教會跨界"
+  ]
+}

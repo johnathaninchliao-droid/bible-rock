@@ -1,0 +1,52 @@
+{
+  "id": "paul-conversion",
+  "title": "掃祿皈依",
+  "subtitle": "宗徒大事錄串珠：大馬士革強光、跌倒失明、阿納尼雅按手",
+  "status": "review",
+  "scene": "agents/pudding/paul-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/paul-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 9:1-19",
+      "note": "掃祿往大馬士革迫害門徒，強光跌倒，聽見聲音，三日失明不吃不喝，阿納尼雅按手復明受洗",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_9_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "保祿兩次自述",
+      "type": "經文",
+      "note": "宗 22 章向耶路撒冷群眾、宗 26 章向阿格黎帕王重述皈依，細節各有側重"
+    },
+    {
+      "title": "迦拉達書自述",
+      "type": "經文",
+      "note": "迦 1:11-24 保祿說福音不是由人領受，皈依後去阿剌伯又回大馬士革"
+    },
+    {
+      "title": "斯德望殉道的伏筆",
+      "type": "經文",
+      "note": "宗 7:58-8:3 掃祿看守衣服、贊成殺害斯德望，迫害者後成宗徒"
+    }
+  ],
+  "people": [
+    "掃祿（保祿）",
+    "阿納尼雅",
+    "同行的人"
+  ],
+  "places": [
+    "大馬士革路上",
+    "大馬士革"
+  ],
+  "themes": [
+    "皈依",
+    "召叫",
+    "復明",
+    "迫害者成宗徒"
+  ]
+}
