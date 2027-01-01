@@ -1,0 +1,62 @@
+{
+  "id": "revelation-churches",
+  "title": "默示錄：七教會書信",
+  "subtitle": "默示錄串珠：拔特摩島、七金燈台、寫給七教會",
+  "status": "review",
+  "scene": "agents/pudding/churches-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/churches-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 1",
+      "note": "若望在拔特摩島領受啟示，看見人子站在七金燈台中間，手持七星",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_1_.html"
+    },
+    {
+      "ref": "默示錄 2",
+      "note": "寫給厄弗所、斯米納、培爾加摩、提雅提辣四教會：悔改、至死忠信",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_2_.html"
+    },
+    {
+      "ref": "默示錄 3",
+      "note": "寫給撒爾德、非拉德非雅、勞狄刻雅三教會：警醒、持守、不要不冷不熱",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 25 金燈台",
+      "type": "經文",
+      "note": "出25:31-40 會幕金燈台，默1 七金燈台是七教會"
+    },
+    {
+      "title": "匝加利亞 4 燈台與橄欖樹",
+      "type": "經文",
+      "note": "匝4 金燈台異象，不是靠權勢，而是靠天主的神"
+    }
+  ],
+  "people": [
+    "若望",
+    "耶穌"
+  ],
+  "places": [
+    "拔特摩島",
+    "厄弗所",
+    "斯米納",
+    "培爾加摩",
+    "提雅提辣",
+    "撒爾德",
+    "非拉德非雅",
+    "勞狄刻雅"
+  ],
+  "themes": [
+    "七教會",
+    "悔改",
+    "忠信",
+    "得勝"
+  ]
+}

@@ -42,9 +42,21 @@
     "status": "review"
   },
   {
+    "id": "peter-living-stone",
+    "title": "伯多祿前書：活石與受苦",
+    "subtitle": "公函串珠：你們是活石、被棄的石頭成了屋角石、受苦後天主必堅固",
+    "status": "review"
+  },
+  {
     "id": "cornelius",
     "title": "伯多祿與科爾乃略",
     "subtitle": "宗徒大事錄串珠：屋頂大布異象、外邦人領受聖神、教會跨界",
+    "status": "review"
+  },
+  {
+    "id": "hebrews-faith",
+    "title": "希伯來書：信德的見證人",
+    "subtitle": "信德串珠：亞巴郎獻子、歷代見證人如雲彩、注視耶穌奔跑賽程",
     "status": "review"
   },
   {
@@ -114,6 +126,12 @@
     "status": "review"
   },
   {
+    "id": "john-god-is-love",
+    "title": "若望一書：天主是愛",
+    "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
+    "status": "review"
+  },
+  {
     "id": "galatians-freedom",
     "title": "迦拉達書：自由與聖神果實",
     "subtitle": "保祿書信串珠：基督使我們獲得自由、不要再負奴隸的軛、聖神的果實",
@@ -123,6 +141,12 @@
     "id": "cana",
     "title": "迦納婚宴",
     "subtitle": "若望福音串珠：水變酒、六口石缸、第一個神蹟",
+    "status": "review"
+  },
+  {
+    "id": "colossians-christ",
+    "title": "哥羅森書：基督居首位",
+    "subtitle": "基督頌串珠：不可見天主的肖像、萬有受造、教會的頭、萬有與他和好",
     "status": "review"
   },
   {
@@ -156,6 +180,12 @@
     "status": "review"
   },
   {
+    "id": "philippians-joy",
+    "title": "斐理伯書：喜樂與基督頌",
+    "subtitle": "監獄書信串珠：基督空虛自己、十字架、萬膝跪拜、主內常喜樂",
+    "status": "review"
+  },
+  {
     "id": "stephen",
     "title": "斯德望殉道",
     "subtitle": "宗徒大事錄串珠：充滿聖神、看見天開、寬恕仇人、第一位殉道者",
@@ -165,6 +195,12 @@
     "id": "sermon-on-mount",
     "title": "登山寶訓",
     "subtitle": "瑪竇福音串珠：真福八端、主禱文、金科玉律；路加平地講道對照",
+    "status": "review"
+  },
+  {
+    "id": "james-faith-works",
+    "title": "雅各伯書：信德與行為",
+    "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
     "status": "review"
   },
   {
@@ -186,6 +222,24 @@
     "status": "review"
   },
   {
+    "id": "revelation-churches",
+    "title": "默示錄：七教會書信",
+    "subtitle": "默示錄串珠：拔特摩島、七金燈台、寫給七教會",
+    "status": "review"
+  },
+  {
+    "id": "revelation-lamb",
+    "title": "默示錄：羔羊與寶座",
+    "subtitle": "默示錄串珠：天上寶座、被宰殺的羔羊、二十四長老俯伏",
+    "status": "review"
+  },
+  {
+    "id": "revelation-new-creation",
+    "title": "默示錄：新天新地",
+    "subtitle": "默示錄串珠：新耶路撒冷降下、生命河、生命樹、光明無夜",
+    "status": "review"
+  },
+  {
     "id": "temptation",
     "title": "曠野試探",
     "subtitle": "三福音串珠：石頭變餅、聖殿頂、萬國榮華",
@@ -201,42 +255,6 @@
     "id": "transfiguration",
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
-    "status": "review"
-  },
-  {
-    "id": "philippians-joy",
-    "title": "斐理伯書：喜樂與基督頌",
-    "subtitle": "監獄書信串珠：基督空虛自己、十字架、萬膝跪拜、主內常喜樂",
-    "status": "review"
-  },
-  {
-    "id": "colossians-christ",
-    "title": "哥羅森書：基督居首位",
-    "subtitle": "基督頌串珠：不可見天主的肖像、萬有受造、教會的頭、萬有與他和好",
-    "status": "review"
-  },
-  {
-    "id": "hebrews-faith",
-    "title": "希伯來書：信德的見證人",
-    "subtitle": "信德串珠：亞巴郎獻子、歷代見證人如雲彩、注視耶穌奔跑賽程",
-    "status": "review"
-  },
-  {
-    "id": "james-faith-works",
-    "title": "雅各伯書：信德與行為",
-    "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
-    "status": "review"
-  },
-  {
-    "id": "peter-living-stone",
-    "title": "伯多祿前書：活石與受苦",
-    "subtitle": "公函串珠：你們是活石、被棄的石頭成了屋角石、受苦後天主必堅固",
-    "status": "review"
-  },
-  {
-    "id": "john-god-is-love",
-    "title": "若望一書：天主是愛",
-    "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
     "status": "review"
   }
 ]

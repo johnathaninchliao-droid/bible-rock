@@ -1,0 +1,51 @@
+{
+  "id": "revelation-lamb",
+  "title": "默示錄：羔羊與寶座",
+  "subtitle": "默示錄串珠：天上寶座、被宰殺的羔羊、二十四長老俯伏",
+  "status": "review",
+  "scene": "agents/pudding/lamb-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/lamb-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 4",
+      "note": "天上寶座，彩虹環繞，二十四長老俯伏，四活物晝夜頌聖",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_4_.html"
+    },
+    {
+      "ref": "默示錄 5",
+      "note": "被宰殺的羔羊站立，拿書卷，眾聖徒新歌：你堪當開啟書卷",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 6 寶座異象",
+      "type": "經文",
+      "note": "依6 上主坐在高高寶座，色辣芬呼喊聖、聖、聖"
+    },
+    {
+      "title": "達尼爾 7 人子領受權柄",
+      "type": "經文",
+      "note": "達7 人子駕雲而來，領受統治、尊榮與國度"
+    }
+  ],
+  "people": [
+    "若望",
+    "羔羊",
+    "二十四長老"
+  ],
+  "places": [
+    "天上寶座"
+  ],
+  "themes": [
+    "羔羊",
+    "敬拜",
+    "書卷",
+    "救贖"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "revelation-new-creation",
+  "title": "默示錄：新天新地",
+  "subtitle": "默示錄串珠：新耶路撒冷降下、生命河、生命樹、光明無夜",
+  "status": "review",
+  "scene": "agents/pudding/newcreation-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/newcreation-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 21",
+      "note": "新天新地，新耶路撒冷如新娘降下，天主與人同住，擦乾眼淚",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_21_.html"
+    },
+    {
+      "ref": "默示錄 22",
+      "note": "生命河與生命樹，咒詛不再，沒有黑夜，主耶穌快要來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_22_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 1-2 創造與樂園",
+      "type": "經文",
+      "note": "創1-2 天地受造、生命樹在樂園中，默21-22 新創造回應起初"
+    },
+    {
+      "title": "依撒意亞 65 新天新地",
+      "type": "經文",
+      "note": "依65:17 看，我要創造新天新地，舊事不再被記念"
+    }
+  ],
+  "people": [
+    "若望",
+    "羔羊"
+  ],
+  "places": [
+    "新耶路撒冷",
+    "生命河"
+  ],
+  "themes": [
+    "新天新地",
+    "生命樹",
+    "天主同住",
+    "光明"
+  ]
+}
