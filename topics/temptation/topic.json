@@ -1,0 +1,70 @@
+{
+  "id": "temptation",
+  "title": "曠野試探",
+  "subtitle": "三福音串珠：石頭變餅、聖殿頂、萬國榮華",
+  "status": "review",
+  "scene": "agents/pudding/temptation-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/temptation-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 4:1-11",
+      "note": "順序：石頭變餅、聖殿頂、萬國榮華；最後魔鬼離開，天使前來服侍",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_4_.html"
+    },
+    {
+      "ref": "馬爾谷福音 1:12-13",
+      "note": "只有兩節：聖神催他到曠野，四十天受撒殫試探，與野獸在一起，天使服侍他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html"
+    },
+    {
+      "ref": "路加福音 4:1-13",
+      "note": "順序不同：石頭變餅、萬國榮華、聖殿頂；結尾魔鬼暫時離開他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "申命紀 8:3 人不單靠餅生活",
+      "type": "經文",
+      "note": "耶穌回應石頭變餅：人生活不只靠餅，也靠天主口中所發的一切言語"
+    },
+    {
+      "title": "申命紀 6:16 不可試探上主",
+      "type": "經文",
+      "note": "耶穌回應聖殿頂：不可試探上主你的天主"
+    },
+    {
+      "title": "申命紀 6:13 只朝拜上主",
+      "type": "經文",
+      "note": "耶穌回應萬國榮華：你要朝拜上主你的天主，惟獨事奉他"
+    },
+    {
+      "title": "出谷紀曠野四十年",
+      "type": "經文",
+      "note": "以色列人在曠野四十年受試探，耶穌四十天禁食呼應"
+    },
+    {
+      "title": "亞當伊甸園對照",
+      "type": "推論",
+      "note": "推論：亞當在園中受試探跌倒，耶穌在曠野得勝，屬解經對照推論，非經文原話"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "魔鬼"
+  ],
+  "places": [
+    "曠野",
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "試探",
+    "禁食",
+    "天主的話"
+  ]
+}
