@@ -1,0 +1,70 @@
+{
+  "id": "sermon-on-mount",
+  "title": "登山寶訓",
+  "subtitle": "瑪竇福音串珠：真福八端、主禱文、金科玉律；路加平地講道對照",
+  "status": "review",
+  "scene": "agents/pudding/sermon-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/sermon-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 5:1-12",
+      "note": "耶穌上了山坐下教導，真福八端：神貧的人是有福的，天國是他們的",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_5_.html"
+    },
+    {
+      "ref": "瑪竇福音 6:9-13",
+      "note": "主禱文：我們在天上的父，願你的名受顯揚",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_6_.html"
+    },
+    {
+      "ref": "瑪竇福音 7:12",
+      "note": "金科玉律：凡你們願意人給你們做的，你們也要照樣給人做",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_7_.html"
+    },
+    {
+      "ref": "路加福音 6:20-49",
+      "note": "平地講道對照：真福四端加四禍，舉目望著門徒說；與瑪竇山上版不混寫",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "梅瑟上山領受法律",
+      "type": "經文",
+      "note": "出谷紀19-20 梅瑟上西乃山；耶穌上山教導與之呼應"
+    },
+    {
+      "title": "祝福與詛咒",
+      "type": "經文",
+      "note": "申命紀28 祝福與詛咒，串到真福與路加四禍"
+    },
+    {
+      "title": "依撒意亞61受傅者",
+      "type": "經文",
+      "note": "依61:1-2 向貧苦人傳報喜訊，路4耶穌宣讀應驗"
+    },
+    {
+      "title": "新梅瑟",
+      "type": "推論",
+      "note": "推論：耶穌是新梅瑟屬解經推論，經文未用此稱呼"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "門徒",
+    "群眾"
+  ],
+  "places": [
+    "加里肋亞山坡"
+  ],
+  "themes": [
+    "真福",
+    "天國",
+    "祈禱"
+  ]
+}

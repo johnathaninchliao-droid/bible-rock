@@ -1,0 +1,66 @@
+{
+  "id": "calling-disciples",
+  "title": "召叫門徒",
+  "subtitle": "四福音串珠：來跟隨我，我要使你們成為漁人的漁夫",
+  "status": "review",
+  "scene": "agents/pudding/calling-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/calling-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 4:18-22",
+      "note": "加里肋亞海邊召叫伯多祿安德肋、雅各伯若望，立刻捨網跟隨",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_4_.html"
+    },
+    {
+      "ref": "馬爾谷福音 1:16-20",
+      "note": "同瑪竇記載，強調立刻跟隨，載伯多祿之名西滿",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html"
+    },
+    {
+      "ref": "路加福音 5:1-11",
+      "note": "獨有打魚奇蹟：整夜勞碌毫無所得，依你的話撒網，魚滿兩船",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_5_.html"
+    },
+    {
+      "ref": "若望福音 1:35-51",
+      "note": "獨有若翰門徒轉移與納塔乃耳：無花果樹下我已看見你",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄里叟蒙召",
+      "type": "經文",
+      "note": "列王紀上19:19-21 厄里亞把外氅披在耕田的厄里叟身上"
+    },
+    {
+      "title": "梅瑟蒙召對照",
+      "type": "推論",
+      "note": "推論：出谷紀3 燃燒荊棘召叫與門徒召叫對照屬解經推論"
+    },
+    {
+      "title": "十二宗徒名單",
+      "type": "經文",
+      "note": "瑪10、谷3、路6 揀選十二人延續召叫"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "安德肋",
+    "雅各伯",
+    "若望",
+    "納塔乃耳"
+  ],
+  "places": [
+    "加里肋亞海"
+  ],
+  "themes": [
+    "跟隨",
+    "漁人的漁夫"
+  ]
+}
