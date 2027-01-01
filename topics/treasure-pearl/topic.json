@@ -1,0 +1,41 @@
+{
+  "id": "treasure-pearl",
+  "title": "寶貝與珍珠比喻",
+  "subtitle": "瑪竇獨有串珠：田裡藏寶歡喜賣一切買田、商人尋寶珠賣一切買下",
+  "status": "review",
+  "scene": "agents/pudding/pearl-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pearl-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 13:44-46",
+      "note": "瑪竇獨有：天國好像藏在地裡的寶貝，人發現後藏起來，歡喜地去賣掉一切買那塊地；又好像商人尋找寶貴珍珠，發現一顆貴重的，就去賣掉一切買下它",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "箴言 2 尋找智慧如寶藏",
+      "type": "推論",
+      "note": "箴2說尋找智慧如尋找銀子、搜求如搜求寶藏；與賣一切買寶貝珍珠的抉擇相通，經文未明引，標推論"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "發現寶貝的人",
+    "商人"
+  ],
+  "places": [
+    "田野"
+  ],
+  "themes": [
+    "天國",
+    "寶貝",
+    "珍珠",
+    "捨棄一切"
+  ]
+}

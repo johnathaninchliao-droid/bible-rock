@@ -1,0 +1,52 @@
+{
+  "id": "mustard-seed",
+  "title": "芥子與麵酵比喻",
+  "subtitle": "三福音串珠：最小種子長成大樹、鳥來棲息、婦人三斗麵裡藏酵母、全團發酵",
+  "status": "review",
+  "scene": "agents/pudding/mustard-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/mustard-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 13:31-33",
+      "note": "瑪竇獨有：兩個比喻並列——人把芥子種在田裡，長大後比蔬菜都大、成了樹，天上的飛鳥來棲息枝上；婦人拿酵母藏在三斗麵裡，直到全團發酵",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_13_.html"
+    },
+    {
+      "ref": "馬爾谷福音 4:30-32",
+      "note": "馬爾谷獨有：只有芥子比喻——種在地裡時比地上一切種子都小，長起來比一切蔬菜都大，長出大枝，飛鳥能棲息在它的蔭下；強調蔭下",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_4_.html"
+    },
+    {
+      "ref": "路加福音 13:18-21",
+      "note": "路加獨有：耶穌問天主的國相似什麼——人取芥子種在園子裡，長大成樹，飛鳥棲息枝上；又相似酵母，婦人取來藏在三斗麵裡，直到全團發酵",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "則克耳 17 大樹與飛鳥",
+      "type": "推論",
+      "note": "則17香柏樹栽在高山長成茂盛大樹、各種飛鳥棲息其下，與芥子成樹飛鳥棲息意象相通；經文未明引，標推論"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "婦人",
+    "門徒"
+  ],
+  "places": [
+    "田野",
+    "園子"
+  ],
+  "themes": [
+    "天主的國",
+    "芥子",
+    "麵酵",
+    "成長"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "weeds-net",
+  "title": "撒網與莠子比喻",
+  "subtitle": "瑪竇獨有串珠：麥田莠子等收割、漁網拖上岸分好壞、末日天使分辨",
+  "status": "review",
+  "scene": "agents/pudding/weeds-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/weeds-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 13:24-30,47-50",
+      "note": "瑪竇獨有：人撒好種子在田裡，仇人夜間撒莠子；僕人要拔，主人說讓兩者一起長到收割，收割時先捆莠子燒掉、麥子收進倉庫；天國又好像撒在海裡的網，網滿拖上岸，好的收進器皿、壞的丟棄，世界末日天使出來分辨義人惡人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "達尼爾 12 末日復活與分辨",
+      "type": "經文",
+      "note": "達12說末日許多長眠塵土者醒起，一部分享永生、一部分受羞辱；與莠子撒網比喻的末日分辨同屬審判主題"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "主人",
+    "僕人",
+    "仇人",
+    "漁夫",
+    "天使"
+  ],
+  "places": [
+    "麥田",
+    "湖岸"
+  ],
+  "themes": [
+    "天國",
+    "莠子",
+    "撒網",
+    "末日審判",
+    "分辨"
+  ]
+}
