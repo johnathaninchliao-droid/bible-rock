@@ -169,6 +169,8 @@ async function renderTopic() {
         <h1>${escapeHtml(title)}</h1>
         ${topic.subtitle ? `<p class="subtitle">${escapeHtml(topic.subtitle)}</p>` : ""}
       </header>
+      <figure style="margin:0 0 20px"><img src="../agents/pudding/loaves-and-fishes-scene.webp" alt="五餅二魚主場景示意圖" style="width:100%;border-radius:16px;display:block"><figcaption class="muted">主場景示意圖（人物外貌與場景為想像）</figcaption></figure>
+      <p style="display:flex;gap:10px;flex-wrap:wrap"><a href="../agents/pudding/loaves-and-fishes-explorer.html" style="background:#c9973f;color:#171208;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none">串珠探索器（布丁支援）</a></p>
       <div class="topic-content">
         ${renderPassages(topic.passages)}
         ${renderCrossrefs(topic.crossrefs)}
