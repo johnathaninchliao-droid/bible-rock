@@ -63,6 +63,8 @@
 6. 同一檔案同時只有一個代理在改。開工前先看 repo 有沒有進行中的相關 PR，有就等或協調，不平行改同一檔。
 7. 刪除任何檔案先經站主同意；搬站期間舊站內容不刪，驗證完成才取消。
 
+8. GitHub 是唯一專案：直接在 bible-rock repo 上做，不另開本機專案、不留本機獨有版本。Copilot 與布丁直接在 GitHub 上改；OpenCode、Antigravity 若用本機工具，只能 clone bible-rock 當工作副本，開工前先 pull 最新 main，完工推分支開 PR，本機副本不算正式版本，遺失以 GitHub 為準重 clone。
+
 ## 6. 資料格式（主題基本資料）
 
 `topics/<主題id>/topic.json` 欄位固定如下，缺欄位留空字串或空陣列，不自行增刪欄位：
