@@ -1,0 +1,48 @@
+{
+  "id": "vineyard-workers",
+  "title": "葡萄園工人比喻",
+  "subtitle": "瑪竇福音串珠：清晨雇工、一德納、最後的將成為最先的、園主的慷慨",
+  "status": "review",
+  "scene": "agents/pudding/vineyard-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/vineyard-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 20:1-16",
+      "note": "瑪竇獨有：園主清晨、三時、六時、九時、十一時雇工，約定一天一德納；黃昏從最後雇的開始發，個個一德納，先來的抱怨，園主答：難道我不許用我的財物做我所願意的嗎；最後的將成為最先的",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 5 葡萄園之歌",
+      "type": "經文",
+      "note": "依5:1-7 葡萄園是上主的園子、園主親自栽種等候好葡萄，與瑪20園主親自雇工對照"
+    },
+    {
+      "title": "最後的將成為最先的",
+      "type": "經文",
+      "note": "瑪19:30 與瑪20:16 首尾呼應，夾住本比喻"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "園主",
+    "管家",
+    "葡萄園工人"
+  ],
+  "places": [
+    "葡萄園",
+    "市集"
+  ],
+  "themes": [
+    "天國",
+    "慷慨",
+    "恩寵",
+    "一德納"
+  ]
+}

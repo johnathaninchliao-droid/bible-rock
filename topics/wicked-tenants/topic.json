@@ -1,0 +1,60 @@
+{
+  "id": "wicked-tenants",
+  "title": "兇惡園戶比喻",
+  "subtitle": "三福音串珠：葡萄園租給園戶、僕人被打被殺、兒子被殺、匠人棄而不用的石頭",
+  "status": "review",
+  "scene": "agents/pudding/tenants-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/tenants-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 21:33-46",
+      "note": "家主栽葡萄園、圍籬笆、挖壓酒池、蓋守望台，租給園戶；僕人被打被殺被石砸，兒子被推出園外殺死；司祭長與法利塞人聽出是指他們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_21_.html"
+    },
+    {
+      "ref": "馬爾谷福音 12:1-12",
+      "note": "園主栽園圍籬笆挖壓酒池蓋守望台；僕人逐個被打、打傷頭、殺死，兒子被殺拋出園外；經師司祭長想逮捕耶穌卻怕群眾",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_12_.html"
+    },
+    {
+      "ref": "路加福音 20:9-19",
+      "note": "一人栽葡萄園租給園戶遠行；僕人三次被打空手回去，兒子被推出園外殺死；聽眾說斷然不可，耶穌引匠人棄石",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 5 葡萄園之歌",
+      "type": "經文",
+      "note": "依5:1-2 栽園、圍籬笆、挖壓酒池、蓋守望台，耶穌比喻開頭逐字呼應"
+    },
+    {
+      "title": "聖詠 118 匠人棄石",
+      "type": "經文",
+      "note": "詠118:22-23 匠人棄而不用的石頭，反而成了屋角的基石，三福音皆引用"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "園主",
+    "園戶",
+    "主人的兒子",
+    "司祭長",
+    "法利塞人"
+  ],
+  "places": [
+    "葡萄園",
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "葡萄園",
+    "匠人棄石",
+    "審判",
+    "兒子"
+  ]
+}

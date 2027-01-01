@@ -60,6 +60,12 @@
     "status": "review"
   },
   {
+    "id": "wicked-tenants",
+    "title": "兇惡園戶比喻",
+    "subtitle": "三福音串珠：葡萄園租給園戶、僕人被打被殺、兒子被殺、匠人棄而不用的石頭",
+    "status": "review"
+  },
+  {
     "id": "centurion-faith",
     "title": "百夫長的信德",
     "subtitle": "瑪路串珠：僕人癱瘓、托人求情、只說一句話、信德之大",
@@ -252,6 +258,12 @@
     "status": "review"
   },
   {
+    "id": "caesar-coin",
+    "title": "凱撒的歸凱撒",
+    "subtitle": "三福音串珠：納稅給凱撒、德納銀幣、肖像與名號、凱撒的歸凱撒天主的歸天主",
+    "status": "review"
+  },
+  {
     "id": "good-samaritan",
     "title": "善良的撒瑪黎雅人",
     "subtitle": "路加福音串珠：誰是我的近人、動了憐憫的心、你去照樣做罷",
@@ -297,6 +309,12 @@
     "id": "gerasene",
     "title": "葛達辣附魔人",
     "subtitle": "三福音串珠：墳墓區、軍旅、豬群入海、回去傳述",
+    "status": "review"
+  },
+  {
+    "id": "vineyard-workers",
+    "title": "葡萄園工人比喻",
+    "subtitle": "瑪竇福音串珠：清晨雇工、一德納、最後的將成為最先的、園主的慷慨",
     "status": "review"
   },
   {

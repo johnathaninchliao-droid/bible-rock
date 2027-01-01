@@ -1,0 +1,51 @@
+{
+  "id": "caesar-coin",
+  "title": "凱撒的歸凱撒",
+  "subtitle": "三福音串珠：納稅給凱撒、德納銀幣、肖像與名號、凱撒的歸凱撒天主的歸天主",
+  "status": "review",
+  "scene": "agents/pudding/coin-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/coin-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 22:15-22",
+      "note": "法利塞人與黑落德黨人設陷阱問納稅給凱撒合不合法；耶穌看穿惡意，要德納看肖像名號，答凱撒的歸凱撒，天主的歸天主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_22_.html"
+    },
+    {
+      "ref": "馬爾谷福音 12:13-17",
+      "note": "法利塞人與黑落德黨人來陷害；耶穌說為什麼試探我，拿德納來看肖像名號，答完眾人驚奇",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_12_.html"
+    },
+    {
+      "ref": "路加福音 20:20-26",
+      "note": "密探裝作義人問納稅；耶穌看穿詭計，要德納看肖像名號；他們在百姓前抓不到話柄，驚奇他的答覆默然無語",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 1 天主肖像",
+      "type": "推論",
+      "note": "推論：錢幣有凱撒肖像歸凱撒，人有天主肖像（創1:27）歸天主，屬解經推論，非經文原話"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "法利塞人",
+    "黑落德黨人"
+  ],
+  "places": [
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "凱撒",
+    "德納",
+    "天主肖像",
+    "納稅"
+  ]
+}
