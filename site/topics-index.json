@@ -198,6 +198,18 @@
     "status": "review"
   },
   {
+    "id": "widow-son",
+    "title": "納因城寡婦之子",
+    "subtitle": "路加獨有：城門口相遇、動了憐憫、青年人坐起",
+    "status": "review"
+  },
+  {
+    "id": "bleeding-woman",
+    "title": "患血漏婦人與雅依洛女兒",
+    "subtitle": "三福音串珠：摸衣邊得痊癒、不要怕只要信、女孩起來",
+    "status": "review"
+  },
+  {
     "id": "paul-conversion",
     "title": "掃祿皈依",
     "subtitle": "宗徒大事錄串珠：大馬士革強光、跌倒失明、阿納尼雅按手",
@@ -243,6 +255,12 @@
     "id": "pentecost",
     "title": "聖神降臨",
     "subtitle": "宗徒大事錄串珠：強風、火舌、各國語言、教會誕生",
+    "status": "review"
+  },
+  {
+    "id": "gerasene",
+    "title": "葛達辣附魔人",
+    "subtitle": "三福音串珠：墳墓區、軍旅、豬群入海、回去傳述",
     "status": "review"
   },
   {

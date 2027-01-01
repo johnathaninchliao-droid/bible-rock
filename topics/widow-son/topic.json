@@ -1,0 +1,41 @@
+{
+  "id": "widow-son",
+  "title": "納因城寡婦之子",
+  "subtitle": "路加獨有：城門口相遇、動了憐憫、青年人坐起",
+  "status": "review",
+  "scene": "agents/pudding/widowson-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/widowson-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 7:11-17",
+      "note": "路加獨有：寡婦獨子出殯，耶穌動憐憫說不要哭，按住棺架命青年人起來，交還母親",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "列王紀上 17 厄里亞復活寡婦之子（經文）",
+      "type": "經文",
+      "note": "列上17:17-24 厄里亞祈禱，孩子復活交還母親；路7:15 交還母親與此呼應"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "納因城寡婦",
+    "寡婦之子"
+  ],
+  "places": [
+    "納因城",
+    "城門口"
+  ],
+  "themes": [
+    "憐憫",
+    "復活",
+    "先知"
+  ]
+}

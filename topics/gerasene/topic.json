@@ -1,0 +1,56 @@
+{
+  "id": "gerasene",
+  "title": "葛達辣附魔人",
+  "subtitle": "三福音串珠：墳墓區、軍旅、豬群入海、回去傳述",
+  "status": "review",
+  "scene": "agents/pudding/gerasene-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/gerasene-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 8:28-34",
+      "note": "瑪竇獨有：兩個附魔人從墳墓出來，異常兇猛，魔鬼求進豬群，全城請耶穌離開",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_8_.html"
+    },
+    {
+      "ref": "馬爾谷福音 5:1-20",
+      "note": "馬爾谷最詳：一個人住墳墓、鐵鏈捆不住、自稱軍旅，豬約二千衝入海，痊癒者回去傳述",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_5_.html"
+    },
+    {
+      "ref": "路加福音 8:26-39",
+      "note": "路加：葛達辣地方，對面加里肋亞，痊癒者穿衣坐在耶穌腳前，耶穌命他回家傳述",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_8_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 65 墳墓與豬肉（推論）",
+      "type": "推論",
+      "note": "推論：依65:4-5 住墳墓、吃豬肉的悖逆圖像與本段墳墓、豬群呼應，串連屬解經推論，非經文原話"
+    },
+    {
+      "title": "三福音平行記載（經文）",
+      "type": "經文",
+      "note": "瑪8 兩人、谷5 路8 一人，各卷獨有細節不混寫"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "葛達辣附魔人"
+  ],
+  "places": [
+    "葛達辣",
+    "加里肋亞海對岸",
+    "墳墓區"
+  ],
+  "themes": [
+    "驅魔",
+    "釋放",
+    "傳述"
+  ]
+}
