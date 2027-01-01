@@ -36,6 +36,20 @@ footer{color:#8a7550;line-height:1.7;font-size:.92rem}
 
 <section class="card"><h2>五、默想抽籤</h2><p id="drawText">按下面抽一題。</p><button id="draw">抽一題</button></section>
 
+<section class="card"><h2>六、四福音覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。逐章標記，確定進度與範圍，不漏經文。</p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<script>
+const books=[["瑪竇福音",28,[14,15,26]],["馬爾谷福音",16,[6,8,14]],["路加福音",24,[9,22]],["若望福音",21,[6]]];
+let doneTotal=0,total=0;const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{total+=n;doneTotal+=done.length;
+const h=document.createElement('h3');h.textContent=name;cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;c.title=d?'已錨定':'待補';g.appendChild(c)}cov.appendChild(g)});
+document.getElementById('covMsg').textContent=`已錨定 ${doneTotal} / ${total} 章，待補 ${total-doneTotal} 章，逐章補事件串珠直到全覆蓋。`;
+</script>
 <footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
 經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈瑪竇福音〉第 14 章等；完整串珠出處見探索器。</footer>
 </main>
