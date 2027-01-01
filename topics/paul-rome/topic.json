@@ -1,0 +1,58 @@
+{
+  "id": "paul-rome",
+  "title": "保祿到羅馬",
+  "subtitle": "宗徒大事錄串珠：默里達毒蛇、頗里約父親治癒、羅馬寓所鎖鏈講道、救恩送給外邦人",
+  "status": "review",
+  "scene": "agents/pudding/rome-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/rome-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 28:1-15",
+      "note": "默里達島土人生火款待，毒蛇纏住保祿的手被抖入火裏毫不受害；首領頗里約的父親患熱病痢疾，保祿祈禱覆手治好，島上病人都來治癒；三月後航行，弟兄從羅馬到阿丕約市場和三館迎接",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_28_.html"
+    },
+    {
+      "ref": "宗徒大事錄 28:16-31",
+      "note": "羅馬寓所與看守士兵獨居，召猶太首領說明為以色列所希望的事帶鎖鏈；從早到晚講解天主的國，引梅瑟法律和先知書勸信耶穌；賃房兩年接待來客，宣講非常自由沒有人禁止",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_28_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞的硬心預言",
+      "type": "經文",
+      "note": "宗 28:26-27 保祿引依 6:9-10：聽是聽但不了解，救恩已送給外邦人，他們將要聽從"
+    },
+    {
+      "title": "往羅馬作證應驗",
+      "type": "經文",
+      "note": "宗 23:11 主說須在羅馬作證；宗 28 保祿到羅馬寓所講道，宗徒大事錄在此收束"
+    },
+    {
+      "title": "鎖鏈中的自由",
+      "type": "經文",
+      "note": "宗 28:20、30-31 帶鎖鏈卻宣講非常自由，沒有人禁止"
+    }
+  ],
+  "people": [
+    "保祿",
+    "頗里約",
+    "猶太首領"
+  ],
+  "places": [
+    "默里達",
+    "羅馬",
+    "阿丕約市場"
+  ],
+  "themes": [
+    "鎖鏈",
+    "天主的國",
+    "外邦人",
+    "作證"
+  ]
+}

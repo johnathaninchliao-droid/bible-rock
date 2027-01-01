@@ -706,5 +706,23 @@
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
     "status": "review"
+  },
+  {
+    "id": "paul-farewell",
+    "title": "保祿告別厄弗所長老",
+    "subtitle": "宗徒大事錄串珠：特洛阿厄烏提曷墮樓、米肋托告別、豺狼警戒、施予比領受更為有福",
+    "status": "review"
+  },
+  {
+    "id": "paul-shipwreck",
+    "title": "保祿航海遇難",
+    "subtitle": "宗徒大事錄串珠：猶里約百夫長、東北風颶風、天使顯現、擘餅、二百七十六人全得救",
+    "status": "review"
+  },
+  {
+    "id": "paul-rome",
+    "title": "保祿到羅馬",
+    "subtitle": "宗徒大事錄串珠：默里達毒蛇、頗里約父親治癒、羅馬寓所鎖鏈講道、救恩送給外邦人",
+    "status": "review"
   }
 ]

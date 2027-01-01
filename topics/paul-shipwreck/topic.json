@@ -1,0 +1,58 @@
+{
+  "id": "paul-shipwreck",
+  "title": "保祿航海遇難",
+  "subtitle": "宗徒大事錄串珠：猶里約百夫長、東北風颶風、天使顯現、擘餅、二百七十六人全得救",
+  "status": "review",
+  "scene": "agents/pudding/shipwreck-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/shipwreck-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 27:1-26",
+      "note": "保祿交百夫長猶里約押往意大利，良港保祿警告航海危險不被聽從；東北風颶風捲船，拋貨拋用具，多日不見日星；天使夜間顯現：不要害怕，必要站在凱撒面前，同船的人都賜給你",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_27_.html"
+    },
+    {
+      "ref": "宗徒大事錄 27:27-44",
+      "note": "第十四夜亞得里亞海飄流，拋四錨等天亮，水手逃船被保祿阻止；天亮前勸眾人用飯，拿餅感謝天主擘開，二百七十六人吃飽；船擱淺衝壞，百夫長阻止殺囚犯，眾人登陸得救",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_27_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "海上風浪與平息",
+      "type": "推論",
+      "note": "推論：詠 107:23-30 航海人遇風浪呼求上主、風浪平息，與宗 27 颶風中得救平行，屬對照推論，非經文引用"
+    },
+    {
+      "title": "站在凱撒面前",
+      "type": "經文",
+      "note": "宗 27:24 天使的話呼應宗 23:11 主勉勵往羅馬作證與 25:11 上訴凱撒"
+    },
+    {
+      "title": "擘餅感謝",
+      "type": "經文",
+      "note": "宗 27:35 保祿在眾人前拿餅感謝天主擘開，與宗 20:7、11 特洛阿擘餅相連"
+    }
+  ],
+  "people": [
+    "保祿",
+    "猶里約",
+    "阿黎斯塔苛"
+  ],
+  "places": [
+    "良港",
+    "克里特",
+    "亞得里亞海"
+  ],
+  "themes": [
+    "颶風",
+    "不要害怕",
+    "擘餅",
+    "得救"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "paul-farewell",
+  "title": "保祿告別厄弗所長老",
+  "subtitle": "宗徒大事錄串珠：特洛阿厄烏提曷墮樓、米肋托告別、豺狼警戒、施予比領受更為有福",
+  "status": "review",
+  "scene": "agents/pudding/farewell-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/farewell-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "宗徒大事錄 20:1-16",
+      "note": "保祿經馬其頓希臘往耶路撒冷趕五旬節；特洛阿一週第一天相聚擘餅，講道至半夜，青年厄烏提曷坐窗台熟睡從三樓墮下，保祿伏身抱住，孩子活了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_20_.html"
+    },
+    {
+      "ref": "宗徒大事錄 20:17-38",
+      "note": "米肋托請厄弗所長老來告別：聖神束縛往耶路撒冷，鎖鏈患難等待，不珍惜性命；眾人以後不得再見我的面，警戒兇暴豺狼與謬論，跪下祈禱，眾人抱頸大哭送上船",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "守望者警戒",
+      "type": "推論",
+      "note": "推論：則 33 厄則克耳作守望者吹號警戒，與宗 20:26-31 保祿作證無罪、警戒豺狼的牧者責任平行，屬對照推論，非經文引用"
+    },
+    {
+      "title": "施予比領受更為有福",
+      "type": "經文",
+      "note": "宗 20:35 保祿引主耶穌的話；此語不見於四福音記載，是宗徒大事錄保存的主言"
+    },
+    {
+      "title": "牧養天主的教會",
+      "type": "經文",
+      "note": "宗 20:28 聖神立長老為監督，牧養天主用自己的血所取得的教會"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄烏提曷",
+    "厄弗所長老",
+    "弟茂德"
+  ],
+  "places": [
+    "特洛阿",
+    "米肋托",
+    "厄弗所"
+  ],
+  "themes": [
+    "告別",
+    "警醒",
+    "擘餅",
+    "施予"
+  ]
+}
