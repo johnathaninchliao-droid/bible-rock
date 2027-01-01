@@ -1,0 +1,53 @@
+{
+  "id": "presentation",
+  "title": "耶穌受割損與獻於聖殿",
+  "subtitle": "路加福音串珠：第八天起名耶穌、獻於上主、西默盎抱嬰孩、亞納稱謝",
+  "status": "review",
+  "scene": "agents/pudding/presentation-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/presentation-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 2:21-38",
+      "note": "路加獨有：第八天受割損起名耶穌（天使在母胎前已起的名）；滿潔淨日子後上耶路撒冷獻於上主，獻一對斑鳩或兩隻雛鴿；義人西默盎受聖神感動抱嬰孩，稱他為啟示異邦的光明、以色列的榮耀，並預言利劍刺透瑪利亞的心；八十四歲女先知亞納不離聖殿，稱謝天主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 13 首生獻於上主",
+      "type": "經文",
+      "note": "路2:23引上主法律：凡開胎的首生男兒應祝聖於上主，串出13"
+    },
+    {
+      "title": "肋未紀 12 產婦潔淨與獻禮",
+      "type": "經文",
+      "note": "路2:22-24潔淨日子與一對斑鳩獻禮，照肋12的規定"
+    },
+    {
+      "title": "依撒意亞 49 異邦的光明",
+      "type": "經文",
+      "note": "西默盎稱嬰孩為啟示異邦的光明（路2:32），串依49上主僕人作萬民的光明"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "瑪利亞",
+    "若瑟",
+    "西默盎",
+    "亞納"
+  ],
+  "places": [
+    "耶路撒冷聖殿"
+  ],
+  "themes": [
+    "獻於聖殿",
+    "西默盎頌",
+    "異邦的光明",
+    "利劍刺心"
+  ]
+}

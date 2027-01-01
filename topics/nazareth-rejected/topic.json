@@ -1,0 +1,59 @@
+{
+  "id": "nazareth-rejected",
+  "title": "耶穌族人與納匝肋被拒",
+  "subtitle": "路谷串珠：會堂讀依撒意亞、今天應驗、鄉親驚訝轉怒、推向山崖、先知不受歡迎",
+  "status": "review",
+  "scene": "agents/pudding/nazareth-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/nazareth-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "路加福音 4:16-30",
+      "note": "路加獨有完整場面：安息日進納匝肋會堂，展開依撒意亞卷軸讀上主的神臨於我身，說今天這段聖經應驗了；眾人驚訝這不是若瑟的兒子嗎；耶穌舉厄里亞往匝爾法特寡婦、厄里叟治納阿曼為例，眾人大怒，把他趕出城推到山崖邊，他卻從他們中間走過去",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_4_.html"
+    },
+    {
+      "ref": "馬爾谷福音 6:1-6",
+      "note": "馬爾谷獨有：回本鄉在會堂教訓，眾人驚訝智慧與奇能，說這不是那木匠、瑪利亞的兒子嗎，雅各伯若瑟猶達西滿的兄弟嗎；耶穌說先知除本鄉本族本家外不受輕視；因他們不信，不能行什麼奇能，只治好幾個病人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 61 上主的神臨於我身",
+      "type": "經文",
+      "note": "路4:18-19耶穌在會堂宣讀依61，向貧窮人傳喜訊、釋放俘虜、宣布上主恩慈之年"
+    },
+    {
+      "title": "列王紀上 17 匝爾法特寡婦",
+      "type": "經文",
+      "note": "路4:25-26耶穌自舉厄里亞被派往外邦寡婦家為例"
+    },
+    {
+      "title": "列王紀下 5 納阿曼治癒",
+      "type": "經文",
+      "note": "路4:27耶穌自舉厄里叟只治好敘利亞人納阿曼為例"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "若瑟",
+    "瑪利亞",
+    "厄里亞",
+    "厄里叟"
+  ],
+  "places": [
+    "納匝肋",
+    "納匝肋會堂"
+  ],
+  "themes": [
+    "先知被拒",
+    "今天應驗",
+    "恩慈之年",
+    "本鄉不信"
+  ]
+}

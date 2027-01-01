@@ -1,0 +1,58 @@
+{
+  "id": "genealogy",
+  "title": "耶穌家譜",
+  "subtitle": "瑪路串珠：亞巴郎與達味的子孫、十四代三段、五位婦女、追溯到亞當與天主",
+  "status": "review",
+  "scene": "agents/pudding/genealogy-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/genealogy-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "瑪竇福音 1",
+      "note": "瑪竇獨有開頭：亞巴郎生依撒格一路到若瑟，十四代三段（亞巴郎到達味、達味到巴比倫流徙、流徙到基督）；名單中有塔瑪爾、辣哈布、盧德、烏黎雅的妻子、瑪利亞五位婦女；接著若瑟夢中得知瑪利亞由聖神受孕，給孩子起名耶穌，厄瑪奴耳",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_1_.html"
+    },
+    {
+      "ref": "路加福音 3:23-38",
+      "note": "路加獨有位置與方向：耶穌受洗後、約三十歲開始傳教時才列家譜，由若瑟往上追溯，經達味、亞巴郎、諾厄，一路到亞當、天主；名單無婦女，含瑪竇沒有的名字",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 12 亞巴郎蒙召",
+      "type": "經文",
+      "note": "瑪1:1稱耶穌為亞巴郎之子，串創12天主許諾地上萬民因亞巴郎蒙祝福"
+    },
+    {
+      "title": "撒慕爾紀下 7 達味之約",
+      "type": "經文",
+      "note": "瑪1:1、路3:31稱達味子孫，串撒下7天主許諾達味家室與王權永存"
+    },
+    {
+      "title": "兩份家譜方向對照",
+      "type": "推論",
+      "note": "瑪竇由亞巴郎往下寫到耶穌，路加由耶穌往上追到亞當天主；讀法對照為推論，經文未自述寫法用意"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "亞巴郎",
+    "達味",
+    "若瑟",
+    "瑪利亞"
+  ],
+  "places": [
+    "白冷"
+  ],
+  "themes": [
+    "家譜",
+    "亞巴郎之子",
+    "達味之子",
+    "厄瑪奴耳"
+  ]
+}
