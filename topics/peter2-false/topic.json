@@ -1,0 +1,52 @@
+{
+  "id": "peter2-false",
+  "title": "伯多祿後書：假教師",
+  "subtitle": "公函串珠：假先知、貪婪宴席、巴郎驢開口、自由的奴隸",
+  "status": "review",
+  "scene": "agents/pudding/pet2false-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pet2false-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿後書 2",
+      "note": "假教師偷引異端、貪婪宴席；天主不寬容犯罪天使、諾厄與羅特蒙救；巴郎愛不義工價，驢開口阻止",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "戶籍紀 22 巴郎與驢",
+      "type": "經文",
+      "note": "伯後2:15-16 明述巴郎愛不義工價、驢以人言阻止"
+    },
+    {
+      "title": "創世紀 19 羅特蒙救",
+      "type": "經文",
+      "note": "伯後2:7 義人羅特蒙拯救，正是創19"
+    },
+    {
+      "title": "猶達書 假教師",
+      "type": "經文",
+      "note": "伯後2 與猶達書論假教師多處平行相串"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "巴郎",
+    "羅特",
+    "諾厄"
+  ],
+  "places": [
+    "小亞細亞"
+  ],
+  "themes": [
+    "假教師",
+    "貪婪",
+    "巴郎",
+    "真自由"
+  ]
+}

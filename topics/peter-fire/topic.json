@@ -1,0 +1,49 @@
+{
+  "id": "peter-fire",
+  "title": "伯多祿前書：火煉的考驗",
+  "subtitle": "公函串珠：基督受苦、愛遮掩罪、款待服事、火煉不奇怪",
+  "status": "review",
+  "scene": "agents/pudding/petfire-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/petfire-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿前書 4",
+      "note": "基督肉身受苦，你們也以同樣心志裝備；彼此熱切相愛，愛遮掩許多罪；火煉考驗不要驚奇，為基督名受苦有福",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "箴言 10 愛遮掩過犯",
+      "type": "經文",
+      "note": "伯前4:8 明引箴10:12 愛遮掩一切過犯"
+    },
+    {
+      "title": "依撒意亞 11 榮耀神臨",
+      "type": "經文",
+      "note": "伯前4:14 榮耀的神、即天主的神停留在你們身上，與依11:2 相串"
+    },
+    {
+      "title": "則克耳 9 從聖所開始審判",
+      "type": "推論",
+      "note": "伯前4:17 審判從天主家開始，與則9 從聖所開始相呼應，屬推論串珠"
+    }
+  ],
+  "people": [
+    "伯多祿"
+  ],
+  "places": [
+    "小亞細亞"
+  ],
+  "themes": [
+    "火煉考驗",
+    "愛遮掩罪",
+    "款待服事",
+    "為基督受苦"
+  ]
+}

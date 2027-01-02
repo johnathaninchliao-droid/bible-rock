@@ -42,6 +42,24 @@
     "status": "review"
   },
   {
+    "id": "peter-fire",
+    "title": "伯多祿前書：火煉的考驗",
+    "subtitle": "公函串珠：基督受苦、愛遮掩罪、款待服事、火煉不奇怪",
+    "status": "review"
+  },
+  {
+    "id": "peter2-false",
+    "title": "伯多祿後書：假教師",
+    "subtitle": "公函串珠：假先知、貪婪宴席、巴郎驢開口、自由的奴隸",
+    "status": "review"
+  },
+  {
+    "id": "peter2-nature",
+    "title": "伯多祿後書：分受天主性體",
+    "subtitle": "公函串珠：寶貴許諾、分受天主性體、信德加德行、變像見證",
+    "status": "review"
+  },
+  {
     "id": "peter-heals-lame",
     "title": "伯多祿治癒瘸子",
     "subtitle": "宗徒大事錄串珠：美門口、金銀我沒有、因耶穌的名行走",

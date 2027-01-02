@@ -1,0 +1,50 @@
+{
+  "id": "peter2-nature",
+  "title": "伯多祿後書：分受天主性體",
+  "subtitle": "公函串珠：寶貴許諾、分受天主性體、信德加德行、變像見證",
+  "status": "review",
+  "scene": "agents/pudding/pet2nature-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pet2nature-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿後書 1",
+      "note": "天主寶貴許諾使你們分受天主性體；信德加德行、知識、節制、忍耐、虔敬、友愛、愛德；伯多祿親見變像威榮",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "瑪竇福音 17 登山變像",
+      "type": "經文",
+      "note": "伯後1:16-18 親眼見過威榮、聽見天上聲音，正是瑪17 變像"
+    },
+    {
+      "title": "創世紀 1 按天主肖像",
+      "type": "推論",
+      "note": "分受天主性體與創1 肖像恢復相連，屬推論串珠"
+    },
+    {
+      "title": "弟茂德後書 3 聖經默感",
+      "type": "經文",
+      "note": "伯後1:20-21 先知預言由聖神推動，與弟後3:16 相串"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "耶穌"
+  ],
+  "places": [
+    "聖山"
+  ],
+  "themes": [
+    "分受天主性體",
+    "信德加德行",
+    "變像見證",
+    "寶貴許諾"
+  ]
+}

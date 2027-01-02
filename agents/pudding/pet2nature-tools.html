@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伯多祿後書：分受天主性體｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>伯多祿後書：分受天主性體</h1><p>場景反推：年老伯多祿石屋寫書信提醒，窗外登山變像榮光，桌上油燈與階梯象徵信德加德行。</p>
+<img class="scene" src="pet2nature-scene.webp" alt="伯多祿後書：分受天主性體主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+<section class="card"><h2>翻牌對照</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+<section class="card"><h2>串珠摺疊</h2><details><summary>瑪竇福音 17 登山變像（經文）</summary><p>伯後1:16-18 親眼見過威榮、聽見天上聲音，正是瑪17 變像。</p></details><details><summary>創世紀 1 按天主肖像（推論）</summary><p>分受天主性體與創1 肖像恢復相連，屬推論串珠。</p></details><details><summary>弟茂德後書 3 聖經默感（經文）</summary><p>伯後1:20-21 先知預言由聖神推動，與弟後3:16 相串。</p></details></section>
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。本頁只列涉及書卷：伯多祿後書。<a href="coverage-all.html">全站總覆蓋表</a></p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈伯多祿後書〉第 1 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["恩寵平安因認識天主加增（伯後1:2）", "寶貴許諾，分受天主性體（伯後1:4）", "信德加德行、知識、節制（伯後1:5-6）", "忍耐、虔敬、友愛、愛德（伯後1:6-7）", "不要忘記已潔淨舊罪（伯後1:9）", "親見威榮，聽見天上聲音（伯後1:16-18）"];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const pairs=[["許諾／性體", "寶貴許諾／分受天主性體"], ["信德／德行", "信德為始／德行層層加增"], ["盲目／潔淨", "忘記潔淨／眼瞎短視"], ["巧言／見證", "巧妙虛構／親眼見證"]];
+[["重生／望德", "復活重生／活潑望德"], ["產業／朽壞", "天上不朽／地上朽壞"], ["金子／信德", "火煉金子／信德更寶貴"], ["草花／主話", "草枯花謝／主話永存"]];
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["伯多祿後書", 3, [1]]];
+const cov=document.getElementById('cov');let msgs=[];
+books.forEach(([name,n,done])=>{msgs.push(name+' '+done.length+'/'+n);
+const h=document.createElement('h3');h.textContent=name;cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent='本頁涉及書卷已錨定 '+books.reduce((s,b)=>s+b[2].length,0)+' / '+books.reduce((s,b)=>s+b[1],0)+' 章，逐章補串珠直到全覆蓋。';
+</script></body></html>
