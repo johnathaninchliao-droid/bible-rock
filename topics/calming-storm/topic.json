@@ -42,6 +42,46 @@
       "title": "耶穌步行水面",
       "type": "經文",
       "note": "瑪 14:22-33 再次在海上顯出權柄，伯多祿下沉"
+    },
+    {
+      "from": "瑪 8:23",
+      "to": "宗 27:9-44",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:23 → 宗 27:9f。耶穌與門徒上船渡海，串到保祿乘船往羅馬途中遇大風浪、船難得救的航程。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:25",
+      "to": "瑪 14:30",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:25 → 瑪 14:30。門徒喚醒耶穌喊「主，救命啊」，串到伯多祿在水面下沉時喊「主，救我罷」。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:26",
+      "to": "瑪 6:30",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:26 → 瑪 6:30。耶穌責備門徒是小信德的人，串到山中聖訓論天主照顧野草、小信德的人不要憂慮。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:26",
+      "to": "瑪 8:10",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:26 → 瑪 8:10。同章對照：百夫長有這樣大的信心，門徒卻在風浪中膽怯小信。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:26",
+      "to": "聖詠 65:8-9",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:26 → 詠 65:9。耶穌叱責風和海遂大為平靜，串到聖詠稱天主平息海洋的喧嘩與波濤。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
     }
   ],
   "people": [
@@ -55,5 +95,6 @@
     "信德",
     "風浪",
     "權柄"
-  ]
+  ],
+  "scene2": "agents/pudding/storm-scene2.webp"
 }

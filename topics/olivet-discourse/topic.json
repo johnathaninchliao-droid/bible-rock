@@ -42,6 +42,46 @@
       "title": "諾厄日子對照",
       "type": "經文",
       "note": "瑪24:37-39人子來臨如諾厄日子，經文自述"
+    },
+    {
+      "from": "瑪 24:8",
+      "to": "羅 8:22",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 24 右欄：24:8 → 羅 8:22。一切只是痛苦的開始，串到受造界一同嘆息、如產痛等待救贖。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/24.html"
+    },
+    {
+      "from": "瑪 24:14",
+      "to": "羅 10:18",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 24 右欄：24:14 → 羅 10:18。天國福音必先在全世界宣講給萬民作證，串到保祿引聖詠說福音的聲音傳遍天下。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/24.html"
+    },
+    {
+      "from": "瑪 24:29",
+      "to": "依 13:9-10",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 24 右欄：24:29 → 依 13:9-10。太陽昏暗、月亮不發光、星辰墜下，串到依撒意亞論上主日子天象昏暗的預言。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/24.html"
+    },
+    {
+      "from": "瑪 24:31",
+      "to": "得前 4:16",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 24 右欄：24:31 → 得前 4:16。人子派遣天使以洪聲號角聚集被選者，串到保祿說主親自從天降來、天使長呼聲與天主號角。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/24.html"
+    },
+    {
+      "from": "瑪 24:35",
+      "to": "依 40:8",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 24 右欄：24:35 → 依 40:8。天地要過去、耶穌的話決不會過去，串到依撒意亞說草枯花謝、惟天主的話永遠常存。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/24.html"
     }
   ],
   "people": [
@@ -59,5 +99,6 @@
     "末世",
     "警醒",
     "人子來臨"
-  ]
+  ],
+  "scene2": "agents/pudding/olivet-scene2.webp"
 }
