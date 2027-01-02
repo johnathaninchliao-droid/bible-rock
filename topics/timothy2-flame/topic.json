@@ -1,0 +1,62 @@
+{
+  "id": "timothy2-flame",
+  "title": "弟茂德後書：不要以福音為恥",
+  "subtitle": "保祿書信串珠：洛依與歐尼刻的真誠信德、挑旺天主恩賜、不要以福音為恥",
+  "status": "review",
+  "scene": "agents/pudding/tim2flame-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/tim2flame-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德後書 1:1-5",
+      "note": "記念洛依與歐尼刻的真誠信德，相信也在弟茂德內",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_1_.html"
+    },
+    {
+      "ref": "弟茂德後書 1:6-10",
+      "note": "挑旺天主恩賜；天主賜的不是怯懦之神，而是大能愛德慎重之神",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_1_.html"
+    },
+    {
+      "ref": "弟茂德後書 1:11-18",
+      "note": "不要以福音為恥；保祿受苦不以為恥，知道所信的是誰",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "羅馬書 1 不以福音為恥",
+      "type": "經文",
+      "note": "羅 1:16 我不以福音為恥，因為福音是天主的德能"
+    },
+    {
+      "title": "弟茂德前書 4 不要忽略恩賜",
+      "type": "經文",
+      "note": "弟前 4:14 不要忽略你內的恩賜"
+    },
+    {
+      "title": "宗徒大事錄 16 弟茂德的母親",
+      "type": "推論",
+      "note": "推論：宗 16:1 弟茂德母親是信主的猶太婦人，與弟後 1 歐尼刻相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "洛依",
+    "歐尼刻"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "挑旺恩賜",
+    "不要以福音為恥",
+    "真誠信德",
+    "大能愛德慎重"
+  ]
+}

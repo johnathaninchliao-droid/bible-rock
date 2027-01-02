@@ -1,0 +1,60 @@
+{
+  "id": "timothy2-soldier",
+  "title": "弟茂德後書：精兵與器皿",
+  "subtitle": "保祿書信串珠：基督精兵、按規則競賽、勞苦農夫；大戶人家金銀器皿作貴重用途",
+  "status": "review",
+  "scene": "agents/pudding/tim2soldier-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/tim2soldier-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德後書 2:1-7",
+      "note": "基督精兵不被俗務纏身；運動員按規則；農夫先享果實",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_2_.html"
+    },
+    {
+      "ref": "弟茂德後書 2:8-13",
+      "note": "記念耶穌基督復活；天主的話不受束縛",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_2_.html"
+    },
+    {
+      "ref": "弟茂德後書 2:14-26",
+      "note": "大戶人家有金銀瓦木器皿；潔淨自己作貴重器皿",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "格林多前書 9 賽跑奪獎",
+      "type": "經文",
+      "note": "格前 9:24-27 賽跑的都跑，但只有一人得獎賞"
+    },
+    {
+      "title": "厄弗所書 6 天主軍裝",
+      "type": "推論",
+      "note": "推論：弗 6 全副軍裝與弟後 2 精兵意象相串"
+    },
+    {
+      "title": "羅馬書 9 陶工與器皿",
+      "type": "經文",
+      "note": "羅 9:21 陶工有權用同一團泥作貴重或卑賤器皿"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "精兵",
+    "運動員",
+    "農夫",
+    "貴重器皿"
+  ]
+}

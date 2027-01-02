@@ -1,0 +1,60 @@
+{
+  "id": "timothy2-scripture",
+  "title": "弟茂德後書：末世與聖經",
+  "subtitle": "保祿書信串珠：末世危險日子人只愛自己；聖經全是天主默感的，為教導有益",
+  "status": "review",
+  "scene": "agents/pudding/tim2scripture-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/tim2scripture-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德後書 3:1-9",
+      "note": "末世危險日子，人只愛自己、貪財、自誇",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_3_.html"
+    },
+    {
+      "ref": "弟茂德後書 3:10-15",
+      "note": "弟茂德自幼熟悉聖經，能使人獲得救恩智慧",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_3_.html"
+    },
+    {
+      "ref": "弟茂德後書 3:16-17",
+      "note": "聖經全是天主默感的，為教導責斥矯正有益",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "伯多祿後書 1 預言出於聖神",
+      "type": "經文",
+      "note": "伯後 1:21 預言從未出於人意，而是人受聖神感動說出"
+    },
+    {
+      "title": "弟茂德前書 4 末世離棄信德",
+      "type": "經文",
+      "note": "弟前 4:1 末世有些人離棄信德"
+    },
+    {
+      "title": "詠 119 天主的話是燈",
+      "type": "推論",
+      "note": "推論：詠 119:105 你的話是我步履前的明燈，與弟後 3 聖經光照相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "末世",
+    "聖經默感",
+    "教導責斥",
+    "自幼熟悉聖經"
+  ]
+}
