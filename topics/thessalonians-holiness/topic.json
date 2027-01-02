@@ -1,0 +1,61 @@
+{
+  "id": "thessalonians-holiness",
+  "title": "得撒洛尼前書：成聖與愛",
+  "subtitle": "保祿書信串珠：天主的旨意是要你們成聖；弟兄友愛，安靜親手工作",
+  "status": "review",
+  "scene": "agents/pudding/thesholiness-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thesholiness-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "得撒洛尼前書 4:1-8",
+      "note": "天主的旨意是要你們成聖，戒避邪淫，聖潔地保存自己的身體",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_4_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 4:9-12",
+      "note": "論弟兄友愛，你們已蒙天主教導彼此相愛；要安靜地親手工作",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_4_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 4:13-18",
+      "note": "論亡者不要憂傷；主必親自從天降來，亡者要復活，我們要同主常在一起",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 19 成聖",
+      "type": "經文",
+      "note": "肋 19:2 你們應是聖的，因為我上主你們的天主是聖的"
+    },
+    {
+      "title": "格林多前書 15 復活",
+      "type": "經文",
+      "note": "格前 15 論亡者復活與號角，與得前 4:16 相串"
+    },
+    {
+      "title": "瑪竇福音 22 愛近人",
+      "type": "推論",
+      "note": "推論：瑪 22 愛近人如自己，與得前 4:9 弟兄友愛相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "得撒洛尼信友"
+  ],
+  "places": [
+    "得撒洛尼",
+    "馬其頓"
+  ],
+  "themes": [
+    "成聖",
+    "弟兄友愛",
+    "安靜工作",
+    "亡者復活"
+  ]
+}

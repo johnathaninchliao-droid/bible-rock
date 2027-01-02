@@ -1,0 +1,64 @@
+{
+  "id": "thessalonians-ministry",
+  "title": "得撒洛尼前書：保祿的牧養",
+  "subtitle": "保祿書信串珠：如乳母撫育、如父親勸勉；弟茂德帶來信德與愛德的好消息",
+  "status": "review",
+  "scene": "agents/pudding/thesministry-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thesministry-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "得撒洛尼前書 2:7-12",
+      "note": "我們在你們中間是溫和的，如同乳母撫育自己的子女；又如父親對待子女一樣勸勉你們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 2:17-20",
+      "note": "我們極願見你們的面；你們就是我們的希望、喜樂與榮冠",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 3:1-8",
+      "note": "我們打發弟茂德去堅固你們；他回來報告你們的信德與愛德，我們就得了安慰",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 17 得撒洛尼",
+      "type": "經文",
+      "note": "宗 17:1-9 保祿在得撒洛尼宣講後被迫離開，掛念信友"
+    },
+    {
+      "title": "宗徒大事錄 18 格林多",
+      "type": "經文",
+      "note": "宗 18 弟茂德與息耳瓦諾從馬其頓來到格林多與保祿會合"
+    },
+    {
+      "title": "依撒意亞 66 乳母",
+      "type": "推論",
+      "note": "推論：依 66 天主如母親安慰，與得前 2:7 乳母意象相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "息耳瓦諾",
+    "得撒洛尼信友"
+  ],
+  "places": [
+    "得撒洛尼",
+    "雅典",
+    "馬其頓"
+  ],
+  "themes": [
+    "乳母撫育",
+    "父親勸勉",
+    "弟茂德報告",
+    "信德愛德"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "thessalonians-day",
+  "title": "得撒洛尼前書：主的日子",
+  "subtitle": "保祿書信串珠：主的日子如夜間的賊；你們是光明之子，要警醒",
+  "status": "review",
+  "scene": "agents/pudding/thesday-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thesday-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "得撒洛尼前書 5:1-5",
+      "note": "主的日子要如夜間的賊一樣來到；你們都是光明之子、白日之子",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_5_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 5:6-11",
+      "note": "我們不要睡覺，要警醒清醒；天主預定我們藉主耶穌基督獲得救恩",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_5_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 5:12-24",
+      "note": "要常喜樂，不斷祈禱，事事感謝；願賜平安的天主親自聖化你們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "瑪竇福音 24 賊來",
+      "type": "經文",
+      "note": "瑪 24:43 家主若知道賊幾時來，必要醒寤"
+    },
+    {
+      "title": "伯多祿後書 3 主的日子",
+      "type": "經文",
+      "note": "伯後 3:10 主的日子要如賊一樣來到"
+    },
+    {
+      "title": "路加福音 21 警醒",
+      "type": "推論",
+      "note": "推論：路 21 警醒祈禱，與得前 5:6 警醒清醒相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "得撒洛尼信友"
+  ],
+  "places": [
+    "得撒洛尼"
+  ],
+  "themes": [
+    "主的日子",
+    "光明之子",
+    "警醒",
+    "常喜樂"
+  ]
+}
