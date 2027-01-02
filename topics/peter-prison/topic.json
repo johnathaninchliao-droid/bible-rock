@@ -32,6 +32,46 @@
       "title": "天主的話發揚",
       "type": "經文",
       "note": "宗 12:24 迫害者死，聖言卻發揚光大，與宗6:7、19:20同句式"
+    },
+    {
+      "from": "宗 12:2",
+      "to": "瑪 20:22-23",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 12 右欄：12:2 → 瑪 20:22-23。雅各伯被劍殺害，串回耶穌問載伯德兒子能否喝他要喝的杯、預言他們要喝這杯。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/12.html"
+    },
+    {
+      "from": "宗 12:6",
+      "to": "宗 16:26-40",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 12 右欄：12:6 → 宗 16:26-40。伯多祿被鎖鏈縛在士兵中間，串到斐理伯保祿與息拉夜間祈禱、地震震開監門與鎖鏈。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/12.html"
+    },
+    {
+      "from": "宗 12:7",
+      "to": "列上 19:5-7",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 12 右欄：12:7 → 列上 19:5-7。天使拍伯多祿肋膀喚醒他起來，串到天使拍醒厄里亞、叫他起來吃喝走路。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/12.html"
+    },
+    {
+      "from": "宗 12:12",
+      "to": "伯前 5:13",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 12 右欄：12:12 → 伯前 5:13。出監後往若望馬爾谷母親瑪利亞家，串到伯多祿稱馬爾谷為我兒的問候。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/12.html"
+    },
+    {
+      "from": "宗 12:19,23",
+      "to": "加下 9:5-28",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 12 段首與右欄：黑落德慘死 → 加下 9:5-28；12:23 → 加下 9:9。黑落德不歸光榮於天主被蟲咬死，串到安提約古傲慢受擊、身體生蟲的結局。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/12.html"
     }
   ],
   "people": [
@@ -50,5 +90,6 @@
     "天使",
     "迫害",
     "出監"
-  ]
+  ],
+  "scene2": "agents/pudding/prison-scene2.webp"
 }

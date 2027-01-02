@@ -27,6 +27,46 @@
       "title": "若望福音 10 善牧",
       "type": "經文",
       "note": "若10耶穌自稱善牧，與若21餵養我的羊託付串連"
+    },
+    {
+      "from": "若 21:3",
+      "to": "瑪 4:18／路 5:4-10",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高若 21 右欄：21:3 → 瑪 4:18、路 5:4-10。伯多祿說我去打魚，串回起初蒙召與整夜勞苦捕不到魚、奉耶穌的話撒網得滿網的場面。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/57/21.html"
+    },
+    {
+      "from": "若 21:9,13",
+      "to": "若 6:11／路 24:41-43",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高若 21 右欄：21:9 → 路 24:41-43；21:13 → 若 6:11、路 24:42。炭火魚餅與耶穌拿餅遞給門徒，串到增餅時分餅與復活後在門徒前吃魚。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/57/21.html"
+    },
+    {
+      "from": "若 21:15",
+      "to": "宗 20:28",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高若 21 右欄：21:15 → 宗 20:28。耶穌託付餵養我的羔羊，串到保祿囑咐長老牧養天主的教會、天主以自己的血所取得的羊群。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/57/21.html"
+    },
+    {
+      "from": "若 21:17",
+      "to": "瑪 16:17-19",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高若 21 右欄：21:17 → 瑪 16:17-19。第三次愛主告白後餵養羊群，串回伯多祿認信時耶穌稱他為磐石、交給天國的鑰匙。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/57/21.html"
+    },
+    {
+      "from": "若 21:18",
+      "to": "伯後 1:14",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高若 21 右欄：21:18 → 伯後 1:14。耶穌預言伯多祿老年伸手被束、帶往不願意去的地方，串到伯多祿自述知道自己帳幕快要拆毀、正如主所指示。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/57/21.html"
     }
   ],
   "people": [
@@ -44,5 +84,6 @@
     "愛主",
     "餵養羊群",
     "跟隨"
-  ]
+  ],
+  "scene2": "agents/pudding/restored-scene2.webp"
 }

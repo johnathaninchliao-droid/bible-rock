@@ -32,6 +32,46 @@
       "title": "金銀與恩寵對照",
       "type": "推論",
       "note": "推論：伯多祿說金銀我沒有，把恩寵高於財物，屬解經推論"
+    },
+    {
+      "from": "宗 3:1-10",
+      "to": "宗 14:8-10",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高宗 3 段首參照：伯多祿治好胎生瘸子 → 宗 14:8-10。串到保祿在呂斯特辣治好生來瘸腿的人、同樣叫他站直起來。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/3.html"
+    },
+    {
+      "from": "宗 3:1",
+      "to": "路 8:51",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 3 右欄：3:1 → 路 8:51。伯多祿與若望同上聖殿，串回兩人同雅各伯被耶穌帶進雅依洛女兒房間的核心門徒組合。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/3.html"
+    },
+    {
+      "from": "宗 3:6",
+      "to": "宗 4:10",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 3 右欄：3:6 → 宗 4:10。因納匝肋人耶穌基督的名字行走，串到伯多祿在公議會明言這人痊癒是因耶穌基督的名。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/3.html"
+    },
+    {
+      "from": "宗 3:8",
+      "to": "路 7:22",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 3 右欄：3:8 → 路 7:22。瘸子跳起來行走讚美天主，串到耶穌答若翰門徒：瘸子行走是默西亞來臨的記號。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/3.html"
+    },
+    {
+      "from": "宗 3:9",
+      "to": "宗 2:47",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 3 右欄：3:9 → 宗 2:47。百姓看見他行走讚美天主，串到初期教會讚美天主、得眾百姓愛戴。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/3.html"
     }
   ],
   "people": [
@@ -48,5 +88,6 @@
     "耶穌的名",
     "信德",
     "讚美"
-  ]
+  ],
+  "scene2": "agents/pudding/lame-scene2.webp"
 }
