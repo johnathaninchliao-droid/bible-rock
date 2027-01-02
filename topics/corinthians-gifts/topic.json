@@ -1,0 +1,50 @@
+{
+  "id": "corinthians-gifts",
+  "title": "格林多前書：神恩與身體",
+  "subtitle": "保祿書信串珠：神恩雖多，聖神卻是一位；你們就是基督的身體，各自是肢體",
+  "status": "review",
+  "scene": "agents/pudding/gifts-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/gifts-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 12:1-11",
+      "note": "神恩雖多，聖神卻是一位；智慧、知識、信德、治病等恩賜同一聖神分施",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_12_.html"
+    },
+    {
+      "ref": "格林多前書 12:12-31",
+      "note": "身體只有一個，肢體卻有許多；你們就是基督的身體，各自是肢體",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "羅馬書 12:4-8 一身多肢",
+      "type": "經文",
+      "note": "羅 12 同用身體肢體比喻，恩賜各異同屬一身"
+    },
+    {
+      "title": "宗徒大事錄 2:1-13 聖神降臨",
+      "type": "經文",
+      "note": "五旬節聖神分施語言恩賜，格前 12 神恩的根源"
+    }
+  ],
+  "people": [
+    "保祿",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "神恩",
+    "聖神",
+    "基督的身體",
+    "肢體"
+  ]
+}

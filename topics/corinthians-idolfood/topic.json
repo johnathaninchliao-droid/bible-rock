@@ -1,0 +1,51 @@
+{
+  "id": "corinthians-idolfood",
+  "title": "格林多前書：祭肉與良心",
+  "subtitle": "保祿書信串珠：知識使人自高自大，愛德才建樹人；不可絆倒軟弱弟兄",
+  "status": "review",
+  "scene": "agents/pudding/idolfood-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/idolfood-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 8:1-6",
+      "note": "偶像算不得什麼，天主只有一位；知識使人自高自大，愛德建樹人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_8_.html"
+    },
+    {
+      "ref": "格林多前書 8:7-13",
+      "note": "軟弱者良心受污染；不可因食物使弟兄跌倒，寧可永不吃肉",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_8_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 15:29 戒食祭肉",
+      "type": "經文",
+      "note": "耶路撒冷會議勸外邦信友戒食祭過偶像之物，與格前 8 同一問題"
+    },
+    {
+      "title": "羅馬書 14 軟弱與堅強",
+      "type": "經文",
+      "note": "羅 14 同論食物與軟弱弟兄，不可絆倒弟兄"
+    }
+  ],
+  "people": [
+    "保祿",
+    "軟弱弟兄",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "祭肉",
+    "良心",
+    "愛德",
+    "不絆倒弟兄"
+  ]
+}

@@ -814,5 +814,23 @@
     "title": "格林多前書：身體是聖神宮殿",
     "subtitle": "保祿書信串珠：你們的身體是聖神的宮殿，你們不是屬於自己，是用高價買來的",
     "status": "review"
+  },
+  {
+    "id": "corinthians-marriage",
+    "title": "格林多前書：婚姻與獨身",
+    "subtitle": "保祿書信串珠：各人領受不同的恩賜，結婚或獨身都為專心事奉主",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-idolfood",
+    "title": "格林多前書：祭肉與良心",
+    "subtitle": "保祿書信串珠：知識使人自高自大，愛德才建樹人；不可絆倒軟弱弟兄",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-gifts",
+    "title": "格林多前書：神恩與身體",
+    "subtitle": "保祿書信串珠：神恩雖多，聖神卻是一位；你們就是基督的身體，各自是肢體",
+    "status": "review"
   }
 ]

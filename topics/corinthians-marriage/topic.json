@@ -1,0 +1,55 @@
+{
+  "id": "corinthians-marriage",
+  "title": "格林多前書：婚姻與獨身",
+  "subtitle": "保祿書信串珠：各人領受不同的恩賜，結婚或獨身都為專心事奉主",
+  "status": "review",
+  "scene": "agents/pudding/marriage-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/marriage-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 7:1-9",
+      "note": "男人不親近女人倒好；為避免淫亂，各人該有自己的妻子、丈夫",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_7_.html"
+    },
+    {
+      "ref": "格林多前書 7:10-24",
+      "note": "已婚者不可離異；信與不信的配偶，天主召叫我們和睦相處",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_7_.html"
+    },
+    {
+      "ref": "格林多前書 7:25-40",
+      "note": "獨身為專心事奉主；結婚並非犯罪，各人照所領受的恩賜",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 2:24 二人成為一體",
+      "type": "經文",
+      "note": "格前 6:16 已引創 2:24；7 章婚姻教導承接同一婚姻根基"
+    },
+    {
+      "title": "瑪竇福音 19:11-12 獨身的恩賜",
+      "type": "推論",
+      "note": "耶穌說能領受獨身的就領受，與格前 7:7 各人領受不同恩賜互相呼應"
+    }
+  ],
+  "people": [
+    "保祿",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "婚姻",
+    "獨身",
+    "恩賜",
+    "專心事奉"
+  ]
+}
