@@ -1,0 +1,57 @@
+{
+  "id": "colossians-head",
+  "title": "哥羅森書：基督是頭",
+  "subtitle": "保祿書信串珠：不要被哲學欺騙；基督是教會身體的頭，藉十字架的血使萬有與天主和好、戰勝掌權者",
+  "status": "review",
+  "scene": "agents/pudding/colhead-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/colhead-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "哥羅森書 2:6-10",
+      "note": "你們既然接受了基督耶穌為主，就該在他內生活；不要被哲學與虛偽的欺騙所俘擄",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "哥羅森書 2:13-15",
+      "note": "天主塗抹了控告我們的債券，將它釘在十字架上，解除了率領者與掌權者的武裝",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄弗所書 1 基督為首",
+      "type": "經文",
+      "note": "弗 1:22-23 天主使基督作教會的元首，教會是他的身體；哥 2:10 基督是一切率領者與掌權者的元首"
+    },
+    {
+      "title": "哥羅森書 1 教會的頭",
+      "type": "經文",
+      "note": "哥 1:18 他是教會身體的頭，是元始，是死者中首先復生的，為使他在萬有之上居首位"
+    },
+    {
+      "title": "創世紀 3 踏碎蛇頭",
+      "type": "推論",
+      "note": "推論：創 3:15 女人的後裔要踏碎蛇的頭，與哥 2:15 十字架戰勝掌權者相串，屬解經推論"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "厄帕夫辣",
+    "哥羅森信友"
+  ],
+  "places": [
+    "哥羅森"
+  ],
+  "themes": [
+    "基督是頭",
+    "哲學欺騙",
+    "十字架得勝",
+    "在基督內生根"
+  ]
+}

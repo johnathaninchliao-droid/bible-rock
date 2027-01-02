@@ -1,0 +1,55 @@
+{
+  "id": "philippians-press",
+  "title": "斐理伯書：追求基督",
+  "subtitle": "監獄書信串珠：忘記背後，努力向前，向著目標奔跑，為爭取天主在基督內召我向上爭奪的獎品",
+  "status": "review",
+  "scene": "agents/pudding/philpress-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/philpress-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "斐理伯書 3:7-11",
+      "note": "從前以為有益的，如今為了基督都看作損失；只願認識基督與他復活的德能",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "斐理伯書 3:12-14",
+      "note": "忘記背後，努力向前，向著目標奔跑，為爭取天主召我向上爭奪的獎品",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "格林多前書 9 賽跑奪標",
+      "type": "經文",
+      "note": "格前 9:24-27 在運動場上賽跑的都跑，但只有一個得獎品；保祿克制自己，免得傳給別人後自己被淘汰"
+    },
+    {
+      "title": "希伯來書 12 奔跑行程",
+      "type": "經文",
+      "note": "希 12:1-2 卸下重擔與罪惡，堅忍奔跑擺在面前的行程，注視信德的創始者耶穌"
+    },
+    {
+      "title": "弟茂德後書 4 跑完行程",
+      "type": "推論",
+      "note": "推論：弟後 4:7 我已跑完了我的行程，守住了信德，與斐 3 向著目標奔跑相串，屬解經推論"
+    }
+  ],
+  "people": [
+    "保祿",
+    "斐理伯信友"
+  ],
+  "places": [
+    "斐理伯"
+  ],
+  "themes": [
+    "追求基督",
+    "忘記背後",
+    "努力向前",
+    "獎品"
+  ]
+}

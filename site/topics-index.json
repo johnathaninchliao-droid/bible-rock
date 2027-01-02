@@ -564,6 +564,12 @@
     "status": "review"
   },
   {
+    "id": "colossians-head",
+    "title": "哥羅森書：基督是頭",
+    "subtitle": "保祿書信串珠：不要被哲學欺騙；基督是教會身體的頭，藉十字架的血使萬有與天主和好、戰勝掌權者",
+    "status": "review"
+  },
+  {
     "id": "corinthians",
     "title": "格林多前後書串珠",
     "subtitle": "保祿寫信、派人送信、教會回應；事件入口加卷章覆蓋表",
@@ -693,6 +699,18 @@
     "id": "rich-young-man",
     "title": "富貴少年",
     "subtitle": "三福音串珠：我該做什麼善事、變賣一切、憂悶離去、駱駝穿針眼",
+    "status": "review"
+  },
+  {
+    "id": "philippians-live",
+    "title": "斐理伯書：為基督而活",
+    "subtitle": "監獄書信串珠：保祿帶鎖鏈反而使福音進展；我活著原是為基督，死了纔有益處",
+    "status": "review"
+  },
+  {
+    "id": "philippians-press",
+    "title": "斐理伯書：追求基督",
+    "subtitle": "監獄書信串珠：忘記背後，努力向前，向著目標奔跑，為爭取天主在基督內召我向上爭奪的獎品",
     "status": "review"
   },
   {
