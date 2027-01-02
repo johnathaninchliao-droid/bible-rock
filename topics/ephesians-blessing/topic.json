@@ -1,0 +1,55 @@
+{
+  "id": "ephesians-blessing",
+  "title": "厄弗所書：天上福分",
+  "subtitle": "保祿書信串珠：天主在基督內以天上各種屬神的福分祝福我們；揀選、預定、印記",
+  "status": "review",
+  "scene": "agents/pudding/ephblessing-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephblessing-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "厄弗所書 1:3-14",
+      "note": "讚頌天主：揀選、預定為義子、藉基督的血得救贖、受應許的聖神印記",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "厄弗所書 1:15-23",
+      "note": "保祿祈禱信友心眼明亮；基督復活升天，作教會的頭",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 44 傾注聖神",
+      "type": "推論",
+      "note": "依 44:3 天主傾注聖神在後裔身上；弗 1:13-14 受聖神印記與此許諾相連，此連結為推論"
+    },
+    {
+      "title": "羅馬書 8 預定與義子",
+      "type": "經文",
+      "note": "羅 8:29-30 天主預定人與子相似；弗 1:5 預定我們藉耶穌基督獲得義子的名分"
+    },
+    {
+      "title": "哥羅森書 1 基督為首",
+      "type": "經文",
+      "note": "哥 1:18 基督是身體——教會的頭；弗 1:22-23 天主使基督作教會的頭"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄弗所信友"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "天上福分",
+    "揀選預定",
+    "聖神印記",
+    "教會的頭"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ephesians-grace",
+  "title": "厄弗所書：因恩寵得救",
+  "subtitle": "保祿書信串珠：你們得救是藉恩寵；拆毀中間的牆垣，猶太人與外邦人合而為一",
+  "status": "review",
+  "scene": "agents/pudding/ephgrace-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephgrace-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "厄弗所書 2:1-10",
+      "note": "原死於過犯，天主使我們與基督一同復活；得救是藉恩寵、由信德",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "厄弗所書 2:11-22",
+      "note": "基督拆毀中間的牆垣，使猶太人與外邦人合而為一，成為天主的聖殿",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄則克耳 37 枯骨復活",
+      "type": "經文",
+      "note": "則 37 枯骨得生機站起來；弗 2:5 天主使死於過犯的人與基督一同復活"
+    },
+    {
+      "title": "羅馬書 3 因信成義",
+      "type": "經文",
+      "note": "羅 3:28 人成義是藉信德；弗 2:8-9 得救不是出於功行，免得有人自誇"
+    },
+    {
+      "title": "依撒意亞 57 和平的宣報",
+      "type": "經文",
+      "note": "依 57:19 平安歸於遠處與近處的人；弗 2:17 基督宣講和平給遠處與近處的人"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄弗所信友"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "因恩寵得救",
+    "死而復活",
+    "拆毀牆垣",
+    "合而為一"
+  ]
+}

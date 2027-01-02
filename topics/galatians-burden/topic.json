@@ -1,0 +1,60 @@
+{
+  "id": "galatians-burden",
+  "title": "迦拉達書：彼此承擔重擔",
+  "subtitle": "保祿書信串珠：彼此承擔重擔就滿全基督的法律；種什麼收什麼；身上帶耶穌的印記",
+  "status": "review",
+  "scene": "agents/pudding/burden-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/burden-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "迦拉達書 6:1-5",
+      "note": "屬神的人溫和勸戒跌倒的人；彼此承擔重擔，如此滿全基督的法律",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_6_.html"
+    },
+    {
+      "ref": "迦拉達書 6:6-10",
+      "note": "人種什麼就收什麼；行善不要灰心，到了時期必要收穫",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_6_.html"
+    },
+    {
+      "ref": "迦拉達書 6:11-18",
+      "note": "保祿親手寫大字；只誇耀主的十字架；身上帶耶穌的印記",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "格林多後書 5 新受造的人",
+      "type": "經文",
+      "note": "格後 5:17 誰在基督內就是新受造的人，與迦 6:15 受割損與否都算不得什麼、要緊的是新受造的人呼應"
+    },
+    {
+      "title": "格林多後書 11 保祿的苦難",
+      "type": "經文",
+      "note": "格後 11:23-27 勞苦、鞭打、監禁，是迦 6:17 身上帶耶穌印記的具體背景"
+    },
+    {
+      "title": "羅馬書 15 強者承擔弱者",
+      "type": "經文",
+      "note": "羅 15:1 堅強的人應承擔軟弱者的缺點，與迦 6:2 彼此承擔重擔同一勸勉"
+    }
+  ],
+  "people": [
+    "保祿",
+    "迦拉達信友"
+  ],
+  "places": [
+    "迦拉達"
+  ],
+  "themes": [
+    "彼此承擔重擔",
+    "種什麼收什麼",
+    "十字架印記",
+    "新受造的人"
+  ]
+}

@@ -30,9 +30,21 @@
     "status": "review"
   },
   {
+    "id": "ephesians-blessing",
+    "title": "厄弗所書：天上福分",
+    "subtitle": "保祿書信串珠：天主在基督內以天上各種屬神的福分祝福我們；揀選、預定、印記",
+    "status": "review"
+  },
+  {
     "id": "ephesians-armor",
     "title": "厄弗所書：天主的軍裝",
     "subtitle": "保祿書信串珠：穿上天主的全副軍裝、抵抗魔鬼的陰謀、站穩",
+    "status": "review"
+  },
+  {
+    "id": "ephesians-grace",
+    "title": "厄弗所書：因恩寵得救",
+    "subtitle": "保祿書信串珠：你們得救是藉恩寵；拆毀中間的牆垣，猶太人與外邦人合而為一",
     "status": "review"
   },
   {
@@ -513,6 +525,12 @@
     "id": "galatians-abraham",
     "title": "迦拉達書：亞巴郎的信德",
     "subtitle": "保祿書信串珠：亞巴郎信了天主，這便算為他的正義；基督贖出我們脫離法律的咒詛",
+    "status": "review"
+  },
+  {
+    "id": "galatians-burden",
+    "title": "迦拉達書：彼此承擔重擔",
+    "subtitle": "保祿書信串珠：彼此承擔重擔就滿全基督的法律；種什麼收什麼；身上帶耶穌的印記",
     "status": "review"
   },
   {
