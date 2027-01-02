@@ -1,0 +1,54 @@
+{
+  "id": "revelation-dragon",
+  "title": "默示錄：女人與龍",
+  "subtitle": "默示錄串珠：披太陽的女人、紅龍、米額爾戰龍、逃往曠野",
+  "status": "review",
+  "scene": "agents/pudding/revdragon-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revdragon-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 12",
+      "note": "天上出現披太陽的女人與紅龍，女人生男嬰被提到天主寶座前；米額爾與天使戰勝龍，女人得大鷹翅膀逃往曠野，龍轉去與她其餘後裔交戰",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_12_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 3 蛇與女人的後裔",
+      "type": "經文",
+      "note": "創3:15 天主預言女人後裔要踏碎蛇頭；默12:9 大龍就是那古蛇、魔鬼撒殫，女人後裔與龍交戰相串。"
+    },
+    {
+      "title": "達尼爾 7 十角獸",
+      "type": "經文",
+      "note": "達7 第四獸有十角；默12:3 紅龍七頭十角，形象相串。"
+    },
+    {
+      "title": "出谷紀 19 鷹翼背負",
+      "type": "經文",
+      "note": "出19:4 天主如鷹翼背負以色列；默12:14 女人得大鷹兩翅飛往曠野，相串。"
+    }
+  ],
+  "people": [
+    "披太陽的女人",
+    "紅龍",
+    "米額爾",
+    "男嬰"
+  ],
+  "places": [
+    "天上",
+    "曠野"
+  ],
+  "themes": [
+    "女人",
+    "紅龍",
+    "米額爾",
+    "曠野",
+    "後裔"
+  ]
+}

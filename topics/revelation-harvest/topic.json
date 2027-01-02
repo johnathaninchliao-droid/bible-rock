@@ -1,0 +1,54 @@
+{
+  "id": "revelation-harvest",
+  "title": "默示錄：羔羊與收割",
+  "subtitle": "默示錄串珠：錫安山羔羊、十四萬四千新歌、三天使宣告、收割與榨葡萄",
+  "status": "review",
+  "scene": "agents/pudding/revharvest-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revharvest-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 14",
+      "note": "羔羊站在錫安山上，十四萬四千人唱新歌；三位天使宣告永遠福音、巴比倫傾倒與拜獸者受罰；人子如者坐雲上收割，葡萄被投入天主忿怒的大酒榨",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_14_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "岳厄爾 4 收割與酒榨",
+      "type": "經文",
+      "note": "岳4:13 伸鐮收割、踏酒榨因葡萄熟透；默14:15-19 收割莊稼與榨葡萄相串。思高卷名岳厄爾，章節對照其他譯本為岳3。"
+    },
+    {
+      "title": "依撒意亞 63 踏酒榨者",
+      "type": "經文",
+      "note": "依63:1-3 衣裳染紅如踏酒榨者；默14:19-20 酒榨在城外被踏、流出血來，相串。"
+    },
+    {
+      "title": "詠 2 錫安山上的君王",
+      "type": "推論",
+      "note": "詠2:6 天主在錫安聖山立君王；默14:1 羔羊站在錫安山上，屬推論對照。"
+    }
+  ],
+  "people": [
+    "羔羊",
+    "十四萬四千人",
+    "三位天使",
+    "人子如者"
+  ],
+  "places": [
+    "錫安山",
+    "巴比倫"
+  ],
+  "themes": [
+    "羔羊",
+    "新歌",
+    "收割",
+    "酒榨",
+    "福音"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "revelation-beasts",
+  "title": "默示錄：兩隻野獸",
+  "subtitle": "默示錄串珠：海中上來的獸、地中上來的獸、獸像、獸名數字六百六十六",
+  "status": "review",
+  "scene": "agents/pudding/revbeasts-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revbeasts-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 13",
+      "note": "海中上來七頭十角的獸得龍的權柄四十二個月；地中上來兩角如羔羊的獸行奇蹟、叫人拜獸像，在右手或額上受印記，獸名數字六百六十六",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "達尼爾 7 四獸",
+      "type": "經文",
+      "note": "達7 獅、熊、豹與十角獸；默13:2 海獸如豹、腳如熊、口如獅，集四獸形象於一身相串。"
+    },
+    {
+      "title": "申命紀 13 假先知行奇蹟",
+      "type": "經文",
+      "note": "申13 假先知行徵兆誘人隨從別神；默13 地獸行奇蹟叫人拜獸像，相串。"
+    },
+    {
+      "title": "厄則克耳 9 額上記號",
+      "type": "推論",
+      "note": "則9 天使在哀哭者額上畫記號免於殺戮；默13:16-17 獸印在右手或額上，與天主僕人的印相對，屬推論對照。"
+    }
+  ],
+  "people": [
+    "海獸",
+    "地獸",
+    "龍"
+  ],
+  "places": [
+    "海邊",
+    "大地"
+  ],
+  "themes": [
+    "野獸",
+    "獸像",
+    "印記",
+    "六百六十六",
+    "敬拜"
+  ]
+}

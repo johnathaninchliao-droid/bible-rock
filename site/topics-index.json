@@ -1228,5 +1228,23 @@
     "title": "默示錄：兩個證人",
     "subtitle": "默示錄串珠：量聖殿、兩個證人穿苦衣、橄欖樹與燈台、被殺復活升天、第七號筒",
     "status": "review"
+  },
+  {
+    "id": "revelation-dragon",
+    "title": "默示錄：女人與龍",
+    "subtitle": "默示錄串珠：披太陽的女人、紅龍、米額爾戰龍、逃往曠野",
+    "status": "review"
+  },
+  {
+    "id": "revelation-beasts",
+    "title": "默示錄：兩隻野獸",
+    "subtitle": "默示錄串珠：海中上來的獸、地中上來的獸、獸像、獸名數字六百六十六",
+    "status": "review"
+  },
+  {
+    "id": "revelation-harvest",
+    "title": "默示錄：羔羊與收割",
+    "subtitle": "默示錄串珠：錫安山羔羊、十四萬四千新歌、三天使宣告、收割與榨葡萄",
+    "status": "review"
   }
 ]
