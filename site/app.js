@@ -51,16 +51,40 @@ async function renderTopicIndex() {
       return;
     }
 
-    index.innerHTML = topics.map((topic) => {
-      const title = escapeHtml(topic.title || topic.id);
-      const subtitle = topic.subtitle ? `<p class="muted">${escapeHtml(topic.subtitle)}</p>` : "";
-      return `
-        <article class="topic-card">
-          <h3><a href="./site/topic.html?id=${encodeURIComponent(topic.id)}">${title}</a></h3>
-          ${subtitle}
-        </article>
-      `;
-    }).join("");
+    const BOOK_ORDER = [
+      "瑪竇福音", "馬爾谷福音", "路加福音", "若望福音", "宗徒大事錄",
+      "羅馬書", "格林多前書", "格林多後書", "迦拉達書", "厄弗所書",
+      "斐理伯書", "哥羅森書", "得撒洛尼前書", "得撒洛尼後書",
+      "弟茂德前書", "弟茂德後書", "弟鐸書", "費肋孟書", "希伯來書",
+      "雅各伯書", "伯多祿前書", "伯多祿後書", "若望一書", "若望二書",
+      "若望三書", "猶達書", "默示錄"
+    ];
+    const groups = new Map(BOOK_ORDER.map((book) => [book, []]));
+    for (const topic of topics) {
+      const book = groups.has(topic.book) ? topic.book : "其他";
+      if (!groups.has(book)) groups.set(book, []);
+      groups.get(book).push(topic);
+    }
+
+    index.innerHTML = [...groups.entries()]
+      .filter(([, items]) => items.length > 0)
+      .map(([book, items]) => `
+        <section class="book-group" aria-label="${escapeHtml(book)}">
+          <h3 class="book-heading">${escapeHtml(book)}（${items.length} 個主題）</h3>
+          <div class="topic-grid">
+            ${items.map((topic) => {
+              const title = escapeHtml(topic.title || topic.id);
+              const subtitle = topic.subtitle ? `<p class="muted">${escapeHtml(topic.subtitle)}</p>` : "";
+              return `
+                <article class="topic-card">
+                  <h4><a href="./site/topic.html?id=${encodeURIComponent(topic.id)}">${title}</a></h4>
+                  ${subtitle}
+                </article>
+              `;
+            }).join("")}
+          </div>
+        </section>
+      `).join("");
   } catch (error) {
     index.innerHTML = `<p class="muted">主題索引載入失敗：${escapeHtml(error.message)}</p>`;
   }
