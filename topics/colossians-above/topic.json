@@ -1,0 +1,62 @@
+{
+  "id": "colossians-above",
+  "title": "哥羅森書：思念天上事",
+  "subtitle": "保祿書信串珠：你們該思念天上的事；脫去舊人穿上新人；家庭守則彼此寬恕",
+  "status": "review",
+  "scene": "agents/pudding/colabove-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/colabove-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "哥羅森書 3:1-4",
+      "note": "你們既然與基督一同復活，就該追求天上的事，那裡有基督坐在天主的右邊",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "哥羅森書 3:12-17",
+      "note": "你們要穿上憐憫、良善、謙遜、溫和、含忍，彼此寬恕；愛德是全德的聯繫",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "哥羅森書 3:18-25",
+      "note": "妻子、丈夫、兒女、父親、僕人與主人，各在主內相待",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄弗所書 4 脫去舊人",
+      "type": "經文",
+      "note": "弗 4:22-24 脫去舊人，穿上新人；哥 3:9-10 脫去了舊人和他的行為，穿上了新人"
+    },
+    {
+      "title": "厄弗所書 5 家庭守則",
+      "type": "經文",
+      "note": "弗 5:21-6:9 夫妻、兒女、僕人守則與哥 3:18-4:1 平行"
+    },
+    {
+      "title": "創世紀 1 按肖像受造",
+      "type": "推論",
+      "note": "推論：哥 3:10 新人是照造物主的肖像而更新，與創 1:27 按天主肖像造人相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "哥羅森信友",
+    "費肋孟"
+  ],
+  "places": [
+    "哥羅森"
+  ],
+  "themes": [
+    "思念天上事",
+    "脫去舊人",
+    "家庭守則",
+    "彼此寬恕"
+  ]
+}

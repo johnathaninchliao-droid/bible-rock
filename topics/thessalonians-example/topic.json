@@ -1,0 +1,64 @@
+{
+  "id": "thessalonians-example",
+  "title": "得撒洛尼前書：信德的榜樣",
+  "subtitle": "保祿書信串珠：你們成了馬其頓與阿哈雅信友的榜樣；離棄偶像，事奉永生的天主",
+  "status": "review",
+  "scene": "agents/pudding/thesexample-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thesexample-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "得撒洛尼前書 1:2-5",
+      "note": "我們為你們眾人常感謝天主；福音傳到你們那裡，不僅憑言語，也憑德能與聖神",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 1:6-8",
+      "note": "你們成了馬其頓與阿哈雅一切信友的榜樣，主的話由你們傳揚開來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "得撒洛尼前書 1:9-10",
+      "note": "你們離棄了偶像，歸向天主，事奉永生的真天主，期待他的聖子從天降來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 17 得撒洛尼",
+      "type": "經文",
+      "note": "宗 17:1-9 保祿在得撒洛尼宣講，雅松接待，引起騷動"
+    },
+    {
+      "title": "宗徒大事錄 16 斐理伯",
+      "type": "經文",
+      "note": "宗 16 保祿在馬其頓斐理伯傳福音後往得撒洛尼"
+    },
+    {
+      "title": "依撒意亞 45 永生天主",
+      "type": "推論",
+      "note": "推論：依 45 唯有天主是真神，與得前 1:9 離棄偶像事奉永生天主相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "息耳瓦諾",
+    "弟茂德",
+    "得撒洛尼信友"
+  ],
+  "places": [
+    "得撒洛尼",
+    "馬其頓",
+    "阿哈雅"
+  ],
+  "themes": [
+    "信德榜樣",
+    "離棄偶像",
+    "事奉永生天主",
+    "期待聖子"
+  ]
+}

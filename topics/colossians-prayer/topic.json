@@ -1,0 +1,66 @@
+{
+  "id": "colossians-prayer",
+  "title": "哥羅森書：祈禱與書信",
+  "subtitle": "保祿書信串珠：恆心祈禱、醒寤感恩；交換書信；提希苛與敖乃息摩",
+  "status": "review",
+  "scene": "agents/pudding/colprayer-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/colprayer-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "哥羅森書 4:2-6",
+      "note": "你們要恆心祈禱，醒寤感恩；對外人要以智慧行事，言語常帶溫和",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_4_.html"
+    },
+    {
+      "ref": "哥羅森書 4:7-9",
+      "note": "提希苛與敖乃息摩會把這裡的一切告訴你們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_4_.html"
+    },
+    {
+      "ref": "哥羅森書 4:16",
+      "note": "這封書信在你們中宣讀後，也要使人在勞狄刻雅教會宣讀",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄弗所書 6 恆心祈禱",
+      "type": "經文",
+      "note": "弗 6:18 隨時用各種祈禱懇求；哥 4:2 恆心祈禱，醒寤感恩"
+    },
+    {
+      "title": "費肋孟書 敖乃息摩",
+      "type": "經文",
+      "note": "費 10-16 保祿為敖乃息摩求情；哥 4:9 敖乃息摩是忠信親愛的弟兄"
+    },
+    {
+      "title": "宗徒大事錄 20 提希苛",
+      "type": "推論",
+      "note": "推論：宗 20:4 提希苛隨保祿同行，與哥 4:7 提希苛傳信相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "提希苛",
+    "敖乃息摩",
+    "阿黎斯塔苛",
+    "馬爾谷",
+    "厄帕夫辣",
+    "路加"
+  ],
+  "places": [
+    "哥羅森",
+    "勞狄刻雅"
+  ],
+  "themes": [
+    "恆心祈禱",
+    "交換書信",
+    "醒寤感恩",
+    "溫和言語"
+  ]
+}

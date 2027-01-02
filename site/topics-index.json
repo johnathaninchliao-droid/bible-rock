@@ -558,6 +558,18 @@
     "status": "review"
   },
   {
+    "id": "colossians-above",
+    "title": "哥羅森書：思念天上事",
+    "subtitle": "保祿書信串珠：你們該思念天上的事；脫去舊人穿上新人；家庭守則彼此寬恕",
+    "status": "review"
+  },
+  {
+    "id": "colossians-prayer",
+    "title": "哥羅森書：祈禱與書信",
+    "subtitle": "保祿書信串珠：恆心祈禱、醒寤感恩；交換書信；提希苛與敖乃息摩",
+    "status": "review"
+  },
+  {
     "id": "colossians-christ",
     "title": "哥羅森書：基督居首位",
     "subtitle": "基督頌串珠：不可見天主的肖像、萬有受造、教會的頭、萬有與他和好",
@@ -657,6 +669,12 @@
     "id": "lost-sheep",
     "title": "迷失的羊與失錢",
     "subtitle": "路加瑪竇串珠：百羊失一牧人去找、十錢失一點燈掃地、找到歡喜請鄰人同樂",
+    "status": "review"
+  },
+  {
+    "id": "thessalonians-example",
+    "title": "得撒洛尼前書：信德的榜樣",
+    "subtitle": "保祿書信串珠：你們成了馬其頓與阿哈雅信友的榜樣；離棄偶像，事奉永生的天主",
     "status": "review"
   },
   {
