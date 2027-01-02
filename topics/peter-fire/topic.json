@@ -32,6 +32,46 @@
       "title": "則克耳 9 從聖所開始審判",
       "type": "推論",
       "note": "伯前4:17 審判從天主家開始，與則9 從聖所開始相呼應，屬推論串珠"
+    },
+    {
+      "from": "伯前 4:1",
+      "to": "羅 6:2,7",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 4 右欄：4:1 → 羅 6:2,7。基督肉身受苦、信徒以同樣心志裝備，串到受洗歸於基督的人已死於罪惡、脫離罪惡的奴役。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/4.html"
+    },
+    {
+      "from": "伯前 4:8",
+      "to": "雅 5:20",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 4 右欄：4:8 → 雅 5:20。彼此熱切相愛遮掩許多罪，串到使罪人回頭的人救了他的靈魂、遮掩許多罪過。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/4.html"
+    },
+    {
+      "from": "伯前 4:10",
+      "to": "羅 12:6-8／格前 12:4-11",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 4 右欄：4:10 → 羅 12:6-8、格前 12:4-11。各人領受恩賜彼此服事，串到保祿論神恩雖多、同一聖神分施，為共同益處。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/4.html"
+    },
+    {
+      "from": "伯前 4:13",
+      "to": "瑪 5:11-12／羅 5:3-5",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 4 右欄：4:13 → 瑪 5:11-12、羅 5:3-5。參與基督苦難應喜樂，串到為耶穌受辱罵有福，以及患難生忍耐、望德不令人蒙羞。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/4.html"
+    },
+    {
+      "from": "伯前 4:16",
+      "to": "宗 11:26",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 4 右欄：4:16 → 宗 11:26。若以基督徒身分受苦不要羞愧，串到門徒在安提約基雅首次被稱為基督徒。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/4.html"
     }
   ],
   "people": [
@@ -45,5 +85,6 @@
     "愛遮掩罪",
     "款待服事",
     "為基督受苦"
-  ]
+  ],
+  "scene2": "agents/pudding/petfire-scene2.webp"
 }

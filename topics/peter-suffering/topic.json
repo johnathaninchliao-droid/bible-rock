@@ -32,6 +32,46 @@
       "title": "依撒意亞 53 基督受苦",
       "type": "經文",
       "note": "伯前3:18 義者代不義者與依53 相串"
+    },
+    {
+      "from": "伯前 3:8",
+      "to": "羅 12:14-18",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 3 右欄：3:8 → 羅 12:14-18。同心合意、友愛弟兄，串到祝福迫害你們的人、與眾人和睦相處。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/3.html"
+    },
+    {
+      "from": "伯前 3:9",
+      "to": "路 6:28",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 3 右欄：3:9 → 路 6:28。不以惡報惡、反以祝福，串到耶穌教導祝福咒罵你們的人、為凌辱你們的人祈禱。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/3.html"
+    },
+    {
+      "from": "伯前 3:14",
+      "to": "瑪 5:10",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 3 右欄：3:14 → 瑪 5:10。即便為正義受苦也是有福，串到真福八端為義而受迫害的人是有福的。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/3.html"
+    },
+    {
+      "from": "伯前 3:18",
+      "to": "希 9:26-28",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 3 右欄：3:18 → 希 9:26-28。基督一次為罪受苦、義者代不義者，串到基督一次奉獻自己除免眾人的罪。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/3.html"
+    },
+    {
+      "from": "伯前 3:21",
+      "to": "哥 2:12-13",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 3 右欄：3:21 → 哥 2:12-13。洗禮不是除去肉體污穢、而是向天主求純潔良心，串到受洗與基督同葬同復活、罪過得赦。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/3.html"
     }
   ],
   "people": [
@@ -46,5 +86,6 @@
     "溫柔答覆",
     "洗禮",
     "基督榜樣"
-  ]
+  ],
+  "scene2": "agents/pudding/petsuffer-scene2.webp"
 }

@@ -37,6 +37,46 @@
       "title": "出谷紀 19 特選種族",
       "type": "經文",
       "note": "出19:5-6 司祭的國度，伯前2:9 承接"
+    },
+    {
+      "from": "伯前 2:4",
+      "to": "弗 2:20-22",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 2 右欄：2:4 → 弗 2:20-22。接近為人擯棄、為天主精選的活石，串到建築在宗徒先知基礎上、基督耶穌為屋角石，建為天主的住所。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/2.html"
+    },
+    {
+      "from": "伯前 2:9",
+      "to": "宗 26:18",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 2 右欄：2:9 → 宗 26:18。特選種族宣揚召叫者的奇妙光明，串到保祿受遣使人由黑暗轉入光明、由撒殫權下歸向天主。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/2.html"
+    },
+    {
+      "from": "伯前 2:10",
+      "to": "歐 2:25",
+      "relation": "經文呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 2 右欄：2:10 → 歐 1:6-9、2:3,25。從前不是天主子民、如今是天主子民，串到歐瑟亞預言不蒙愛憐的要稱為蒙愛憐。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/2.html"
+    },
+    {
+      "from": "伯前 5:7",
+      "to": "詠 55:23",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 5 右欄：5:7 → 詠 55:23。將一切掛慮託給天主、他必關照，串到聖詠將你的重擔卸給上主、他必扶持你。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/5.html"
+    },
+    {
+      "from": "伯前 5:10",
+      "to": "羅 8:18／格後 4:17",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯前 5 右欄：5:10 → 羅 8:18、格後 4:17。稍受痛苦後天主必成全堅固，串到現時苦楚比不上將來榮耀、輕微苦難成就永遠榮耀。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/76/5.html"
     }
   ],
   "people": [
@@ -52,5 +92,6 @@
     "受苦",
     "堅固",
     "王家司祭"
-  ]
+  ],
+  "scene2": "agents/pudding/peter-scene2.webp"
 }
