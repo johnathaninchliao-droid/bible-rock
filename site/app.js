@@ -227,7 +227,7 @@ async function renderTopic() {
         ${topic.subtitle ? `<p class="subtitle">${escapeHtml(topic.subtitle)}</p>` : ""}
       </header>
       ${topic.scene ? `<figure style="margin:0 0 20px"><img src="../${escapeHtml(topic.scene)}" alt="主場景示意圖" style="width:100%;border-radius:16px;display:block"><figcaption class="muted">主場景示意圖（人物外貌與場景為想像）</figcaption></figure>` : ""}
-      ${topic.scene2 ? `<figure style="margin:0 0 20px"><img src="../${escapeHtml(topic.scene2)}" alt="補充場景示意圖" style="width:100%;border-radius:16px;display:block"><figcaption class="muted">補充場景示意圖（依補入串珠構圖，人物外貌與場景為想像）</figcaption></figure>` : ""}
+      ${topic.scene2 ? `<figure style="margin:0 0 20px"><img src="../${escapeHtml(topic.scene2)}" alt="補充場景示意圖" style="width:100%;border-radius:16px;display:block"><figcaption class="muted">補充場景示意圖（依據董思高串珠構圖，人物外貌與場景為想像）</figcaption></figure>` : ""}
       <p style="display:flex;gap:10px;flex-wrap:wrap">${asArray(topic.tools).map(t=>`<a href="../${escapeHtml(t.href)}" style="background:#c9973f;color:#171208;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none">${escapeHtml(t.label)}</a>`).join("")}</p><div class="topic-content">
         ${renderTagSection("人物", "人物入口", topic.people)}
         ${renderTagSection("地點", "地點入口", topic.places)}
