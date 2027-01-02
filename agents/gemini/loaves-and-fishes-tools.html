@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五餅二魚｜串珠關係與互動研讀（Gemini 版）</title>
+  <style>
+    :root {
+      --bg: #18191c;
+      --card-bg: #22252a;
+      --card-border: #333842;
+      --gold: #d8a045;
+      --gold-bg: #382c16;
+      --text: #e7e9ec;
+      --text-muted: #9ba1ad;
+      --line: #424957;
+      --blue: #4a88d9;
+      --green: #48a868;
+      --purple: #9c6be0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 16px 12px 64px;
+    }
+    main { max-width: 900px; margin: 0 auto; }
+    h1 { color: var(--gold); margin: 0.2em 0; font-size: 1.8rem; }
+    h2 { font-size: 1.25rem; color: #fff; margin-top: 0; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; }
+    
+    .panel {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+    .badge-scripture { background: #1f3b25; color: #7de898; border: 1px solid #2d6138; }
+    .badge-ds { background: #3b2b1a; color: #e5b078; border: 1px solid #6b4c2b; }
+    .badge-note { background: #232d3d; color: #7cb2f5; border: 1px solid #375178; }
+    .badge-deduce { background: #39203b; color: #e38cee; border: 1px solid #6e3373; }
+
+    /* 節點連線關係圖 */
+    .graph-nodes {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .node-btn {
+      background: #2b303a;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .node-btn:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .node-btn.active {
+      background: var(--gold-bg);
+      border-color: var(--gold);
+      color: #fff;
+    }
+    .node-detail {
+      background: #1b1e23;
+      border-radius: 10px;
+      padding: 16px;
+      margin-top: 12px;
+      border-left: 4px solid var(--gold);
+      min-height: 80px;
+    }
+
+    /* 骨牌檢核卡片 */
+    .domino-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .domino-item {
+      background: #282d36;
+      border-radius: 10px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--line);
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.2s;
+    }
+    .domino-item.passed {
+      border-left-color: var(--green);
+      background: #1e2e24;
+    }
+    .domino-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+    }
+
+    /* 滑桿互動 */
+    .slider-box {
+      margin: 16px 0;
+      text-align: center;
+    }
+    input[type=range] {
+      width: 100%;
+      height: 8px;
+      border-radius: 4px;
+      background: var(--line);
+      outline: none;
+      cursor: pointer;
+    }
+    .slider-display {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .slider-card {
+      padding: 14px;
+      border-radius: 10px;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+    .sc-human { background: #332321; border: 1px solid #5a342f; }
+    .sc-grace { background: #192e27; border: 1px solid #295745; }
+
+    /* 抽籤 */
+    .draw-box {
+      text-align: center;
+      padding: 16px;
+    }
+    .draw-result {
+      margin: 16px 0;
+      padding: 16px;
+      background: #1e2229;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px dashed var(--gold);
+    }
+    button.action-btn {
+      background: var(--gold);
+      color: #171208;
+      font-weight: 700;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 24px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    button.action-btn:hover { background: #eab45c; }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 40px;
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="../../index.html">← 回首頁</a></p>
+  <h1>五餅二魚｜串珠關係與互動研讀</h1>
+  <p class="subtitle">Gemini 工具層產出｜照小磐石手感打造：關係節點、連鎖骨牌、匱乏與豐盛滑桿、默想抽籤。<br>
+  經文依據《思高聖經譯釋本》，短句引用並標註來源出處類型。</p>
+
+  <!-- 工具一：串珠關係圖節點 -->
+  <section class="panel">
+    <h2>一、八條串珠節點瀏覽器</h2>
+    <p style="color:var(--text-muted); font-size:0.9rem;">點選節點查看預像、平行記載與出處依據：</p>
+    <div class="graph-nodes" id="nodeContainer"></div>
+    <div class="node-detail" id="nodeDetail">請點選上方任一串珠節點檢視對應經文與依據。</div>
+  </section>
+
+  <!-- 工具二：五步骨牌連鎖展開 -->
+  <section class="panel">
+    <h2>二、增餅奇蹟：五步骨牌推進</h2>
+    <p style="color:var(--text-muted); font-size:0.9rem;">依序點選展開每一步驟，體會從困局到滿足的連鎖歷程：</p>
+    <div class="domino-list" id="dominoList"></div>
+  </section>
+
+  <!-- 工具三：眼界滑桿（人眼 vs 恩寵） -->
+  <section class="panel">
+    <h2>三、視角滑桿：算計人意 ↔ 領受恩寵</h2>
+    <div class="slider-box">
+      <input type="range" id="mindSlider" min="0" max="100" value="50">
+      <div class="slider-display">
+        <div class="slider-card sc-human" id="humanSide">
+          <b>門徒的計算與困局</b>
+          <p id="humanText">二百德納也不夠給他們每人買一點（若 6:7）；天色已晚，請打發群眾去村莊買食物（瑪 14:15）。</p>
+        </div>
+        <div class="slider-card sc-grace" id="graceSide">
+          <b>主耶穌的祝謝與富足</b>
+          <p id="graceText">耶穌拿起餅祝謝後擘開，分給坐下的人；眾人都吃飽了，剩下的碎塊裝滿十二筐（瑪 14:20；若 6:11-12）。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具四：默想抽籤 -->
+  <section class="panel">
+    <h2>四、生活反省籤筒</h2>
+    <div class="draw-box">
+      <div class="draw-result" id="drawBox">按下方按鈕抽取一條經文默想方向</div>
+      <button class="action-btn" id="drawBtn">抽籤默想</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站</p>
+    <p>經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版（瑪 14、谷 6、路 9、若 6）</p>
+    <p>場景圖與圖解為示意性質｜出處類型嚴格遵守共同規則</p>
+  </footer>
+</main>
+
+<script>
+// 1. 節點資料（八條串珠線）
+const crossrefsData = [
+  {
+    title: "四福音平行記載",
+    relation: "平行記載",
+    basis: "經文",
+    verse: "瑪 14:13-21 ↔ 谷 6:35-44 ↔ 路 9:12-17 ↔ 若 6:1-15",
+    note: "四部福音唯一共同收錄的生前增餅奇蹟，各卷互補細節。",
+    url: "https://www.ccreadbible.org/chinesebible/sigao"
+  },
+  {
+    title: "曠野中的瑪納",
+    relation: "舊約預像",
+    basis: "董思高串珠",
+    verse: "出谷紀 16 章 / 戶籍紀 11 章",
+    note: "天主在曠野從天降下食糧餵養以民；預表耶穌在此荒野賜糧。",
+    url: "https://sbbible.dsbiblecentre.org/index-n.html"
+  },
+  {
+    title: "厄里叟大麥餅奇蹟",
+    relation: "舊約預像",
+    basis: "董思高串珠",
+    verse: "列王紀下 4:42-44",
+    note: "厄里叟以二十個初熟大麥餅給百人吃且有剩餘；與若望福音「大麥餅」呼應。",
+    url: "https://sbbible.dsbiblecentre.org/index-n.html"
+  },
+  {
+    title: "第二次增餅（七餅）",
+    relation: "主題延續",
+    basis: "經文",
+    verse: "瑪 15:32-39 / 谷 8:1-10",
+    note: "七餅餵飽四千人、收滿七筐；與五餅二魚分開記載，不相混淆。",
+    url: "https://www.ccreadbible.org/chinesebible/sigao"
+  },
+  {
+    title: "最後晚餐的擘餅",
+    relation: "禮儀連繫",
+    basis: "引言註釋",
+    verse: "瑪 26:26 / 路 22:19",
+    note: "拿起、祝謝、擘開、遞交的禮儀動作前後呼應，指向聖體聖事。",
+    url: "https://sbbible.dsbiblecentre.org/index-n.html"
+  },
+  {
+    title: "生命之糧言論",
+    relation: "主題延續",
+    basis: "經文",
+    verse: "若望福音 6:31-35, 48-51",
+    note: "我就是生命的食糧；吃這食糧的，必生活到永遠。",
+    url: "https://www.ccreadbible.org/chinesebible/sigao"
+  },
+  {
+    title: "門徒人物線",
+    relation: "人物關係",
+    basis: "經文",
+    verse: "斐理伯、安德肋、伯多祿",
+    note: "耶穌試探斐理伯；安德肋引薦帶餅魚的孩童。",
+    url: "https://www.ccreadbible.org/chinesebible/sigao"
+  },
+  {
+    title: "荒野與海邊地點線",
+    relation: "地點",
+    basis: "經文",
+    verse: "加里肋亞海 / 提庇黎雅海 / 貝特賽達",
+    note: "路加指出靠近貝特賽達城，其餘強調退入荒野之地。",
+    url: "https://www.ccreadbible.org/chinesebible/sigao"
+  }
+];
+
+function getBadgeClass(basis) {
+  switch(basis) {
+    case '經文': return 'badge-scripture';
+    case '董思高串珠': return 'badge-ds';
+    case '引言註釋': return 'badge-note';
+    default: return 'badge-deduce';
+  }
+}
+
+const nodeContainer = document.getElementById('nodeContainer');
+const nodeDetail = document.getElementById('nodeDetail');
+
+crossrefsData.forEach((item, idx) => {
+  const btn = document.createElement('div');
+  btn.className = 'node-btn';
+  btn.innerHTML = `<span class="badge ${getBadgeClass(item.basis)}">${item.basis}</span><b>${item.title}</b><div style="font-size:0.8rem;color:var(--text-muted);margin-top:4px">${item.relation}</div>`;
+  btn.onclick = () => {
+    document.querySelectorAll('.node-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    nodeDetail.innerHTML = `
+      <div style="margin-bottom:8px">
+        <span class="badge ${getBadgeClass(item.basis)}">${item.basis}</span>
+        <strong style="font-size:1.1rem;color:var(--gold)">${item.title}</strong>
+        <span style="color:var(--text-muted);margin-left:8px">(${item.relation})</span>
+      </div>
+      <p style="margin:4px 0"><b>相關經文：</b>${item.verse}</p>
+      <p style="margin:4px 0;color:#cbd5e1">${item.note}</p>
+      <p style="margin-top:8px;font-size:0.85rem"><a href="${item.url}" target="_blank" rel="noopener">前往核對思高原文 →</a></p>
+    `;
+  };
+  nodeContainer.appendChild(btn);
+});
+
+// 2. 骨牌連鎖展開資料
+const dominos = [
+  { step: "第一步：退到荒野", desc: "若翰受害後，耶穌退往荒野；然而群眾步行跟隨，耶穌動了憐憫（瑪 14:13-14）。" },
+  { step: "第二步：面對現實", desc: "門徒前來請打發群眾去買吃的，耶穌卻說：「你們給他們吃罷！」（谷 6:37）" },
+  { step: "第三步：交出微小", desc: "安德肋說：這裡有一個兒童，帶著五個大麥餅和兩條魚，但這於這麼多人算得什麼？（若 6:9）" },
+  { step: "第四步：舉目祝謝", desc: "耶穌拿起餅魚，舉目向天祝福了，擘開遞給門徒分發，大家按組坐下（路 9:14-16）。" },
+  { step: "第五步：眾皆飽飫", desc: "眾人都吃了，且都吃飽了；收拾剩餘的碎塊，裝滿了十二筐（瑪 14:20）。" }
+];
+
+const dominoList = document.getElementById('dominoList');
+dominos.forEach((d, idx) => {
+  const item = document.createElement('div');
+  item.className = 'domino-item';
+  item.innerHTML = `
+    <div class="domino-head">
+      <span>${d.step}</span>
+      <span style="font-size:0.85rem;color:var(--text-muted)" id="status-${idx}">[點擊展開]</span>
+    </div>
+    <div style="display:none;margin-top:8px;font-size:0.95rem;color:#cbd5e1" id="desc-${idx}">${d.desc}</div>
+  `;
+  item.onclick = () => {
+    const desc = document.getElementById(`desc-${idx}`);
+    const stat = document.getElementById(`status-${idx}`);
+    const isHidden = desc.style.display === 'none';
+    desc.style.display = isHidden ? 'block' : 'none';
+    stat.textContent = isHidden ? '✓ 已閱' : '[點擊展開]';
+    item.classList.toggle('passed', isHidden);
+  };
+  dominoList.appendChild(item);
+});
+
+// 3. 滑桿切換視角
+const slider = document.getElementById('mindSlider');
+const humanSide = document.getElementById('humanSide');
+const graceSide = document.getElementById('graceSide');
+
+slider.oninput = (e) => {
+  const val = e.target.value;
+  humanSide.style.opacity = (110 - val) / 100;
+  graceSide.style.opacity = (val) / 100;
+};
+
+// 4. 抽籤默想
+const quotes = [
+  "「你們給他們吃罷！」——在看似資源缺乏時，主是否也邀請我先獻上手中有限的才能與心力？",
+  "「這裡有一個兒童，帶著五個大麥餅和兩條魚。」——即使微小如孩童的午餐，只要交在主手中，就能成為無數人的滋養。",
+  "「耶穌退避到山裡去了。」——當眾人因奇蹟要擁戴祂為王時，耶穌守住使命，不隨世俗稱讚起舞。我的焦點是否也常回到天父？",
+  "「把剩餘的碎塊收集起來，免得糟蹋了。」——面對天主的恩典，我們是否懂得珍惜細微的恩惠，不隨意浪費？",
+  "「我就是生命的食糧；到我這裡來的，永不會飢餓。」——物質飽足之後，我的心靈是否真正渴慕從上而來的真實食糧？"
+];
+
+const drawBtn = document.getElementById('drawBtn');
+const drawBox = document.getElementById('drawBox');
+
+drawBtn.onclick = () => {
+  drawBox.textContent = "祈禱抽取中……";
+  setTimeout(() => {
+    const q = quotes[Math.floor(Math.random() * quotes.length)];
+    drawBox.textContent = q;
+  }, 250);
+};
+</script>
+</body>
+</html>
