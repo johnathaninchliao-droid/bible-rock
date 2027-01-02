@@ -4,6 +4,7 @@
   "subtitle": "保祿書信串珠：一個身體、一個聖神；脫去舊人，穿上新人",
   "status": "review",
   "scene": "agents/pudding/ephunity-scene.webp",
+  "scene2": "agents/pudding/ephunity-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",
@@ -37,6 +38,46 @@
       "title": "哥羅森書 3 穿上新人",
       "type": "經文",
       "note": "哥 3:9-10 脫去舊人穿上新人；弗 4:22-24 同一勸勉"
+    },
+    {
+      "from": "弗 4:3",
+      "to": "哥 3:14-15",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高弗 4 右欄：4:3 → 哥 3:14-15。以和平聯繫保持聖神合一，串到愛德是全德聯繫、基督的平安在心中作主。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/4.html"
+    },
+    {
+      "from": "弗 4:8",
+      "to": "宗 2:33",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 4 右欄：4:8 → 宗 2:33。基督升上高天把恩惠賜與人，串到祂被舉揚到天主右邊、領受聖神傾注下來。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/4.html"
+    },
+    {
+      "from": "弗 4:14",
+      "to": "哥 2:4-8",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高弗 4 右欄：4:14 → 哥 2:4-8。不再做小孩子被教義之風飄盪，串到不要被人以花言巧語欺騙、不要被哲學空談俘虜。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/4.html"
+    },
+    {
+      "from": "弗 4:30",
+      "to": "依 63:10；弗 1:13",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 4 右欄：4:30 → 依 63:10、弗 1:13。不可使天主的聖神憂鬱、受印證待得救日，串到以色列使聖神憂鬱，及受恩許聖神印證。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/4.html"
+    },
+    {
+      "from": "弗 4:32",
+      "to": "瑪 6:12,14-15；哥 3:13",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 4 右欄：4:32 → 瑪 6:12、14-15、哥 3:13。彼此寬恕如天主在基督內寬恕你們，串到寬免我們的罪債如我們寬免別人，及主怎樣寬恕你們也要照樣寬恕。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/4.html"
     }
   ],
   "people": [

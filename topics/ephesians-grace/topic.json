@@ -4,6 +4,7 @@
   "subtitle": "保祿書信串珠：你們得救是藉恩寵；拆毀中間的牆垣，猶太人與外邦人合而為一",
   "status": "review",
   "scene": "agents/pudding/ephgrace-scene.webp",
+  "scene2": "agents/pudding/ephgrace-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",
@@ -37,6 +38,46 @@
       "title": "依撒意亞 57 和平的宣報",
       "type": "經文",
       "note": "依 57:19 平安歸於遠處與近處的人；弗 2:17 基督宣講和平給遠處與近處的人"
+    },
+    {
+      "from": "弗 2:4",
+      "to": "出 34:6；羅 5:8",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 2 右欄：2:4 → 出 34:6、羅 5:8。富於慈悲的天主因大愛愛我們，串到上主是慈悲寬仁的天主，及我們還在罪人時基督為我們死了。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/2.html"
+    },
+    {
+      "from": "弗 2:6",
+      "to": "羅 8:11；哥 3:1-4",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 2 右欄：2:6 → 羅 8:11、哥 3:1-4。使我們同基督復活一同坐在天上，串到賜生命的聖神使身體復活，及你們已與基督一同復活當求天上的事。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/2.html"
+    },
+    {
+      "from": "弗 2:10",
+      "to": "格後 5:17",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高弗 2 右欄：2:10 → 格後 5:17。我們是天主的化工、在基督內受造行善工，串到誰在基督內就是新受造物、舊的已成過去。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/2.html"
+    },
+    {
+      "from": "弗 2:14",
+      "to": "依 9:5；迦 3:28",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 2 右欄：2:14 → 依 9:5、迦 3:28。基督是我們的和平、拆毀中間牆垣使雙方合一，串到和平之王誕生，及猶太人希臘人不再分、在基督內同為一人。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/2.html"
+    },
+    {
+      "from": "弗 2:20-22",
+      "to": "依 28:16；格前 3:16；伯前 2:5",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 2 右欄：2:20-22 → 依 28:16、格前 3:16、伯前 2:5。建築在宗徒先知基礎上、基督是角石成為聖殿，串到我在熙雍安放一塊基石，及你們是天主的宮殿、活石建成屬神的殿宇。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/2.html"
     }
   ],
   "people": [
