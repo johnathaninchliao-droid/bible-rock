@@ -1,0 +1,58 @@
+{
+  "id": "galatians-antioch",
+  "title": "迦拉達書：安提約基雅衝突",
+  "subtitle": "保祿書信串珠：刻法退避，保祿當面反對他；人成義不在於遵行法律",
+  "status": "review",
+  "scene": "agents/pudding/antiochclash-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/antiochclash-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "迦拉達書 2:1-10",
+      "note": "十四年後保祿與巴爾納伯、弟鐸上耶路撒冷，柱石們伸出交誼的右手",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "迦拉達書 2:11-21",
+      "note": "刻法在安提約基雅先與外邦人同席、後退避，保祿當面反對；人成義是因信耶穌基督",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 15 耶路撒冷會議",
+      "type": "經文",
+      "note": "宗 15 會議決定不把法律的軛加在外邦信徒身上，與迦 2 柱石交誼相呼應"
+    },
+    {
+      "title": "宗徒大事錄 10 伯多祿進科爾乃略家",
+      "type": "經文",
+      "note": "宗 10:28 天主指示伯多祿不可稱任何人為俗物；迦 2 他退避與此形成張力"
+    },
+    {
+      "title": "羅馬書 3 因信成義",
+      "type": "經文",
+      "note": "羅 3:28 人成義是藉信德，與迦 2:16 同一論點"
+    }
+  ],
+  "people": [
+    "保祿",
+    "刻法",
+    "巴爾納伯",
+    "弟鐸"
+  ],
+  "places": [
+    "安提約基雅",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "當面反對",
+    "因信成義",
+    "同席",
+    "交誼的右手"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "galatians-sonship",
+  "title": "迦拉達書：奴隸與兒子",
+  "subtitle": "保祿書信串珠：哈加爾與撒辣的寓意；我們不是婢女的子女，而是自由婦人的子女",
+  "status": "review",
+  "scene": "agents/pudding/sonship-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/sonship-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "迦拉達書 4:1-11",
+      "note": "時期一滿，天主就派遣了自己的兒子；你們不再是奴隸，而是兒子",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_4_.html"
+    },
+    {
+      "ref": "迦拉達書 4:21-31",
+      "note": "哈加爾與撒辣的寓意：我們不是婢女的子女，而是自由婦人的子女",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 21 哈加爾與依市瑪耳被逐",
+      "type": "經文",
+      "note": "創 21 撒辣要求逐出哈加爾母子，迦 4:30 引用「把婢女和她的兒子趕出去」"
+    },
+    {
+      "title": "創世紀 16-17 哈加爾與許諾",
+      "type": "經文",
+      "note": "創 16 哈加爾生依市瑪耳、創 17 許諾依撒格，是迦 4 寓意的背景"
+    },
+    {
+      "title": "羅馬書 8 聖神使人呼喊阿爸",
+      "type": "經文",
+      "note": "羅 8:15 你們領受的是使人成為義子的聖神，與迦 4:6 呼喊「阿爸，父啊」呼應"
+    }
+  ],
+  "people": [
+    "保祿",
+    "哈加爾",
+    "撒辣",
+    "依撒格",
+    "依市瑪耳"
+  ],
+  "places": [
+    "迦拉達",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "奴隸與兒子",
+    "自由",
+    "寓意",
+    "阿爸"
+  ]
+}

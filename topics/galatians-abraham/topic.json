@@ -1,0 +1,56 @@
+{
+  "id": "galatians-abraham",
+  "title": "迦拉達書：亞巴郎的信德",
+  "subtitle": "保祿書信串珠：亞巴郎信了天主，這便算為他的正義；基督贖出我們脫離法律的咒詛",
+  "status": "review",
+  "scene": "agents/pudding/galabraham-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/galabraham-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "迦拉達書 3:1-14",
+      "note": "亞巴郎信了天主，這便算為他的正義；基督為我們成了可咒詛的，贖出我們脫離法律的咒詛",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "迦拉達書 3:15-29",
+      "note": "法律是啟蒙師，領我們歸於基督；你們眾人都因信成了天主的子女",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 15 亞巴郎信了上主",
+      "type": "經文",
+      "note": "創 15:6 亞巴郎信了上主，上主就以此算為他的正義，迦 3:6 直接引用"
+    },
+    {
+      "title": "創世紀 12 萬民因你蒙祝福",
+      "type": "經文",
+      "note": "創 12:3 地上萬民都要因你獲得祝福，迦 3:8 引為福音預報"
+    },
+    {
+      "title": "羅馬書 4 亞巴郎因信成義",
+      "type": "經文",
+      "note": "羅 4 同以亞巴郎為因信成義的例證，與迦 3 互相串連"
+    }
+  ],
+  "people": [
+    "保祿",
+    "亞巴郎",
+    "迦拉達信友"
+  ],
+  "places": [
+    "迦拉達"
+  ],
+  "themes": [
+    "信德",
+    "正義",
+    "啟蒙師",
+    "天主的子女"
+  ]
+}
