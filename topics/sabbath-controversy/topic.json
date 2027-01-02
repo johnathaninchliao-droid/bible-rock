@@ -32,6 +32,46 @@
       "title": "撒慕爾紀上 21 達味吃供餅",
       "type": "經文",
       "note": "三福音耶穌同引撒上21：達味逃亡饑餓時吃了只有司祭可吃的供餅，證明需要勝過字面規條"
+    },
+    {
+      "from": "瑪 12:4",
+      "to": "肋 24:5-9",
+      "relation": "法律背景",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 12 右欄：12:4 → 肋 24:5-9。供餅原只許司祭吃，串到肋未紀供餅每安息日更換、歸亞郎子孫在聖所吃的規定。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/12.html"
+    },
+    {
+      "from": "瑪 12:5",
+      "to": "戶 28:9",
+      "relation": "法律背景",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 12 右欄：12:5 → 戶 28:9。司祭安息日在聖殿服務不算罪，串到戶籍紀安息日獻祭的規定。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/12.html"
+    },
+    {
+      "from": "瑪 12:7",
+      "to": "歐 6:6",
+      "relation": "引用",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 12 右欄：12:7 → 歐 6:6。耶穌說天主喜歡仁愛勝過祭獻，串回歐瑟亞先知原話。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/12.html"
+    },
+    {
+      "from": "瑪 12:8",
+      "to": "若 5:16-17",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 12 右欄：12:8 → 若 5:16-17。人子是安息日的主，串到若望福音耶穌安息日治病後說父一直工作、他也工作。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/12.html"
+    },
+    {
+      "from": "瑪 12:11",
+      "to": "路 14:5",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 12 右欄：12:11 → 路 14:5。羊安息日掉坑要拉上來，串到路加福音兒子或牛掉井、安息日立刻拉上來的反問。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/12.html"
     }
   ],
   "people": [
@@ -50,5 +90,6 @@
     "憐憫",
     "行善",
     "人子"
-  ]
+  ],
+  "scene2": "agents/pudding/sabbath-scene2.webp"
 }

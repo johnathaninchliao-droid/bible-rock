@@ -32,6 +32,46 @@
       "title": "第一次傳教旅程",
       "type": "經文",
       "note": "宗 13 章安提約基雅教會差遣巴爾納伯與掃祿出發"
+    },
+    {
+      "from": "宗 11:19",
+      "to": "宗 8:1,4",
+      "relation": "事件前因",
+      "basis": "董思高串珠",
+      "note": "董思高宗 11 右欄：11:19 → 8:1、4。斯德望受害後門徒四散，串回耶路撒冷大窘難與分散者到處宣講聖道的起點。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/11.html"
+    },
+    {
+      "from": "宗 11:22",
+      "to": "宗 4:36",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 11 右欄：11:22 → 4:36。耶路撒冷打發巴爾納伯到安提約基雅，串回他原名若瑟、宗徒稱他勸慰之子並變賣田地。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/11.html"
+    },
+    {
+      "from": "宗 11:26",
+      "to": "伯前 4:16",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 11 右欄：11:26 → 伯前 4:16。門徒在安提約基雅最先稱為基督徒，串到伯多祿前書為基督徒受苦不要羞愧。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/11.html"
+    },
+    {
+      "from": "宗 11:28",
+      "to": "宗 21:10",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 11 右欄：11:28 → 21:10。阿加波預言大饑荒，串到他後來在凱撒勒雅以保祿腰帶預言保祿被捆綁。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/11.html"
+    },
+    {
+      "from": "宗 11:30",
+      "to": "迦 2:1",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高宗 11 右欄：11:30 → 迦 2:1。巴爾納伯與掃祿把捐助送到長老那裏，串到保祿述說多年後同巴爾納伯再上耶路撒冷。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/58/11.html"
     }
   ],
   "people": [
@@ -50,5 +90,6 @@
     "外邦人",
     "教導",
     "捐助"
-  ]
+  ],
+  "scene2": "agents/pudding/antioch-scene2.webp"
 }

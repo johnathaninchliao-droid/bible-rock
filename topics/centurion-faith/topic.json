@@ -37,6 +37,46 @@
       "title": "依撒意亞萬民",
       "type": "推論",
       "note": "推論：依49:6 作萬民的光明，串到百夫長是推論，非經文原話"
+    },
+    {
+      "from": "瑪 8:5-13",
+      "to": "若 4:46-53",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 段首參照：治好百夫長僕人 // 若 4:46-53。串到王臣求耶穌醫治兒子、只憑一句話信而回去，兒子痊癒。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:8",
+      "to": "聖詠 107:20",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:8 → 詠 107:20。百夫長說只要說一句話僕人就會好，串到聖詠稱天主發出自己的言語、醫好他們。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:8",
+      "to": "路 5:8",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:8 → 路 5:8。百夫長說不堪當耶穌到舍下來，串到伯多祿見漁獲奇蹟時俯伏說主離開我、我是罪人。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "瑪 8:11",
+      "to": "依 25:6／路 13:28-29",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 8 右欄：8:11 → 依 25:6、路 13:28-29。許多人從東方西方來同聖祖坐席，串到依撒意亞萬民筵席與路加東西南北赴天國筵席。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/8.html"
+    },
+    {
+      "from": "路 7:2",
+      "to": "宗 10:1,22",
+      "relation": "人物呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 7 右欄：7:2、7:4 → 宗 10:1、22。葛法翁百夫長愛護民族、修建會堂，串到凱撒勒雅敬畏天主的百夫長科爾乃略。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/7.html"
     }
   ],
   "people": [
@@ -50,5 +90,6 @@
     "信德",
     "權柄",
     "外邦人"
-  ]
+  ],
+  "scene2": "agents/pudding/centurion-scene2.webp"
 }
