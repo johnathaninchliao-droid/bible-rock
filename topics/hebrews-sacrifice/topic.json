@@ -1,0 +1,51 @@
+{
+  "id": "hebrews-sacrifice",
+  "title": "希伯來書：一次獻祭",
+  "subtitle": "希伯來串珠：年年獻祭不能除罪、基督一次獻上自己、幔子開了坦然親近天主、不要放棄集會",
+  "status": "review",
+  "scene": "agents/pudding/hebsac-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/hebsac-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "希伯來書 10:1-39",
+      "note": "基督一次獻祭使人成聖，坦然進入至聖所，持守望德不退縮",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_10_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 16 贖罪日祭獻",
+      "type": "經文",
+      "note": "肋 16 公牛山羊的血一年一次贖罪（希 10:1-4 對照）"
+    },
+    {
+      "title": "聖詠 40 獻祭非你所喜",
+      "type": "經文",
+      "note": "詠 40:7-9 你不喜愛祭獻，卻給我預備身體（希 10:5-7 引用）"
+    },
+    {
+      "title": "耶肋米亞 31 罪不再記念",
+      "type": "經文",
+      "note": "耶 31:34 我不再記念他們的罪（希 10:17 引用）"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "信友"
+  ],
+  "places": [
+    "至聖所",
+    "聖殿"
+  ],
+  "themes": [
+    "一次獻祭",
+    "親近天主",
+    "持守望德",
+    "集會"
+  ]
+}

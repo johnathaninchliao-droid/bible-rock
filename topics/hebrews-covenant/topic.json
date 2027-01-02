@@ -1,0 +1,57 @@
+{
+  "id": "hebrews-covenant",
+  "title": "希伯來書：新約與帳幕",
+  "subtitle": "希伯來串珠：舊帳幕是天上事物的影像、新約法律寫在心上、基督以自己的血進入至聖所",
+  "status": "review",
+  "scene": "agents/pudding/hebcov-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/hebcov-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "希伯來書 8:1-13",
+      "note": "基督是更美盟約的中保，新約把法律放在明悟寫在心上",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_8_.html"
+    },
+    {
+      "ref": "希伯來書 9:1-28",
+      "note": "舊帳幕禮儀，基督一次進入至聖所，以自己的血贖罪",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_9_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "耶肋米亞 31 新約寫心",
+      "type": "經文",
+      "note": "耶 31:31-34 我要與以色列家訂新約，把法律放在他們明悟寫在心上（希 8:8-12 引用）"
+    },
+    {
+      "title": "出谷紀 25 照式樣造帳幕",
+      "type": "經文",
+      "note": "出 25:40 照山上指示的式樣製造（希 8:5 引用）"
+    },
+    {
+      "title": "肋未紀 16 贖罪日入至聖所",
+      "type": "經文",
+      "note": "肋 16 大司祭一年一次帶血進入至聖所（希 9:7 引用）"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "梅瑟",
+    "大司祭"
+  ],
+  "places": [
+    "帳幕",
+    "至聖所"
+  ],
+  "themes": [
+    "新約",
+    "帳幕",
+    "中保",
+    "法律寫心"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "hebrews-melchizedek",
+  "title": "希伯來書：默基瑟德",
+  "subtitle": "希伯來串珠：撒冷王默基瑟德獻餅酒祝福亞巴郎、亞巴郎獻什一、耶穌照默基瑟德品位永為司祭",
+  "status": "review",
+  "scene": "agents/pudding/hebmel-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/hebmel-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "希伯來書 5:1-10",
+      "note": "耶穌照默基瑟德的品位被立為大司祭，苦難中學了服從",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_5_.html"
+    },
+    {
+      "ref": "希伯來書 6:13-20",
+      "note": "天主向亞巴郎起誓，望德如錨，耶穌作先驅進入幔內",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_6_.html"
+    },
+    {
+      "ref": "希伯來書 7:1-28",
+      "note": "默基瑟德無父無母無族譜，永遠作司祭；耶穌司祭職永存不替",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 14 默基瑟德獻餅酒",
+      "type": "經文",
+      "note": "創 14:18-20 撒冷王默基瑟德帶餅酒出來祝福亞巴郎，亞巴郎獻十分之一（希 7:1-4 引用）"
+    },
+    {
+      "title": "聖詠 110 照默基瑟德品位",
+      "type": "經文",
+      "note": "詠 110:4 你照默基瑟德的品位永為司祭（希 5:6、7:17 引用）"
+    },
+    {
+      "title": "創世紀 22 天主起誓祝福",
+      "type": "經文",
+      "note": "創 22:16-17 天主指自己起誓祝福亞巴郎（希 6:13-14 引用）"
+    }
+  ],
+  "people": [
+    "默基瑟德",
+    "亞巴郎",
+    "耶穌"
+  ],
+  "places": [
+    "撒冷",
+    "王谷"
+  ],
+  "themes": [
+    "默基瑟德",
+    "司祭品位",
+    "什一",
+    "望德如錨"
+  ]
+}
