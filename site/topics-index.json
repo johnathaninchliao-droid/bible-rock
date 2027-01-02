@@ -690,6 +690,12 @@
     "status": "review"
   },
   {
+    "id": "jude-faith",
+    "title": "猶達書：為信仰奮鬥",
+    "subtitle": "公函串珠：一次傳授的信仰、潛入的假教師、米額爾爭梅瑟遺體、保存自己在天主的愛內",
+    "status": "review"
+  },
+  {
     "id": "judas-peter-denial",
     "title": "猶達斯出賣與伯多祿否認",
     "subtitle": "福音串珠：親吻記號、三十銀錢、火堆旁三次否認、雞鳴痛哭",
@@ -1173,6 +1179,18 @@
     "id": "transfiguration",
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
+    "status": "review"
+  },
+  {
+    "id": "revelation-seals",
+    "title": "默示錄：七印",
+    "subtitle": "默示錄串珠：羔羊揭印、四騎士、祭壇下殉道者、天空捲起",
+    "status": "review"
+  },
+  {
+    "id": "revelation-sealed",
+    "title": "默示錄：十四萬四千",
+    "subtitle": "默示錄串珠：天使止風、額上受印、白衣群眾、羔羊牧養",
     "status": "review"
   },
   {

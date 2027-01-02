@@ -1,0 +1,52 @@
+{
+  "id": "jude-faith",
+  "title": "猶達書：為信仰奮鬥",
+  "subtitle": "公函串珠：一次傳授的信仰、潛入的假教師、米額爾爭梅瑟遺體、保存自己在天主的愛內",
+  "status": "review",
+  "scene": "agents/pudding/judefaith-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/judefaith-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "猶達書 1",
+      "note": "勸勉為一次傳授與聖徒的信仰奮鬥；假教師潛入、把恩寵變放縱；米額爾與魔鬼爭梅瑟屍體只說「主責斥你」；在至聖信仰上建設自己、保存自己在天主的愛內",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 19 索多瑪的毀滅",
+      "type": "經文",
+      "note": "猶1:7 以索多瑪、哈摩辣為例，警告放縱者受永火刑罰，與創19 相串。"
+    },
+    {
+      "title": "伯多祿後書 2 假教師",
+      "type": "經文",
+      "note": "猶達書與伯後2 同論假教師、墮落天使與索多瑪，兩書互相串珠。"
+    },
+    {
+      "title": "戶籍紀 14 曠野的不信",
+      "type": "經文",
+      "note": "猶1:5 主救百姓出埃及、後滅不信者，與戶14 曠野叛逆相串。"
+    }
+  ],
+  "people": [
+    "猶達",
+    "米額爾",
+    "梅瑟",
+    "哈諾客"
+  ],
+  "places": [
+    "石屋家庭教會"
+  ],
+  "themes": [
+    "為信仰奮鬥",
+    "假教師",
+    "米額爾",
+    "天主的愛"
+  ]
+}

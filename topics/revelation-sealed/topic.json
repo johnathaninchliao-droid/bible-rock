@@ -1,0 +1,51 @@
+{
+  "id": "revelation-sealed",
+  "title": "默示錄：十四萬四千",
+  "subtitle": "默示錄串珠：天使止風、額上受印、白衣群眾、羔羊牧養",
+  "status": "review",
+  "scene": "agents/pudding/revsealed-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revsealed-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 7",
+      "note": "四天使止住地之四角的風，十四萬四千人額上受印；各國各族白衣群眾持棕櫚枝讚頌，從大災難中出來、衣裳在羔羊血中洗白",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄則克耳 9 額上記號",
+      "type": "經文",
+      "note": "默7:3 在天主僕人額上蓋印，與則9:4 在額上畫記號免遭殺害相串。"
+    },
+    {
+      "title": "依撒意亞 49 不饑不渴",
+      "type": "經文",
+      "note": "默7:16 不再饑渴、日頭不曬，與依49:10 相串。"
+    },
+    {
+      "title": "聖詠 23 羔羊牧養",
+      "type": "推論",
+      "note": "默7:17 羔羊牧養、領到生命水泉，呼應詠23 上主是我的牧者（推論串珠）。"
+    }
+  ],
+  "people": [
+    "羔羊",
+    "若望"
+  ],
+  "places": [
+    "地之四角",
+    "寶座前"
+  ],
+  "themes": [
+    "受印",
+    "十四萬四千",
+    "白衣群眾",
+    "生命水泉"
+  ]
+}

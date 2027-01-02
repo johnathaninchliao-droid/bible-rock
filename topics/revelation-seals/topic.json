@@ -1,0 +1,51 @@
+{
+  "id": "revelation-seals",
+  "title": "默示錄：七印",
+  "subtitle": "默示錄串珠：羔羊揭印、四騎士、祭壇下殉道者、天空捲起",
+  "status": "review",
+  "scene": "agents/pudding/revseals-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revseals-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 6",
+      "note": "羔羊揭開前六印：白馬、紅馬、黑馬、青馬四騎士，祭壇下殉道者呼喊到幾時，第六印天地動搖、君王躲藏羔羊的忿怒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "匝加利亞 6 四輛戰車",
+      "type": "經文",
+      "note": "默6 四騎士意象與匝6 四輛戰車、紅黑白花馬巡行大地相串。"
+    },
+    {
+      "title": "依撒意亞 34 天空捲起",
+      "type": "經文",
+      "note": "默6:14 天空捲起如書卷，與依34:4 天象消逝、天卷起相串。"
+    },
+    {
+      "title": "歐瑟亞 10 向山呼喊",
+      "type": "經文",
+      "note": "默6:16 人向山嶺岩石說倒在我們身上，與歐10:8 相串。"
+    }
+  ],
+  "people": [
+    "羔羊",
+    "若望"
+  ],
+  "places": [
+    "天上寶座",
+    "祭壇"
+  ],
+  "themes": [
+    "七印",
+    "四騎士",
+    "殉道者",
+    "羔羊的忿怒"
+  ]
+}
