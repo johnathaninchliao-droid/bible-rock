@@ -486,6 +486,12 @@
     "status": "review"
   },
   {
+    "id": "galatians-gospel",
+    "title": "迦拉達書：另一福音",
+    "subtitle": "保祿書信串珠：我驚訝你們這麼快離開；沒有別的福音，只有一個",
+    "status": "review"
+  },
+  {
     "id": "galatians-freedom",
     "title": "迦拉達書：自由與聖神果實",
     "subtitle": "保祿書信串珠：基督使我們獲得自由、不要再負奴隸的軛、聖神的果實",
@@ -561,6 +567,18 @@
     "id": "corinthians-comfort",
     "title": "格林多後書：安慰的天主",
     "subtitle": "保祿書信串珠：天主安慰我們，是為叫我們能安慰受苦的人",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-reconcile",
+    "title": "格林多後書：和好與分開",
+    "subtitle": "保祿書信串珠：天主在基督內使世界與自己和好；不要與不信者同負一軛",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-newcovenant",
+    "title": "格林多後書：新約的僕役",
+    "subtitle": "保祿書信串珠：字句叫人死，神卻叫人活；帕子除去，反映主的榮光",
     "status": "review"
   },
   {

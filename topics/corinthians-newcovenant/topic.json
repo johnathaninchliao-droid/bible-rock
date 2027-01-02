@@ -1,0 +1,57 @@
+{
+  "id": "corinthians-newcovenant",
+  "title": "格林多後書：新約的僕役",
+  "subtitle": "保祿書信串珠：字句叫人死，神卻叫人活；帕子除去，反映主的榮光",
+  "status": "review",
+  "scene": "agents/pudding/newcovenant-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/newcovenant-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多後書 3:1-6",
+      "note": "你們是基督的書信，不是寫在石版上，而是寫在血肉的心版上；字句叫人死，神卻叫人活",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "格林多後書 3:7-18",
+      "note": "梅瑟臉上的榮光與帕子；幾時人轉向主，帕子就除去了；我們反映主的榮光，漸漸變成與他同樣的肖像",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 34 梅瑟臉上的光與帕子",
+      "type": "經文",
+      "note": "出 34:29-35 梅瑟下山臉皮發光，百姓害怕，他用帕子蒙面；格後 3 直接引用此事"
+    },
+    {
+      "title": "耶肋米亞 31 新約寫在心上",
+      "type": "經文",
+      "note": "耶 31:31-33 天主許下新約，把法律放在肺腑裡、寫在心上，與格後 3 心版書信呼應"
+    },
+    {
+      "title": "厄則克耳 36 新心與新神",
+      "type": "推論",
+      "note": "推論：則 36:26-27 賜新心、將神放在你們內，與格後 3 神叫人活相連，是解經推論"
+    }
+  ],
+  "people": [
+    "保祿",
+    "梅瑟",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多",
+    "西乃山"
+  ],
+  "themes": [
+    "新約",
+    "字句與神",
+    "帕子",
+    "榮光"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "galatians-gospel",
+  "title": "迦拉達書：另一福音",
+  "subtitle": "保祿書信串珠：我驚訝你們這麼快離開；沒有別的福音，只有一個",
+  "status": "review",
+  "scene": "agents/pudding/galgospel-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/galgospel-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "迦拉達書 1:1-10",
+      "note": "我驚訝你們這麼快就離開那召叫你們的天主，去聽另一種福音；其實並沒有另一種福音",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "迦拉達書 1:11-24",
+      "note": "我所傳的福音不是按人的意思；我去了亞拉伯，又回到大馬士革，三年後才上耶路撒冷見刻法",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 9 掃祿在大馬士革路上",
+      "type": "經文",
+      "note": "宗 9:1-19 掃祿往大馬士革途中被光照倒地、受洗；迦 1 保祿自述蒙召的背景"
+    },
+    {
+      "title": "耶肋米亞 1 母胎中已蒙召",
+      "type": "經文",
+      "note": "迦 1:15「天主從母胎中已選拔了我」，與耶 1:5 未出母胎已祝聖呼應"
+    },
+    {
+      "title": "迦拉達書 5 自由與聖神果實",
+      "type": "經文",
+      "note": "迦 1 守住唯一福音，迦 5:1 基督使我們獲得自由，是同一封信的頭尾"
+    }
+  ],
+  "people": [
+    "保祿",
+    "迦拉達信友",
+    "刻法",
+    "雅各伯"
+  ],
+  "places": [
+    "迦拉達",
+    "亞拉伯",
+    "大馬士革",
+    "耶路撒冷"
+  ],
+  "themes": [
+    "另一福音",
+    "蒙召",
+    "啟示",
+    "不討人喜歡"
+  ]
+}

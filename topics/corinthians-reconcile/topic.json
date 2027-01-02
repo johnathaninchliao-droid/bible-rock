@@ -1,0 +1,55 @@
+{
+  "id": "corinthians-reconcile",
+  "title": "格林多後書：和好與分開",
+  "subtitle": "保祿書信串珠：天主在基督內使世界與自己和好；不要與不信者同負一軛",
+  "status": "review",
+  "scene": "agents/pudding/reconcile-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/reconcile-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多後書 5:14-21",
+      "note": "誰在基督內，他就是一個新受造物；天主在基督內使世界與自己和好，把和好的職務交給我們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_5_.html"
+    },
+    {
+      "ref": "格林多後書 6:1-18",
+      "note": "看，現在正是悅納的時候；你們不要與不信的人同負一軛，要從他們中間出來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 49:8 悅納的時候",
+      "type": "經文",
+      "note": "格後 6:2 直接引用依 49:8「在悅納的時候我俯聽了你」，保祿說現在正是那時候"
+    },
+    {
+      "title": "申命紀 22:10 不可同負一軛",
+      "type": "推論",
+      "note": "推論：申 22:10 不可用牛驢一同耕地，格後 6:14 同負一軛的意象或源於此，是解經推論"
+    },
+    {
+      "title": "肋未紀 26:12 我要在你們中間行走",
+      "type": "經文",
+      "note": "格後 6:16 引用肋 26:12「我要在他們中間居住來往，作他們的天主」"
+    }
+  ],
+  "people": [
+    "保祿",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "和好",
+    "新受造物",
+    "同負一軛",
+    "分開"
+  ]
+}
