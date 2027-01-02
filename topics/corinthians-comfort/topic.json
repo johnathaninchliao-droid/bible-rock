@@ -1,0 +1,47 @@
+{
+  "id": "corinthians-comfort",
+  "title": "格林多後書：安慰的天主",
+  "subtitle": "保祿書信串珠：天主安慰我們，是為叫我們能安慰受苦的人",
+  "status": "review",
+  "scene": "agents/pudding/comfort-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/comfort-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多後書 1:1-11",
+      "note": "慈悲的父、安慰的天主在一切患難中安慰我們；亞細亞的遭遇連活的希望也沒有了",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "格林多後書 1:12-24",
+      "note": "天主的恩許在基督內都是是；聖神作抵押",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 40:1-11 安慰百姓",
+      "type": "經文",
+      "note": "依40「安慰、安慰我的百姓」，格後1安慰的天主承接此許諾"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多",
+    "亞細亞"
+  ],
+  "themes": [
+    "安慰",
+    "患難",
+    "恩許",
+    "聖神抵押"
+  ]
+}

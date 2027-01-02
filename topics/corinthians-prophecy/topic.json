@@ -1,0 +1,45 @@
+{
+  "id": "corinthians-prophecy",
+  "title": "格林多前書：說異語與先知話",
+  "subtitle": "保祿書信串珠：一切都應為造就教會，集會要秩序井然",
+  "status": "review",
+  "scene": "agents/pudding/prophecy-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/prophecy-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 14:1-25",
+      "note": "說異語造就自己，說先知話造就教會；寧可說五句可懂的話教導別人",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_14_.html"
+    },
+    {
+      "ref": "格林多前書 14:26-40",
+      "note": "一切都應為造就；天主不是混亂的天主，而是平安的天主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_14_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 2:1-13 聖神降臨說異語",
+      "type": "經文",
+      "note": "五旬節眾人聽見門徒用各人的方言講論天主的奇事，格前14在此分辨異語與先知話"
+    }
+  ],
+  "people": [
+    "保祿",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "先知話",
+    "異語",
+    "造就教會",
+    "秩序"
+  ]
+}

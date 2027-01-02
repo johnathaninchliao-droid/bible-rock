@@ -228,9 +228,27 @@
     "status": "review"
   },
   {
+    "id": "paul-farewell",
+    "title": "保祿告別厄弗所長老",
+    "subtitle": "宗徒大事錄串珠：特洛阿厄烏提曷墮樓、米肋托告別、豺狼警戒、施予比領受更為有福",
+    "status": "review"
+  },
+  {
+    "id": "paul-rome",
+    "title": "保祿到羅馬",
+    "subtitle": "宗徒大事錄串珠：默里達毒蛇、頗里約父親治癒、羅馬寓所鎖鏈講道、救恩送給外邦人",
+    "status": "review"
+  },
+  {
     "id": "paul-corinth",
     "title": "保祿格林多與加里雍",
     "subtitle": "宗徒大事錄串珠：帳棚作坊、會堂辯論、夜間神視不要害怕、加里雍不受理",
+    "status": "review"
+  },
+  {
+    "id": "paul-shipwreck",
+    "title": "保祿航海遇難",
+    "subtitle": "宗徒大事錄串珠：猶里約百夫長、東北風颶風、天使顯現、擘餅、二百七十六人全得救",
     "status": "review"
   },
   {
@@ -492,6 +510,60 @@
     "status": "review"
   },
   {
+    "id": "corinthians-cross",
+    "title": "格林多前書：十字架的愚妄",
+    "subtitle": "保祿書信串珠：十字架為猶太人是絆腳石、為外邦人是愚妄，卻是天主的德能與智慧",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-body",
+    "title": "格林多前書：身體是聖神宮殿",
+    "subtitle": "保祿書信串珠：你們的身體是聖神的宮殿，你們不是屬於自己，是用高價買來的",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-gifts",
+    "title": "格林多前書：神恩與身體",
+    "subtitle": "保祿書信串珠：神恩雖多，聖神卻是一位；你們就是基督的身體，各自是肢體",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-marriage",
+    "title": "格林多前書：婚姻與獨身",
+    "subtitle": "保祿書信串珠：各人領受不同的恩賜，結婚或獨身都為專心事奉主",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-idolfood",
+    "title": "格林多前書：祭肉與良心",
+    "subtitle": "保祿書信串珠：知識使人自高自大，愛德才建樹人；不可絆倒軟弱弟兄",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-love",
+    "title": "格林多前書：愛的頌歌",
+    "subtitle": "保祿書信串珠：愛是含忍的、慈祥的；現今存留的是信、望、愛，最大的是愛",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-prophecy",
+    "title": "格林多前書：說異語與先知話",
+    "subtitle": "保祿書信串珠：一切都應為造就教會，集會要秩序井然",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-steward",
+    "title": "格林多前書：屬神的人與管家",
+    "subtitle": "保祿書信串珠：我栽種阿頗羅澆灌，天主使之生長；我們是天主奧秘的管家",
+    "status": "review"
+  },
+  {
+    "id": "corinthians-comfort",
+    "title": "格林多後書：安慰的天主",
+    "subtitle": "保祿書信串珠：天主安慰我們，是為叫我們能安慰受苦的人",
+    "status": "review"
+  },
+  {
     "id": "prodigal-son",
     "title": "浪子回頭",
     "subtitle": "路加福音串珠：父親奔跑擁抱、死而復生、失而復得",
@@ -690,9 +762,81 @@
     "status": "review"
   },
   {
+    "id": "romans-struggle",
+    "title": "羅馬書：內心交戰",
+    "subtitle": "保祿書信串珠：我所願意的善我不去行，所不願意的惡我倒去做；誰能救我",
+    "status": "review"
+  },
+  {
+    "id": "romans-wrath",
+    "title": "羅馬書：天主的義怒與罪",
+    "subtitle": "保祿書信串珠：人壓抑真理、拜偶像，天主任憑，審判不偏袒人",
+    "status": "review"
+  },
+  {
+    "id": "romans-israel",
+    "title": "羅馬書：以色列與揀選",
+    "subtitle": "保祿書信串珠：天主沒有廢棄他的百姓，野橄欖枝嫁接進來，以色列全體終將得救",
+    "status": "review"
+  },
+  {
     "id": "romans-faith",
     "title": "羅馬書：因信成義",
     "subtitle": "保祿書信串珠：福音是天主的德能、因信成義、聖神內的新生活",
+    "status": "review"
+  },
+  {
+    "id": "romans-abraham",
+    "title": "羅馬書：亞巴郎的信德",
+    "subtitle": "保祿書信串珠：亞巴郎信了天主，算為他的正義；應許靠信德不靠法律",
+    "status": "review"
+  },
+  {
+    "id": "romans-adam",
+    "title": "羅馬書：亞當與基督",
+    "subtitle": "保祿書信串珠：一人犯罪眾人死，一人服從眾人成義，恩寵更豐盛",
+    "status": "review"
+  },
+  {
+    "id": "romans-plans",
+    "title": "羅馬書：保祿的計劃",
+    "subtitle": "保祿書信串珠：基督彼此接納，保祿計劃經羅馬往西班牙，先送募捐到耶路撒冷",
+    "status": "review"
+  },
+  {
+    "id": "romans-baptism",
+    "title": "羅馬書：洗禮與新生命",
+    "subtitle": "保祿書信串珠：受洗歸於基督的死，與他同葬同復活，不再作罪的奴隸",
+    "status": "review"
+  },
+  {
+    "id": "romans-living-sacrifice",
+    "title": "羅馬書：活祭與更新",
+    "subtitle": "保祿書信串珠：獻上身體作活的聖潔祭品，心意更新，一身多肢彼此相屬",
+    "status": "review"
+  },
+  {
+    "id": "romans-greetings",
+    "title": "羅馬書：問安與斐貝",
+    "subtitle": "保祿書信串珠：推薦女執事斐貝，逐一問安眾聖徒，天主快要踏碎撒殫在你們腳下",
+    "status": "review"
+  },
+  {
+    "id": "romans-weak-strong",
+    "title": "羅馬書：軟弱與堅強",
+    "subtitle": "保祿書信串珠：接納信德軟弱的人，不為飲食絆倒弟兄，天主的國在於正義平安喜樂",
+    "status": "review"
+  },
+  {
+    "id": "romans-love-law",
+    "title": "羅馬書：愛成全法律",
+    "subtitle": "保祿書信串珠：愛鄰人就滿全了法律，穿上主耶穌基督，醒悟時辰已到",
+    "status": "review"
+  },
+  {
+    "id": "romans-spirit",
+    "title": "羅馬書：聖神與嘆息",
+    "subtitle": "保祿書信串珠：受造界一同嘆息，聖神親自代禱，愛永不隔絕",
     "status": "review"
   },
   {
@@ -705,132 +849,6 @@
     "id": "transfiguration",
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
-    "status": "review"
-  },
-  {
-    "id": "paul-farewell",
-    "title": "保祿告別厄弗所長老",
-    "subtitle": "宗徒大事錄串珠：特洛阿厄烏提曷墮樓、米肋托告別、豺狼警戒、施予比領受更為有福",
-    "status": "review"
-  },
-  {
-    "id": "paul-shipwreck",
-    "title": "保祿航海遇難",
-    "subtitle": "宗徒大事錄串珠：猶里約百夫長、東北風颶風、天使顯現、擘餅、二百七十六人全得救",
-    "status": "review"
-  },
-  {
-    "id": "paul-rome",
-    "title": "保祿到羅馬",
-    "subtitle": "宗徒大事錄串珠：默里達毒蛇、頗里約父親治癒、羅馬寓所鎖鏈講道、救恩送給外邦人",
-    "status": "review"
-  },
-  {
-    "id": "romans-wrath",
-    "title": "羅馬書：天主的義怒與罪",
-    "subtitle": "保祿書信串珠：人壓抑真理、拜偶像，天主任憑，審判不偏袒人",
-    "status": "review"
-  },
-  {
-    "id": "romans-adam",
-    "title": "羅馬書：亞當與基督",
-    "subtitle": "保祿書信串珠：一人犯罪眾人死，一人服從眾人成義，恩寵更豐盛",
-    "status": "review"
-  },
-  {
-    "id": "romans-spirit",
-    "title": "羅馬書：聖神與嘆息",
-    "subtitle": "保祿書信串珠：受造界一同嘆息，聖神親自代禱，愛永不隔絕",
-    "status": "review"
-  },
-  {
-    "id": "romans-abraham",
-    "title": "羅馬書：亞巴郎的信德",
-    "subtitle": "保祿書信串珠：亞巴郎信了天主，算為他的正義；應許靠信德不靠法律",
-    "status": "review"
-  },
-  {
-    "id": "romans-baptism",
-    "title": "羅馬書：洗禮與新生命",
-    "subtitle": "保祿書信串珠：受洗歸於基督的死，與他同葬同復活，不再作罪的奴隸",
-    "status": "review"
-  },
-  {
-    "id": "romans-struggle",
-    "title": "羅馬書：內心交戰",
-    "subtitle": "保祿書信串珠：我所願意的善我不去行，所不願意的惡我倒去做；誰能救我",
-    "status": "review"
-  },
-  {
-    "id": "romans-israel",
-    "title": "羅馬書：以色列與揀選",
-    "subtitle": "保祿書信串珠：天主沒有廢棄他的百姓，野橄欖枝嫁接進來，以色列全體終將得救",
-    "status": "review"
-  },
-  {
-    "id": "romans-living-sacrifice",
-    "title": "羅馬書：活祭與更新",
-    "subtitle": "保祿書信串珠：獻上身體作活的聖潔祭品，心意更新，一身多肢彼此相屬",
-    "status": "review"
-  },
-  {
-    "id": "romans-love-law",
-    "title": "羅馬書：愛成全法律",
-    "subtitle": "保祿書信串珠：愛鄰人就滿全了法律，穿上主耶穌基督，醒悟時辰已到",
-    "status": "review"
-  },
-  {
-    "id": "romans-weak-strong",
-    "title": "羅馬書：軟弱與堅強",
-    "subtitle": "保祿書信串珠：接納信德軟弱的人，不為飲食絆倒弟兄，天主的國在於正義平安喜樂",
-    "status": "review"
-  },
-  {
-    "id": "romans-plans",
-    "title": "羅馬書：保祿的計劃",
-    "subtitle": "保祿書信串珠：基督彼此接納，保祿計劃經羅馬往西班牙，先送募捐到耶路撒冷",
-    "status": "review"
-  },
-  {
-    "id": "romans-greetings",
-    "title": "羅馬書：問安與斐貝",
-    "subtitle": "保祿書信串珠：推薦女執事斐貝，逐一問安眾聖徒，天主快要踏碎撒殫在你們腳下",
-    "status": "review"
-  },
-  {
-    "id": "corinthians-cross",
-    "title": "格林多前書：十字架的愚妄",
-    "subtitle": "保祿書信串珠：十字架為猶太人是絆腳石、為外邦人是愚妄，卻是天主的德能與智慧",
-    "status": "review"
-  },
-  {
-    "id": "corinthians-steward",
-    "title": "格林多前書：屬神的人與管家",
-    "subtitle": "保祿書信串珠：我栽種阿頗羅澆灌，天主使之生長；我們是天主奧秘的管家",
-    "status": "review"
-  },
-  {
-    "id": "corinthians-body",
-    "title": "格林多前書：身體是聖神宮殿",
-    "subtitle": "保祿書信串珠：你們的身體是聖神的宮殿，你們不是屬於自己，是用高價買來的",
-    "status": "review"
-  },
-  {
-    "id": "corinthians-marriage",
-    "title": "格林多前書：婚姻與獨身",
-    "subtitle": "保祿書信串珠：各人領受不同的恩賜，結婚或獨身都為專心事奉主",
-    "status": "review"
-  },
-  {
-    "id": "corinthians-idolfood",
-    "title": "格林多前書：祭肉與良心",
-    "subtitle": "保祿書信串珠：知識使人自高自大，愛德才建樹人；不可絆倒軟弱弟兄",
-    "status": "review"
-  },
-  {
-    "id": "corinthians-gifts",
-    "title": "格林多前書：神恩與身體",
-    "subtitle": "保祿書信串珠：神恩雖多，聖神卻是一位；你們就是基督的身體，各自是肢體",
     "status": "review"
   }
 ]

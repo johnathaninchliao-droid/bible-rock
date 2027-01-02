@@ -1,0 +1,45 @@
+{
+  "id": "corinthians-love",
+  "title": "格林多前書：愛的頌歌",
+  "subtitle": "保祿書信串珠：愛是含忍的、慈祥的；現今存留的是信、望、愛，最大的是愛",
+  "status": "review",
+  "scene": "agents/pudding/lovehymn-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/lovehymn-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 13:1-7",
+      "note": "沒有愛，異語、先知話、知識與施捨都算不得什麼；愛是含忍的、慈祥的",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_13_.html"
+    },
+    {
+      "ref": "格林多前書 13:8-13",
+      "note": "愛永存不朽；如今我們藉鏡子觀看，模糊不清，到那時面對面；信望愛最大的是愛",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望一書 4:7-12 天主是愛",
+      "type": "經文",
+      "note": "若一4說愛出於天主、天主是愛，與格前13愛的頌歌互相照亮"
+    }
+  ],
+  "people": [
+    "保祿",
+    "格林多信友"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "愛",
+    "信望愛",
+    "銅鏡",
+    "孩童"
+  ]
+}
