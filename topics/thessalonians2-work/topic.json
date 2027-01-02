@@ -1,0 +1,62 @@
+{
+  "id": "thessalonians2-work",
+  "title": "得撒洛尼後書：不要閒懶",
+  "subtitle": "保祿書信串珠：日夜勞苦親手工作作榜樣；誰若不願工作，就不應當吃飯",
+  "status": "review",
+  "scene": "agents/pudding/thes2work-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thes2work-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "得撒洛尼後書 3:1-5",
+      "note": "請為我們祈禱，願主的道迅速傳開；願主引導你們的心",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "得撒洛尼後書 3:6-12",
+      "note": "誰若不願工作，就不應當吃飯；要安靜工作，吃自己的飯",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "得撒洛尼後書 3:13-18",
+      "note": "你們行善不要灰心；願賜平安的主親自賜你們平安",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 3 汗流滿面",
+      "type": "經文",
+      "note": "創 3:19 你必須汗流滿面，才有飯吃"
+    },
+    {
+      "title": "得撒洛尼前書 4 親手工作",
+      "type": "經文",
+      "note": "得前 4:11 親手勞作，如同我們所吩咐的"
+    },
+    {
+      "title": "箴言 6 螞蟻",
+      "type": "推論",
+      "note": "推論：箴 6:6 懶惰人去察看螞蟻，與得後 3 不要閒懶相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "息耳瓦諾",
+    "弟茂德",
+    "得撒洛尼信友"
+  ],
+  "places": [
+    "得撒洛尼"
+  ],
+  "themes": [
+    "不要閒懶",
+    "親手工作",
+    "行善",
+    "平安"
+  ]
+}

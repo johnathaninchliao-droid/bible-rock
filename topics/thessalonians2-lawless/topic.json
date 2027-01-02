@@ -1,0 +1,61 @@
+{
+  "id": "thessalonians2-lawless",
+  "title": "得撒洛尼後書：不法者",
+  "subtitle": "保祿書信串珠：先有背道，不法者顯露自稱為神；主口中的氣息要消滅他",
+  "status": "review",
+  "scene": "agents/pudding/thes2lawless-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/thes2lawless-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "得撒洛尼後書 2:1-4",
+      "note": "主的日子以前先有背道，不法者顯露，坐在天主殿中自稱為神",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "得撒洛尼後書 2:5-12",
+      "note": "不法者來臨出於撒殫的活動；主耶穌口中的氣息要消滅他",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_2_.html"
+    },
+    {
+      "ref": "得撒洛尼後書 2:13-17",
+      "note": "你們要站穩，持守所受的傳授；願主堅固你們的心",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "達尼爾 7 小角",
+      "type": "推論",
+      "note": "推論：達 7 小角說傲慢話，與得後 2 不法者自高相串"
+    },
+    {
+      "title": "瑪竇福音 24 假基督",
+      "type": "經文",
+      "note": "瑪 24:24 假基督假先知要興起，行大奇蹟異事"
+    },
+    {
+      "title": "若望一書 2 假基督",
+      "type": "經文",
+      "note": "若一 2:18 現在已有許多假基督出現了"
+    }
+  ],
+  "people": [
+    "保祿",
+    "不法者",
+    "得撒洛尼信友"
+  ],
+  "places": [
+    "得撒洛尼"
+  ],
+  "themes": [
+    "背道",
+    "不法者",
+    "站穩",
+    "傳授"
+  ]
+}
