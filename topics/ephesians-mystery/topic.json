@@ -37,6 +37,46 @@
       "title": "哥羅森書 1 奧秘基督",
       "type": "經文",
       "note": "哥 1:27 這奧秘就是基督在你們中；弗 3:4 讀了可明瞭基督的奧秘"
+    },
+    {
+      "from": "弗 3:1",
+      "to": "斐 1:13；弟後 2:9",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 3 右欄：3:1 → 斐 1:13、弟後 2:9。保祿為外邦人作基督耶穌的囚犯，串到他的鎖鏈為基督顯明，及為福音受苦被捆綁如犯人。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/3.html"
+    },
+    {
+      "from": "弗 3:8",
+      "to": "格前 15:9；迦 2:8",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 3 右欄：3:8 → 格前 15:9、迦 2:8。自認眾聖徒中最小的、領受恩寵向外邦人傳基督不可測的豐富，串到自認宗徒中最小的，及天主使他作外邦人的宗徒。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/3.html"
+    },
+    {
+      "from": "弗 3:10",
+      "to": "格前 2:7-9；伯前 1:12",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 3 右欄：3:10 → 格前 2:7-9、伯前 1:12。藉教會使天上掌權者得知天主多方面的智慧，串到隱藏的天主智慧，及天使也渴望窺探這些事。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/3.html"
+    },
+    {
+      "from": "弗 3:17",
+      "to": "若 14:23",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 3 右欄：3:17 → 若 14:23。願基督因信德住在心中、在愛德中生根奠基，串到愛主的人遵守主話，父與子要來住在他那裏。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/3.html"
+    },
+    {
+      "from": "弗 3:20",
+      "to": "斐 2:13",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 3 右欄：3:20 → 斐 2:13。天主能成就一切遠超我們所求所想，串到天主在我們內工作，使我們願意並實行祂的旨意。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/3.html"
     }
   ],
   "people": [
@@ -52,5 +92,6 @@
     "同為承繼者",
     "基督的囚犯",
     "超越知識的愛"
-  ]
+  ],
+  "scene2": "agents/pudding/ephmystery-scene2.webp"
 }

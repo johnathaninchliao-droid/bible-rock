@@ -32,6 +32,46 @@
       "title": "路加 1:39-56 瑪利亞訪依撒伯爾",
       "type": "經文",
       "note": "報喜後瑪利亞急往山區，依撒伯爾稱她為吾主的母親，瑪利亞唱讚主曲"
+    },
+    {
+      "from": "路 1:26",
+      "to": "達 8:16",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 1 右欄：1:26 → 達 8:16。天主差加俾額爾往納匝肋，串到達尼爾異象中加俾額爾被命講解異象，同為傳達天主啟示的天使。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/1.html"
+    },
+    {
+      "from": "路 1:28",
+      "to": "盧 2:4；友 13:18",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高路 1 右欄：1:28 → 盧 2:4、友 13:18。萬福、滿被聖寵者，主與你同在，串到波阿次以主與你們同在問候收割者，及友弟德蒙受至高天主的祝福。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/1.html"
+    },
+    {
+      "from": "路 1:32",
+      "to": "依 9:6",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高路 1 右欄：1:32 → 依 9:6。他將是偉大的、稱為至高者的兒子，串到有一嬰孩為我們誕生、政權擔在肩上，稱為奇妙的策士、和平之王。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/1.html"
+    },
+    {
+      "from": "路 1:33",
+      "to": "達 2:44；達 7:14",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高路 1 右欄：1:33 → 達 2:44、7:14。他要為王統治雅各伯家、王權沒有終結，串到天主建立永不滅亡的國，及人子領受永恆的統治權。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/1.html"
+    },
+    {
+      "from": "路 1:35",
+      "to": "瑪 1:20",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高路 1 右欄：1:35 → 瑪 1:20。聖神要臨於你、至高者的能力庇蔭你，串到天使在夢中告訴若瑟，瑪利亞懷的孕是出於聖神。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/1.html"
     }
   ],
   "people": [
@@ -48,5 +88,6 @@
     "滿被聖寵",
     "厄瑪奴耳",
     "順服"
-  ]
+  ],
+  "scene2": "agents/pudding/annunciation-scene2.webp"
 }
