@@ -1,0 +1,57 @@
+{
+  "id": "corinthians-cross",
+  "title": "格林多前書：十字架的愚妄",
+  "subtitle": "保祿書信串珠：十字架為猶太人是絆腳石、為外邦人是愚妄，卻是天主的德能與智慧",
+  "status": "review",
+  "scene": "agents/pudding/crossfolly-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/crossfolly-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 1:10-17",
+      "note": "不要分裂；基督派遺我宣傳福音，不用巧妙言辭，免得十字架失去效力",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "格林多前書 1:18-31",
+      "note": "十字架的道理是天主的德能；天主召選愚妄懦弱的",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_1_.html"
+    },
+    {
+      "ref": "格林多前書 2:1-16",
+      "note": "只知道耶穌基督被釘十字架；屬神的人明瞭一切",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 29:14 摧毀智者的智慧",
+      "type": "經文",
+      "note": "格前 1:19 直接引用依 29:14：我要摧毀智者的智慧"
+    },
+    {
+      "title": "耶肋米亞 9:23 誇耀應因主誇耀",
+      "type": "經文",
+      "note": "格前 1:31 引用：凡要誇耀的，應因主而誇耀"
+    }
+  ],
+  "people": [
+    "保祿",
+    "阿頗羅",
+    "刻法",
+    "索斯特乃"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "十字架",
+    "愚妄",
+    "天主的智慧",
+    "不要分裂"
+  ]
+}

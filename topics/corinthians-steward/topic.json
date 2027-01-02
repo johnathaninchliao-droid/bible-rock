@@ -1,0 +1,56 @@
+{
+  "id": "corinthians-steward",
+  "title": "格林多前書：屬神的人與管家",
+  "subtitle": "保祿書信串珠：我栽種阿頗羅澆灌，天主使之生長；我們是天主奧秘的管家",
+  "status": "review",
+  "scene": "agents/pudding/steward-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/steward-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 3:1-9",
+      "note": "屬血肉的人如嬰兒；我栽種、阿頗羅澆灌，天主使之生長",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "格林多前書 3:10-23",
+      "note": "在基督根基上建築；你們是天主的宮殿",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "格林多前書 4:1-21",
+      "note": "基督的服務員與天主奧秘的管家；不要在時候前判斷",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 2 耕種看守園子",
+      "type": "推論",
+      "note": "栽種澆灌的田地意象呼應創 2 人耕種看守樂園，此為推論"
+    },
+    {
+      "title": "聖詠 127 上主不建屋",
+      "type": "推論",
+      "note": "建築根基意象與詠 127 若非上主建屋呼應，此為推論"
+    }
+  ],
+  "people": [
+    "保祿",
+    "阿頗羅",
+    "刻法"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "管家",
+    "栽種澆灌",
+    "天主的宮殿",
+    "不要判斷"
+  ]
+}

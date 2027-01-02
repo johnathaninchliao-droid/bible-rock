@@ -1,0 +1,49 @@
+{
+  "id": "corinthians-body",
+  "title": "格林多前書：身體是聖神宮殿",
+  "subtitle": "保祿書信串珠：你們的身體是聖神的宮殿，你們不是屬於自己，是用高價買來的",
+  "status": "review",
+  "scene": "agents/pudding/bodytemple-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/bodytemple-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "格林多前書 6:1-11",
+      "note": "弟兄訴訟不可；你們已洗淨、成聖、成義",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_6_.html"
+    },
+    {
+      "ref": "格林多前書 6:12-20",
+      "note": "凡事我都可行但不都有益；身體是聖神的宮殿，光榮天主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 2:24 二人成為一體",
+      "type": "經文",
+      "note": "格前 6:16 直接引用創 2:24 二人成為一體"
+    },
+    {
+      "title": "格林多前書 3:16 天主的宮殿",
+      "type": "經文",
+      "note": "格前 3:16 已說你們是天主的宮殿，6:19 再指身體是聖神宮殿"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "格林多"
+  ],
+  "themes": [
+    "聖神宮殿",
+    "身體",
+    "高價買來",
+    "光榮天主"
+  ]
+}
