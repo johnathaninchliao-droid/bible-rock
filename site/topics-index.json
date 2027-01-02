@@ -24,6 +24,18 @@
     "status": "review"
   },
   {
+    "id": "peter-suffering",
+    "title": "伯多祿前書：受苦與榜樣",
+    "subtitle": "公函串珠：基督受苦榜樣、溫柔答覆、諾厄方舟洗禮",
+    "status": "review"
+  },
+  {
+    "id": "peter-hope",
+    "title": "伯多祿前書：活潑的望德",
+    "subtitle": "公函串珠：重生、活潑望德、天上產業、試煉如煉金",
+    "status": "review"
+  },
+  {
     "id": "peter-living-stone",
     "title": "伯多祿前書：活石與受苦",
     "subtitle": "公函串珠：你們是活石、被棄的石頭成了屋角石、受苦後天主必堅固",
@@ -1083,6 +1095,12 @@
     "id": "james-faith-works",
     "title": "雅各伯書：信德與行為",
     "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
+    "status": "review"
+  },
+  {
+    "id": "james-patience",
+    "title": "雅各伯書：忍耐與祈禱",
+    "subtitle": "公函串珠：農夫等雨、厄里亞祈禱、義人祈禱大有功效",
     "status": "review"
   },
   {

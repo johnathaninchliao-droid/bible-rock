@@ -1,0 +1,50 @@
+{
+  "id": "peter-hope",
+  "title": "伯多祿前書：活潑的望德",
+  "subtitle": "公函串珠：重生、活潑望德、天上產業、試煉如煉金",
+  "status": "review",
+  "scene": "agents/pudding/pethope-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pethope-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿前書 1",
+      "note": "因耶穌基督復活重生，得活潑望德與不朽產業；試煉如火煉金，信德更寶貴",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 40 草枯花謝",
+      "type": "經文",
+      "note": "伯前1:24-25 明引依40 草枯花謝、主話永存"
+    },
+    {
+      "title": "肋未紀 19 你們應是聖的",
+      "type": "經文",
+      "note": "伯前1:16 明引肋19:2"
+    },
+    {
+      "title": "依撒意亞 53 羔羊",
+      "type": "經文",
+      "note": "伯前1:19 無瑕羔羊寶血與依53 相串"
+    }
+  ],
+  "people": [
+    "伯多祿"
+  ],
+  "places": [
+    "小亞細亞",
+    "散居之地"
+  ],
+  "themes": [
+    "活潑望德",
+    "重生",
+    "試煉煉金",
+    "成聖"
+  ]
+}

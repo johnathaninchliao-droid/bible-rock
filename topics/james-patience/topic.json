@@ -1,0 +1,52 @@
+{
+  "id": "james-patience",
+  "title": "雅各伯書：忍耐與祈禱",
+  "subtitle": "公函串珠：農夫等雨、厄里亞祈禱、義人祈禱大有功效",
+  "status": "review",
+  "scene": "agents/pudding/jampatience-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/jampatience-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "雅各伯書 5",
+      "note": "忍耐等候主來，如農夫等秋雨春雨；受苦祈禱，喜樂歌頌；義人祈禱大有功效，厄里亞求雨得雨",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "列王紀上 18 厄里亞求雨",
+      "type": "經文",
+      "note": "雅5:17-18 明引厄里亞祈禱不下雨、再禱天降大雨，與列上18 加爾默耳山後降雨相串"
+    },
+    {
+      "title": "約伯傳 忍耐榜樣",
+      "type": "經文",
+      "note": "雅5:11 明提約伯的忍耐"
+    },
+    {
+      "title": "瑪竇福音 5 是就說是",
+      "type": "經文",
+      "note": "雅5:12 不要發誓與瑪5:33-37 相串"
+    }
+  ],
+  "people": [
+    "雅各伯",
+    "厄里亞",
+    "約伯"
+  ],
+  "places": [
+    "猶太鄉村",
+    "加爾默耳山"
+  ],
+  "themes": [
+    "忍耐等候",
+    "祈禱",
+    "農夫等雨",
+    "義人祈禱"
+  ]
+}

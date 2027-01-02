@@ -1,0 +1,50 @@
+{
+  "id": "peter-suffering",
+  "title": "伯多祿前書：受苦與榜樣",
+  "subtitle": "公函串珠：基督受苦榜樣、溫柔答覆、諾厄方舟洗禮",
+  "status": "review",
+  "scene": "agents/pudding/petsuffer-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/petsuffer-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿前書 3",
+      "note": "同心相愛，不以惡報惡；為義受苦有福，溫柔敬畏答覆望德；基督一次受苦，諾厄方舟預表洗禮",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 6 諾厄方舟",
+      "type": "經文",
+      "note": "伯前3:20 明提諾厄方舟八人藉水得救，與創6 相串"
+    },
+    {
+      "title": "聖詠 34 尋求和平",
+      "type": "經文",
+      "note": "伯前3:10-12 明引詠34"
+    },
+    {
+      "title": "依撒意亞 53 基督受苦",
+      "type": "經文",
+      "note": "伯前3:18 義者代不義者與依53 相串"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "諾厄"
+  ],
+  "places": [
+    "散居之地"
+  ],
+  "themes": [
+    "受苦行善",
+    "溫柔答覆",
+    "洗禮",
+    "基督榜樣"
+  ]
+}
