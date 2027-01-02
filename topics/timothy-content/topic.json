@@ -1,0 +1,59 @@
+{
+  "id": "timothy-content",
+  "title": "弟茂德前書：知足與貪財",
+  "subtitle": "保祿書信串珠：敬虔加知足是大利，貪財是萬惡之根；持定永生",
+  "status": "review",
+  "scene": "agents/pudding/timcontent-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/timcontent-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德前書 6:1-5",
+      "note": "奴隸敬重主人；敬虔是圖利門路之誤",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_6_.html"
+    },
+    {
+      "ref": "弟茂德前書 6:6-10",
+      "note": "敬虔加知足是大利；貪財是萬惡之根",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_6_.html"
+    },
+    {
+      "ref": "弟茂德前書 6:11-21",
+      "note": "逃避貪財追求正義；打信德好仗持定永生",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_6_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "箴言 30 不貧不富",
+      "type": "推論",
+      "note": "推論：箴 30:8-9 求不貧不富免得飽足否認天主，與弟前 6 知足相串"
+    },
+    {
+      "title": "斐理伯書 4 知足",
+      "type": "經文",
+      "note": "斐 4:11-12 保祿學會在任何境況知足"
+    },
+    {
+      "title": "瑪竇福音 6 財寶在天",
+      "type": "經文",
+      "note": "瑪 6:19-21 不要積蓄地上財寶，心在財寶所在"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "知足",
+    "貪財萬惡",
+    "持定永生"
+  ]
+}

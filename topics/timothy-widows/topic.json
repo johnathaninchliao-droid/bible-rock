@@ -1,0 +1,61 @@
+{
+  "id": "timothy-widows",
+  "title": "弟茂德前書：寡婦與長老",
+  "subtitle": "保祿書信串珠：真寡婦應受尊敬，家人先盡孝；長老配受加倍敬重",
+  "status": "review",
+  "scene": "agents/pudding/timwidows-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/timwidows-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德前書 5:1-8",
+      "note": "勸老年人如父親；真寡婦應受尊敬，家人先供養",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_5_.html"
+    },
+    {
+      "ref": "弟茂德前書 5:9-16",
+      "note": "登記寡婦六十歲以上行善，年輕寡婦再嫁",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_5_.html"
+    },
+    {
+      "ref": "弟茂德前書 5:17-25",
+      "note": "善管理長老配加倍敬重；牛踹穀不可籠嘴",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "申命紀 25 牛踹穀",
+      "type": "經文",
+      "note": "申 25:4 牛在場上踹穀不可籠住牠的嘴，弟前 5:18 直接引用"
+    },
+    {
+      "title": "雅各伯書 1 眷顧孤寡",
+      "type": "經文",
+      "note": "雅 1:27 眷顧患難中的孤兒寡婦是純潔無瑕的虔誠"
+    },
+    {
+      "title": "宗徒大事錄 6 供給寡婦",
+      "type": "推論",
+      "note": "推論：宗 6 每日供給忽略希臘化寡婦，與弟前 5 寡婦照顧相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "寡婦",
+    "長老"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "照顧寡婦",
+    "敬重長老",
+    "牛踹穀"
+  ]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>弟茂德前書：寡婦與長老｜串珠工具</title>
+<style>body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f7f1e3;color:#2b1d0e}
+main{max-width:980px;margin:auto;padding:20px 16px 48px}.card{background:#fff;border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+img.scene{width:100%;border-radius:16px}button{border:0;background:#c9973f;font-weight:700;border-radius:999px;padding:10px 18px;cursor:pointer;margin:4px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.flip{min-height:140px;border-radius:16px;padding:16px;background:#efe4cc;text-align:left;width:100%}
+.flip.back{background:#dff3df}details{border-top:1px solid #e5d9bd;padding:12px 0}summary{cursor:pointer;font-weight:700}
+footer{color:#8a7550;line-height:1.7;font-size:.92rem}</style></head><body><main>
+<h1>弟茂德前書：寡婦與長老</h1><p>場景反推：長老分餅油給年老寡婦，年輕寡婦與孩子受家人照顧，背景牛在場上踹穀不籠嘴（弟前 5）。</p>
+<img class="scene" src="timwidows-scene.webp" alt="弟茂德前書：寡婦與長老主場景示意圖"><p>主場景示意圖（人物外貌與場景為想像）</p>
+<section class="card"><h2>故事 Stepper</h2><p id="stepText" style="font-size:1.1rem;line-height:1.8"></p>
+<button id="prev">上一步</button><button id="next">下一步</button> <span id="count"></span></section>
+<section class="card"><h2>翻牌</h2><div class="flipgrid" id="flips"></div>
+<button id="flipAll">全部翻轉／翻回</button></section>
+<section class="card"><h2>串珠摺疊</h2>
+<details><summary>申命紀 25 牛踹穀（經文）</summary><p>申 25:4 牛在場上踹穀不可籠住牠的嘴，弟前 5:18 直接引用</p></details>
+<details><summary>雅各伯書 1 眷顧孤寡（經文）</summary><p>雅 1:27 眷顧患難中的孤兒寡婦是純潔無瑕的虔誠</p></details>
+<details><summary>宗徒大事錄 6 供給寡婦（推論）</summary><p>推論：宗 6 每日供給忽略希臘化寡婦，與弟前 5 寡婦照顧相串</p></details>
+</section>
+<section class="card"><h2>卷章覆蓋表</h2>
+<p>綠＝已被事件串珠錨定，橘＝待補。本頁只列涉及書卷：弟茂德前書。<a href="coverage-all.html">全站總覆蓋表</a></p>
+<div id="cov"></div><p id="covMsg"></p></section>
+<footer>信徒廖英志（Johnathan Inch Liao）個人讀經筆記，非教會官方網站。<br>
+經文來源：《思高聖經譯釋本》，方濟會思高讀經推廣中心線上版，〈弟茂德前書〉第 5 章。場景圖為示意圖。</footer>
+</main><script>
+const steps=["勸老年人如父親，年輕人如弟兄（弟前 5:1）", "真寡婦應受尊敬（弟前 5:3）", "家人先供養自己的寡婦（弟前 5:4）", "登記寡婦六十歲以上多行善工（弟前 5:9-10）", "善管理的長老配受加倍敬重（弟前 5:17）", "牛踹穀不可籠嘴，工人應得工資（弟前 5:18）"];
+const pairs=[["真寡婦", "獨居無靠仰望天主晝夜祈禱（弟前 5:5）"], ["家人盡孝", "不供養家人比不信者更壞（弟前 5:8）"], ["敬重長老", "勞苦宣講教導者加倍敬重（弟前 5:17）"], ["牛踹穀", "不可籠嘴，工人應得工資（弟前 5:18）"]];
+let si=0;function show(){stepText.textContent=steps[si];count.textContent=(si+1)+' / 6'}
+prev.onclick=()=>{si=Math.max(0,si-1);show()};next.onclick=()=>{si=Math.min(5,si+1);show()};show();
+const F=document.getElementById('flips');
+pairs.forEach(([a,b])=>{const btn=document.createElement('button');btn.className='flip';btn.textContent=a+'（點我翻面）';
+btn.onclick=()=>{const back=btn.classList.toggle('back');btn.textContent=back?a+'：'+b:a+'（點我翻面）'};F.appendChild(btn)});
+flipAll.onclick=()=>{[...F.children].forEach(b=>b.click())};
+const books=[["弟茂德前書", 6, [1, 2, 3, 4, 5]]];
+const cov=document.getElementById('cov');
+books.forEach(([name,n,done])=>{
+const h=document.createElement('h3');h.textContent=name+'（已錨定 '+done.length+' / '+n+' 章）';cov.appendChild(h);
+const g=document.createElement('div');g.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
+for(let i=1;i<=n;i++){const c=document.createElement('div');const d=done.includes(i);
+c.style.cssText='width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;background:'+(d?'#8fd18b':'#f2b879');
+c.textContent=i;g.appendChild(c)}cov.appendChild(g)});
+covMsg.textContent='本頁涉及書卷已錨定 '+books.reduce((s,b)=>s+b[2].length,0)+' / '+books.reduce((s,b)=>s+b[1],0)+' 章，逐章補串珠直到全覆蓋。';
+</script></body></html>

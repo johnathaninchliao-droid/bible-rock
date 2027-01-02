@@ -186,6 +186,12 @@
     "status": "review"
   },
   {
+    "id": "timothy-content",
+    "title": "弟茂德前書：知足與貪財",
+    "subtitle": "保祿書信串珠：敬虔加知足是大利，貪財是萬惡之根；持定永生",
+    "status": "review"
+  },
+  {
     "id": "timothy-prayer",
     "title": "弟茂德前書：祈禱與敬虔",
     "subtitle": "保祿書信串珠：為眾人與君王祈禱，天主願意人人得救；男人舉聖潔的手祈禱",
@@ -195,6 +201,18 @@
     "id": "timothy-doctrine",
     "title": "弟茂德前書：真道與異教",
     "subtitle": "保祿書信串珠：留在厄弗所囑咐人不傳異教；基督來拯救罪人，我是罪魁卻蒙了憐憫",
+    "status": "review"
+  },
+  {
+    "id": "timothy-godliness",
+    "title": "弟茂德前書：敬虔的操練",
+    "subtitle": "保祿書信串珠：身體操練有益不多，敬虔事事有益；不要讓人小看你年輕",
+    "status": "review"
+  },
+  {
+    "id": "timothy-widows",
+    "title": "弟茂德前書：寡婦與長老",
+    "subtitle": "保祿書信串珠：真寡婦應受尊敬，家人先盡孝；長老配受加倍敬重",
     "status": "review"
   },
   {

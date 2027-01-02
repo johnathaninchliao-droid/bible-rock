@@ -1,0 +1,59 @@
+{
+  "id": "timothy-godliness",
+  "title": "弟茂德前書：敬虔的操練",
+  "subtitle": "保祿書信串珠：身體操練有益不多，敬虔事事有益；不要讓人小看你年輕",
+  "status": "review",
+  "scene": "agents/pudding/timgodliness-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/timgodliness-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德前書 4:1-5",
+      "note": "後期有人離棄信德；天主所造之物都是好的，感恩領受",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_4_.html"
+    },
+    {
+      "ref": "弟茂德前書 4:6-10",
+      "note": "操練敬虔；身體操練有益不多，敬虔事事有益",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_4_.html"
+    },
+    {
+      "ref": "弟茂德前書 4:11-16",
+      "note": "不要讓人小看你年輕，在言行愛德信德純潔上作榜樣",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "格林多前書 9 競賽場",
+      "type": "經文",
+      "note": "格前 9:24-27 在競賽場上奔跑，為得不朽花冠克制自己"
+    },
+    {
+      "title": "弟茂德後書 2 競賽者",
+      "type": "經文",
+      "note": "弟後 2:5 競賽者不按規則競賽不能得花冠"
+    },
+    {
+      "title": "創世紀 1 天主看是好的",
+      "type": "推論",
+      "note": "推論：創 1 天主看所造一切都很好，與弟前 4:4 所造之物都是好的相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "敬虔操練",
+    "青年榜樣",
+    "感恩領受"
+  ]
+}
