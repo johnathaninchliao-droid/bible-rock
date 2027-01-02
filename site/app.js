@@ -59,6 +59,39 @@ async function renderTopicIndex() {
       "雅各伯書", "伯多祿前書", "伯多祿後書", "若望一書", "若望二書",
       "若望三書", "猶達書", "默示錄"
     ];
+    const BOOK_CHAPTERS = {
+      "瑪竇福音": 28, "馬爾谷福音": 16, "路加福音": 24, "若望福音": 21,
+      "宗徒大事錄": 28, "羅馬書": 16, "格林多前書": 16, "格林多後書": 13,
+      "迦拉達書": 6, "厄弗所書": 6, "斐理伯書": 4, "哥羅森書": 4,
+      "得撒洛尼前書": 5, "得撒洛尼後書": 3, "弟茂德前書": 6, "弟茂德後書": 4,
+      "弟鐸書": 3, "費肋孟書": 1, "希伯來書": 13, "雅各伯書": 5,
+      "伯多祿前書": 5, "伯多祿後書": 3, "若望一書": 5, "若望二書": 1,
+      "若望三書": 1, "猶達書": 1, "默示錄": 22
+    };
+    // 覆蓋格子：彙總全部主題 passage_chapters（索引產生器由 topic.json passages 算出）
+    const coverage = new Map(BOOK_ORDER.map((book) => [book, new Set()]));
+    for (const topic of topics) {
+      const chapters = topic.passage_chapters;
+      if (!chapters || typeof chapters !== "object") continue;
+      for (const [book, list] of Object.entries(chapters)) {
+        if (!coverage.has(book) || !Array.isArray(list)) continue;
+        for (const chapter of list) {
+          if (Number.isInteger(chapter) && chapter >= 1 && chapter <= BOOK_CHAPTERS[book]) {
+            coverage.get(book).add(chapter);
+          }
+        }
+      }
+    }
+    const coverageCells = (book) => {
+      const total = BOOK_CHAPTERS[book];
+      if (!total) return "";
+      const anchored = coverage.get(book) || new Set();
+      const cells = Array.from({ length: total }, (_, i) => i + 1)
+        .map((chapter) => `<span class="coverage-cell ${anchored.has(chapter) ? "is-anchored" : "is-pending"}" title="${escapeHtml(book)}第 ${chapter} 章${anchored.has(chapter) ? "已錨定" : "待補"}">${chapter}</span>`)
+        .join("");
+      return `<span class="coverage-cells" role="img" aria-label="${escapeHtml(book)}已錨定 ${anchored.size}/${total} 章，綠色已錨定、橘色待補">${cells}</span>`;
+    };
+
     const groups = new Map(BOOK_ORDER.map((book) => [book, []]));
     for (const topic of topics) {
       const book = groups.has(topic.book) ? topic.book : "其他";
@@ -70,7 +103,7 @@ async function renderTopicIndex() {
       .filter(([, items]) => items.length > 0)
       .map(([book, items]) => `
         <section class="book-group" aria-label="${escapeHtml(book)}">
-          <h3 class="book-heading">${escapeHtml(book)}（${items.length} 個主題）</h3>
+          <h3 class="book-heading"><span class="book-heading-main">${escapeHtml(book)}（${items.length} 個主題）</span><span class="book-heading-coverage">${coverageCells(book)}<span class="coverage-count">已錨定 ${(coverage.get(book) || new Set()).size}/${BOOK_CHAPTERS[book] || 0} 章</span></span></h3>
           <div class="topic-grid">
             ${items.map((topic) => {
               const title = escapeHtml(topic.title || topic.id);

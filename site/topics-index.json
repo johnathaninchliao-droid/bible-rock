@@ -4,1483 +4,2875 @@
     "title": "十童女比喻",
     "subtitle": "瑪竇福音串珠：提燈迎接新郎、五個明智五個糊塗、半夜呼聲、你們要醒寤",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        25
+      ]
+    }
   },
   {
     "id": "great-commission",
     "title": "大使命",
     "subtitle": "三福音串珠：加里肋亞山上、你們要去使萬民成為門徒、因父及子及聖神之名授洗、我同你們天天在一起",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        28
+      ],
+      "馬爾谷福音": [
+        16
+      ],
+      "路加福音": [
+        24
+      ]
+    }
   },
   {
     "id": "gethsemane",
     "title": "山園祈禱",
     "subtitle": "三福音串珠：革責瑪尼、俯伏祈禱、門徒睡著",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        26
+      ],
+      "馬爾谷福音": [
+        14
+      ],
+      "路加福音": [
+        22
+      ]
+    }
   },
   {
     "id": "richman-lazarus",
     "title": "不義管家與富翁拉匝祿",
     "subtitle": "路加獨有串珠：管家減債交友、不能事奉天主又事奉錢財、富翁門口拉匝祿",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        16
+      ]
+    }
   },
   {
     "id": "loaves-and-fishes",
     "title": "五餅二魚",
     "subtitle": "四福音串珠",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        14
+      ],
+      "馬爾谷福音": [
+        6
+      ],
+      "路加福音": [
+        9
+      ],
+      "若望福音": [
+        6
+      ]
+    }
   },
   {
     "id": "ephesians-blessing",
     "title": "厄弗所書：天上福分",
     "subtitle": "保祿書信串珠：天主在基督內以天上各種屬神的福分祝福我們；揀選、預定、印記",
     "status": "review",
-    "book": "厄弗所書"
+    "book": "厄弗所書",
+    "passage_chapters": {
+      "厄弗所書": [
+        1
+      ]
+    }
   },
   {
     "id": "ephesians-armor",
     "title": "厄弗所書：天主的軍裝",
     "subtitle": "保祿書信串珠：穿上天主的全副軍裝、抵抗魔鬼的陰謀、站穩",
     "status": "review",
-    "book": "厄弗所書"
+    "book": "厄弗所書",
+    "passage_chapters": {
+      "厄弗所書": [
+        6
+      ]
+    }
   },
   {
     "id": "ephesians-light",
     "title": "厄弗所書：光明之子",
     "subtitle": "保祿書信串珠：效法天主如蒙愛的兒女；你們是光明之子；夫妻的奧秘",
     "status": "review",
-    "book": "厄弗所書"
+    "book": "厄弗所書",
+    "passage_chapters": {
+      "厄弗所書": [
+        5
+      ]
+    }
   },
   {
     "id": "ephesians-unity",
     "title": "厄弗所書：合一與新人",
     "subtitle": "保祿書信串珠：一個身體、一個聖神；脫去舊人，穿上新人",
     "status": "review",
-    "book": "厄弗所書"
+    "book": "厄弗所書",
+    "passage_chapters": {
+      "厄弗所書": [
+        4
+      ]
+    }
   },
   {
     "id": "ephesians-grace",
     "title": "厄弗所書：因恩寵得救",
     "subtitle": "保祿書信串珠：你們得救是藉恩寵；拆毀中間的牆垣，猶太人與外邦人合而為一",
     "status": "review",
-    "book": "厄弗所書"
+    "book": "厄弗所書",
+    "passage_chapters": {
+      "厄弗所書": [
+        2
+      ]
+    }
   },
   {
     "id": "ephesians-mystery",
     "title": "厄弗所書：奧秘的啟示",
     "subtitle": "保祿書信串珠：我是為你們外邦人作基督耶穌的囚犯；外邦人同為承繼者、同屬一個身體",
     "status": "review",
-    "book": "厄弗所書"
+    "book": "厄弗所書",
+    "passage_chapters": {
+      "厄弗所書": [
+        3
+      ]
+    }
   },
   {
     "id": "emmaus",
     "title": "厄瑪烏路上",
     "subtitle": "路加福音串珠：同行講解聖經、擘餅認出、心火熱",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        24
+      ]
+    }
   },
   {
     "id": "annunciation",
     "title": "天使報喜",
     "subtitle": "路加福音串珠：納匝肋、加俾額爾、滿被聖寵者、願照你的話成就",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        1
+      ]
+    }
   },
   {
     "id": "zacchaeus",
     "title": "匝凱",
     "subtitle": "路加福音串珠：稅吏長爬桑樹、今天我要住在你家裡、救恩臨到這一家",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        19
+      ]
+    }
   },
   {
     "id": "calling-disciples",
     "title": "召叫門徒",
     "subtitle": "四福音串珠：來跟隨我，我要使你們成為漁人的漁夫",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        4
+      ],
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        5
+      ],
+      "若望福音": [
+        1
+      ]
+    }
   },
   {
     "id": "nicodemus",
     "title": "尼苛德摩夜訪",
     "subtitle": "若望串珠：夜裡來訪、由上而生、風隨意吹、舉起人子",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        3
+      ]
+    }
   },
   {
     "id": "calming-storm",
     "title": "平息風浪",
     "subtitle": "三福音串珠：夜海風暴、耶穌斥責風浪、門徒驚奇",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        8
+      ],
+      "馬爾谷福音": [
+        4
+      ],
+      "路加福音": [
+        8
+      ]
+    }
   },
   {
     "id": "olivet-discourse",
     "title": "末世言論",
     "subtitle": "三福音串珠：聖殿無一石留、災難徵兆、人子乘雲、警醒比喻",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        24
+      ],
+      "馬爾谷福音": [
+        13
+      ],
+      "路加福音": [
+        21
+      ]
+    }
   },
   {
     "id": "wicked-tenants",
     "title": "兇惡園戶比喻",
     "subtitle": "三福音串珠：葡萄園租給園戶、僕人被打被殺、兒子被殺、匠人棄而不用的石頭",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        21
+      ],
+      "馬爾谷福音": [
+        12
+      ],
+      "路加福音": [
+        20
+      ]
+    }
   },
   {
     "id": "sabbath-controversy",
     "title": "安息日爭論",
     "subtitle": "三福音串珠：麥田掐麥穗、人子是安息日的主、會堂枯手人、行善救命",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        12
+      ],
+      "馬爾谷福音": [
+        2,
+        3
+      ],
+      "路加福音": [
+        6
+      ]
+    }
   },
   {
     "id": "antioch-church",
     "title": "安提約基雅教會與巴爾納伯",
     "subtitle": "宗徒大事錄串珠：外邦人歸主、巴爾納伯找掃祿、門徒稱為基督徒、阿加波預言饑荒",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        11
+      ]
+    }
   },
   {
     "id": "centurion-faith",
     "title": "百夫長的信德",
     "subtitle": "瑪路串珠：僕人癱瘓、托人求情、只說一句話、信德之大",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        8
+      ],
+      "路加福音": [
+        7
+      ]
+    }
   },
   {
     "id": "peter-restored",
     "title": "伯多祿三次愛主",
     "subtitle": "若望福音串珠：加里肋亞海邊、炭火魚餅、你愛我嗎、餵養我的羊、跟隨我",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        21
+      ]
+    }
   },
   {
     "id": "peter-prison",
     "title": "伯多祿出監與雅各伯殉道",
     "subtitle": "宗徒大事錄串珠：雅各伯被殺、伯多祿被囚、教會切切祈禱、天使解鎖鏈、黑落德被蟲咬死",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        12
+      ]
+    }
   },
   {
     "id": "peter-heals-lame",
     "title": "伯多祿治癒瘸子",
     "subtitle": "宗徒大事錄串珠：美門口、金銀我沒有、因耶穌的名行走",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        3
+      ]
+    }
   },
   {
     "id": "peter-fire",
     "title": "伯多祿前書：火煉的考驗",
     "subtitle": "公函串珠：基督受苦、愛遮掩罪、款待服事、火煉不奇怪",
     "status": "review",
-    "book": "伯多祿前書"
+    "book": "伯多祿前書",
+    "passage_chapters": {
+      "伯多祿前書": [
+        4
+      ]
+    }
   },
   {
     "id": "peter-suffering",
     "title": "伯多祿前書：受苦與榜樣",
     "subtitle": "公函串珠：基督受苦榜樣、溫柔答覆、諾厄方舟洗禮",
     "status": "review",
-    "book": "伯多祿前書"
+    "book": "伯多祿前書",
+    "passage_chapters": {
+      "伯多祿前書": [
+        3
+      ]
+    }
   },
   {
     "id": "peter-living-stone",
     "title": "伯多祿前書：活石與受苦",
     "subtitle": "公函串珠：你們是活石、被棄的石頭成了屋角石、受苦後天主必堅固",
     "status": "review",
-    "book": "伯多祿前書"
+    "book": "伯多祿前書",
+    "passage_chapters": {
+      "伯多祿前書": [
+        2,
+        5
+      ]
+    }
   },
   {
     "id": "peter-hope",
     "title": "伯多祿前書：活潑的望德",
     "subtitle": "公函串珠：重生、活潑望德、天上產業、試煉如煉金",
     "status": "review",
-    "book": "伯多祿前書"
+    "book": "伯多祿前書",
+    "passage_chapters": {
+      "伯多祿前書": [
+        1
+      ]
+    }
   },
   {
     "id": "peter2-nature",
     "title": "伯多祿後書：分受天主性體",
     "subtitle": "公函串珠：寶貴許諾、分受天主性體、信德加德行、變像見證",
     "status": "review",
-    "book": "伯多祿後書"
+    "book": "伯多祿後書",
+    "passage_chapters": {
+      "伯多祿後書": [
+        1
+      ]
+    }
   },
   {
     "id": "peter2-day",
     "title": "伯多祿後書：主的日子如賊",
     "subtitle": "公函串珠：一日如千年、主的日子如賊、新天新地義德居所",
     "status": "review",
-    "book": "伯多祿後書"
+    "book": "伯多祿後書",
+    "passage_chapters": {
+      "伯多祿後書": [
+        3
+      ]
+    }
   },
   {
     "id": "peter2-false",
     "title": "伯多祿後書：假教師",
     "subtitle": "公函串珠：假先知、貪婪宴席、巴郎驢開口、自由的奴隸",
     "status": "review",
-    "book": "伯多祿後書"
+    "book": "伯多祿後書",
+    "passage_chapters": {
+      "伯多祿後書": [
+        2
+      ]
+    }
   },
   {
     "id": "peter-john-council",
     "title": "伯多祿若望公議會前",
     "subtitle": "宗徒大事錄串珠：公議會答辯、除他以外沒有救援、我們不得不說、團體祈禱地動",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        4
+      ]
+    }
   },
   {
     "id": "cornelius",
     "title": "伯多祿與科爾乃略",
     "subtitle": "宗徒大事錄串珠：屋頂大布異象、外邦人領受聖神、教會跨界",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        10
+      ]
+    }
   },
   {
     "id": "peter-confession",
     "title": "伯多祿認信",
     "subtitle": "三福音串珠：斐理伯凱撒勒雅、你是默西亞、磐石與鑰匙",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        16
+      ],
+      "馬爾谷福音": [
+        8
+      ],
+      "路加福音": [
+        9
+      ]
+    }
   },
   {
     "id": "anointing-bethany",
     "title": "伯達尼傅油",
     "subtitle": "三福音串珠：打破玉瓶、香液澆頭、門徒不悅、為安葬預先傅抹",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        26
+      ],
+      "馬爾谷福音": [
+        14
+      ],
+      "若望福音": [
+        12
+      ]
+    }
   },
   {
     "id": "hebrews-sacrifice",
     "title": "希伯來書：一次獻祭",
     "subtitle": "希伯來串珠：年年獻祭不能除罪、基督一次獻上自己、幔子開了坦然親近天主、不要放棄集會",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        10
+      ]
+    }
   },
   {
     "id": "hebrews-priest",
     "title": "希伯來書：大司祭耶穌",
     "subtitle": "希伯來串珠：體恤軟弱的大司祭、曠野安息、坦然到恩寵寶座前",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        2,
+        3,
+        4
+      ]
+    }
   },
   {
     "id": "hebrews-son",
     "title": "希伯來書：天主子超越天使",
     "subtitle": "希伯來串珠：天主藉聖子說話、光輝的反映、天使敬拜、坐在高天右邊",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        1
+      ]
+    }
   },
   {
     "id": "hebrews-outside",
     "title": "希伯來書：走出營外",
     "subtitle": "希伯來串珠：耶穌在營外受苦、走出營外就近他、獻讚頌祭、行善分享",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        13
+      ]
+    }
   },
   {
     "id": "hebrews-faith",
     "title": "希伯來書：信德的見證人",
     "subtitle": "信德串珠：亞巴郎獻子、歷代見證人如雲彩、注視耶穌奔跑賽程",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        11,
+        12
+      ]
+    }
   },
   {
     "id": "hebrews-covenant",
     "title": "希伯來書：新約與帳幕",
     "subtitle": "希伯來串珠：舊帳幕是天上事物的影像、新約法律寫在心上、基督以自己的血進入至聖所",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        8,
+        9
+      ]
+    }
   },
   {
     "id": "hebrews-melchizedek",
     "title": "希伯來書：默基瑟德",
     "subtitle": "希伯來串珠：撒冷王默基瑟德獻餅酒祝福亞巴郎、亞巴郎獻什一、耶穌照默基瑟德品位永為司祭",
     "status": "review",
-    "book": "希伯來書"
+    "book": "希伯來書",
+    "passage_chapters": {
+      "希伯來書": [
+        5,
+        6,
+        7
+      ]
+    }
   },
   {
     "id": "timothy-content",
     "title": "弟茂德前書：知足與貪財",
     "subtitle": "保祿書信串珠：敬虔加知足是大利，貪財是萬惡之根；持定永生",
     "status": "review",
-    "book": "弟茂德前書"
+    "book": "弟茂德前書",
+    "passage_chapters": {
+      "弟茂德前書": [
+        6
+      ]
+    }
   },
   {
     "id": "timothy-prayer",
     "title": "弟茂德前書：祈禱與敬虔",
     "subtitle": "保祿書信串珠：為眾人與君王祈禱，天主願意人人得救；男人舉聖潔的手祈禱",
     "status": "review",
-    "book": "弟茂德前書"
+    "book": "弟茂德前書",
+    "passage_chapters": {
+      "弟茂德前書": [
+        2
+      ]
+    }
   },
   {
     "id": "timothy-doctrine",
     "title": "弟茂德前書：真道與異教",
     "subtitle": "保祿書信串珠：留在厄弗所囑咐人不傳異教；基督來拯救罪人，我是罪魁卻蒙了憐憫",
     "status": "review",
-    "book": "弟茂德前書"
+    "book": "弟茂德前書",
+    "passage_chapters": {
+      "弟茂德前書": [
+        1
+      ]
+    }
   },
   {
     "id": "timothy-godliness",
     "title": "弟茂德前書：敬虔的操練",
     "subtitle": "保祿書信串珠：身體操練有益不多，敬虔事事有益；不要讓人小看你年輕",
     "status": "review",
-    "book": "弟茂德前書"
+    "book": "弟茂德前書",
+    "passage_chapters": {
+      "弟茂德前書": [
+        4
+      ]
+    }
   },
   {
     "id": "timothy-widows",
     "title": "弟茂德前書：寡婦與長老",
     "subtitle": "保祿書信串珠：真寡婦應受尊敬，家人先盡孝；長老配受加倍敬重",
     "status": "review",
-    "book": "弟茂德前書"
+    "book": "弟茂德前書",
+    "passage_chapters": {
+      "弟茂德前書": [
+        5
+      ]
+    }
   },
   {
     "id": "timothy-bishop",
     "title": "弟茂德前書：監督與執事",
     "subtitle": "保祿書信串珠：監督應無可指摘、善於教導、好好管理自己的家；教會是真理的柱石",
     "status": "review",
-    "book": "弟茂德前書"
+    "book": "弟茂德前書",
+    "passage_chapters": {
+      "弟茂德前書": [
+        3
+      ]
+    }
   },
   {
     "id": "timothy2-flame",
     "title": "弟茂德後書：不要以福音為恥",
     "subtitle": "保祿書信串珠：洛依與歐尼刻的真誠信德、挑旺天主恩賜、不要以福音為恥",
     "status": "review",
-    "book": "弟茂德後書"
+    "book": "弟茂德後書",
+    "passage_chapters": {
+      "弟茂德後書": [
+        1
+      ]
+    }
   },
   {
     "id": "timothy2-race",
     "title": "弟茂德後書：打完美好的仗",
     "subtitle": "保祿書信串珠：澆奠、打完美好的仗、跑完賽程、正義冠冕；帶馬爾谷來，他對傳道有用",
     "status": "review",
-    "book": "弟茂德後書"
+    "book": "弟茂德後書",
+    "passage_chapters": {
+      "弟茂德後書": [
+        4
+      ]
+    }
   },
   {
     "id": "timothy2-scripture",
     "title": "弟茂德後書：末世與聖經",
     "subtitle": "保祿書信串珠：末世危險日子人只愛自己；聖經全是天主默感的，為教導有益",
     "status": "review",
-    "book": "弟茂德後書"
+    "book": "弟茂德後書",
+    "passage_chapters": {
+      "弟茂德後書": [
+        3
+      ]
+    }
   },
   {
     "id": "timothy2-soldier",
     "title": "弟茂德後書：精兵與器皿",
     "subtitle": "保祿書信串珠：基督精兵、按規則競賽、勞苦農夫；大戶人家金銀器皿作貴重用途",
     "status": "review",
-    "book": "弟茂德後書"
+    "book": "弟茂德後書",
+    "passage_chapters": {
+      "弟茂德後書": [
+        2
+      ]
+    }
   },
   {
     "id": "titus-elders",
     "title": "弟鐸書：克里特的長老",
     "subtitle": "保祿書信串珠：留弟鐸在克里特整頓，各城設立長老；監督無可指摘、堅守真道",
     "status": "review",
-    "book": "弟鐸書"
+    "book": "弟鐸書",
+    "passage_chapters": {
+      "弟鐸書": [
+        1
+      ]
+    }
   },
   {
     "id": "titus-grace",
     "title": "弟鐸書：恩寵教導",
     "subtitle": "保祿書信串珠：救主恩寵顯現教導棄絕不虔敬；重生洗禮、聖神更新、因恩寵成義",
     "status": "review",
-    "book": "弟鐸書"
+    "book": "弟鐸書",
+    "passage_chapters": {
+      "弟鐸書": [
+        2,
+        3
+      ]
+    }
   },
   {
     "id": "gamaliel",
     "title": "宗徒被捕與加瑪里耳",
     "subtitle": "宗徒大事錄串珠：天使開監門、公議會審問、加瑪里耳勸告、鞭打後喜樂",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        5
+      ]
+    }
   },
   {
     "id": "matthias",
     "title": "宗徒選立瑪弟亞",
     "subtitle": "宗徒大事錄串珠：樓房祈禱、伯多祿講解聖經、抽籤選立第十二位宗徒",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        1
+      ]
+    }
   },
   {
     "id": "lazarus",
     "title": "拉匝祿復活",
     "subtitle": "若望福音串珠：我是復活、墳墓口呼喚、拉匝祿出來罷",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        11
+      ]
+    }
   },
   {
     "id": "ten-lepers",
     "title": "治癒十個麻風病人",
     "subtitle": "路加獨有串珠：十人遠站呼喊、路上潔淨，只有一人回來俯伏謝恩",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        17
+      ]
+    }
   },
   {
     "id": "born-blind",
     "title": "治癒胎生瞎子",
     "subtitle": "若望獨有串珠：泥抹眼、西羅亞池洗眼、法利塞人盤問、主我信",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        9
+      ]
+    }
   },
   {
     "id": "leper-healed",
     "title": "治癒麻風病人",
     "subtitle": "三福音串珠：我願意你潔淨了罷、伸手摸他、去給司祭查看、退到荒野祈禱",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        8
+      ],
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        5
+      ]
+    }
   },
   {
     "id": "healing-paralytic",
     "title": "治癒癱子",
     "subtitle": "三福音串珠：赦罪權柄、起來行走、眾人驚奇讚頌天主",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        9
+      ],
+      "馬爾谷福音": [
+        2
+      ],
+      "路加福音": [
+        5
+      ]
+    }
   },
   {
     "id": "pharisee-tax-collector",
     "title": "法利塞人與稅吏祈禱",
     "subtitle": "路加獨有串珠：聖殿兩人祈禱，一昂首自誇、一捶胸求憐，成義回家的是稅吏",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        18
+      ]
+    }
   },
   {
     "id": "mustard-seed",
     "title": "芥子與麵酵比喻",
     "subtitle": "三福音串珠：最小種子長成大樹、鳥來棲息、婦人三斗麵裡藏酵母、全團發酵",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        13
+      ],
+      "馬爾谷福音": [
+        4
+      ],
+      "路加福音": [
+        13
+      ]
+    }
   },
   {
     "id": "paul-ephesus",
     "title": "保祿厄弗所與阿爾特米",
     "subtitle": "宗徒大事錄串珠：若翰門徒受聖神、提郎諾學堂、銀匠底默特琉、劇場暴動",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        19
+      ]
+    }
   },
   {
     "id": "paul-athens",
     "title": "保祿在雅典",
     "subtitle": "宗徒大事錄串珠：滿城偶像、未識之神祭壇、阿勒約帕哥演講、復活爭論",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        17
+      ]
+    }
   },
   {
     "id": "philippi-prison",
     "title": "保祿西拉斐理伯監獄",
     "subtitle": "宗徒大事錄串珠：里狄雅受洗、占卜婢女、夜半歌唱地震、獄卒全家受洗",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        16
+      ]
+    }
   },
   {
     "id": "paul-farewell",
     "title": "保祿告別厄弗所長老",
     "subtitle": "宗徒大事錄串珠：特洛阿厄烏提曷墮樓、米肋托告別、豺狼警戒、施予比領受更為有福",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        20
+      ]
+    }
   },
   {
     "id": "paul-rome",
     "title": "保祿到羅馬",
     "subtitle": "宗徒大事錄串珠：默里達毒蛇、頗里約父親治癒、羅馬寓所鎖鏈講道、救恩送給外邦人",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        28
+      ]
+    }
   },
   {
     "id": "paul-corinth",
     "title": "保祿格林多與加里雍",
     "subtitle": "宗徒大事錄串珠：帳棚作坊、會堂辯論、夜間神視不要害怕、加里雍不受理",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        18
+      ]
+    }
   },
   {
     "id": "paul-shipwreck",
     "title": "保祿航海遇難",
     "subtitle": "宗徒大事錄串珠：猶里約百夫長、東北風颶風、天使顯現、擘餅、二百七十六人全得救",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        27
+      ]
+    }
   },
   {
     "id": "paul-first-journey",
     "title": "保祿第一次傳教旅程",
     "subtitle": "宗徒大事錄串珠：安提約基雅出發、塞浦路斯、丕息狄雅、呂斯特辣",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        13,
+        14
+      ]
+    }
   },
   {
     "id": "paul-arrest",
     "title": "保祿被捕與上訴凱撒",
     "subtitle": "宗徒大事錄串珠：聖殿騷動、台階申辯、公議會分裂、費斯托前上訴凱撒",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
   },
   {
     "id": "canaanite-woman",
     "title": "客納罕婦人",
     "subtitle": "瑪谷串珠：提洛西冬邊境、跪求、桌下小狗、信德之大",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        15
+      ],
+      "馬爾谷福音": [
+        7
+      ]
+    }
   },
   {
     "id": "jerusalem-council",
     "title": "耶路撒冷會議",
     "subtitle": "宗徒大事錄串珠：外邦人是否守梅瑟法律、伯多祿作證、雅各伯裁決、會議書信",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        15
+      ]
+    }
   },
   {
     "id": "boy-jesus-temple",
     "title": "耶穌十二歲在聖殿",
     "subtitle": "路加福音串珠：逾越節上耶路撒冷、三天後聖殿尋獲、我必須在我父那裡",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        2
+      ]
+    }
   },
   {
     "id": "high-priestly-prayer",
     "title": "耶穌大司祭祈禱",
     "subtitle": "若望獨有串珠：耶穌舉目向天為門徒祈禱，使眾人合而為一",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        17
+      ]
+    }
   },
   {
     "id": "ascension",
     "title": "耶穌升天",
     "subtitle": "路加與宗徒大事錄串珠：橄欖山祝福、雲彩遮蔽、等候聖神",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        24
+      ],
+      "宗徒大事錄": [
+        1
+      ]
+    }
   },
   {
     "id": "capernaum-demon",
     "title": "耶穌在葛法翁會堂趕鬼",
     "subtitle": "安息日會堂串珠：附魔人喊叫、耶穌斥退、新而有權威的教訓",
     "status": "review",
-    "book": "馬爾谷福音"
+    "book": "馬爾谷福音",
+    "passage_chapters": {
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        4
+      ]
+    }
   },
   {
     "id": "walking-on-water",
     "title": "耶穌步行水面",
     "subtitle": "三福音串珠：夜海踏浪、伯多祿下船、不要害怕是我",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        14
+      ],
+      "馬爾谷福音": [
+        6
+      ],
+      "若望福音": [
+        6
+      ]
+    }
   },
   {
     "id": "baptism",
     "title": "耶穌受洗",
     "subtitle": "四福音串珠：約旦河、天開、聖神如鴿、父的聲音",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        3
+      ],
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        3
+      ],
+      "若望福音": [
+        1
+      ]
+    }
   },
   {
     "id": "presentation",
     "title": "耶穌受割損與獻於聖殿",
     "subtitle": "路加福音串珠：第八天起名耶穌、獻於上主、西默盎抱嬰孩、亞納稱謝",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        2
+      ]
+    }
   },
   {
     "id": "pilate-trial",
     "title": "耶穌受審比拉多",
     "subtitle": "四福音串珠：你是猶太人的君王嗎、巴辣巴、洗手、看這個人",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        27
+      ],
+      "馬爾谷福音": [
+        15
+      ],
+      "路加福音": [
+        23
+      ],
+      "若望福音": [
+        18,
+        19
+      ]
+    }
   },
   {
     "id": "crucifixion",
     "title": "耶穌受難十字架",
     "subtitle": "四福音串珠：加爾瓦略、十字架上的話、聖殿帳幔裂開",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        27
+      ],
+      "馬爾谷福音": [
+        15
+      ],
+      "路加福音": [
+        23
+      ],
+      "若望福音": [
+        19
+      ]
+    }
   },
   {
     "id": "peter-mother-in-law",
     "title": "耶穌治癒伯多祿岳母與眾人",
     "subtitle": "葛法翁屋內屋外串珠：岳母起身服事、黃昏眾病患、他親自擔負我們的疾病",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        8
+      ],
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        4
+      ]
+    }
   },
   {
     "id": "bethesda",
     "title": "耶穌治癒貝特匝達癱子",
     "subtitle": "若望獨有串珠：羊門旁五個廊子、三十八年病者、拿起你的床走吧、安息日爭論",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        5
+      ]
+    }
   },
   {
     "id": "kingdom-preaching",
     "title": "耶穌宣講天國與悔改",
     "subtitle": "加里肋亞開端串珠：時期已滿、天國臨近、你們悔改信從福音",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        4
+      ],
+      "馬爾谷福音": [
+        1
+      ]
+    }
   },
   {
     "id": "light-of-world",
     "title": "耶穌是世界之光與帳棚節",
     "subtitle": "若望獨有串珠：帳棚節活水、婦人不被判罪、我是世界的光、真理使自由",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        7,
+        8
+      ]
+    }
   },
   {
     "id": "bread-of-life",
     "title": "耶穌是生命之糧",
     "subtitle": "若望獨有串珠：會堂講道、吃我肉喝我血、門徒退去、伯多祿留下",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        6
+      ]
+    }
   },
   {
     "id": "good-shepherd",
     "title": "耶穌是善牧",
     "subtitle": "若望獨有串珠：羊的門、善牧捨掉性命、僱工與狼、別的羊",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        10
+      ]
+    }
   },
   {
     "id": "sending-seventy",
     "title": "耶穌派遣七十二門徒",
     "subtitle": "路加獨有派遣串珠：七十二人兩兩先行、如羊入狼群、平安臨於這一家",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        10
+      ]
+    }
   },
   {
     "id": "sending-twelve",
     "title": "耶穌派遣十二門徒",
     "subtitle": "授權派遣串珠：十二人兩兩出發、只帶杖與涼鞋、天國臨近了",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        10
+      ],
+      "馬爾谷福音": [
+        6
+      ],
+      "路加福音": [
+        9
+      ]
+    }
   },
   {
     "id": "foot-washing",
     "title": "耶穌為門徒洗腳",
     "subtitle": "若望獨有串珠：晚餐桌旁耶穌束腰巾洗伯多祿腳，立下彼此服事的榜樣",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        13
+      ]
+    }
   },
   {
     "id": "genealogy",
     "title": "耶穌家譜",
     "subtitle": "瑪路串珠：亞巴郎與達味的子孫、十四代三段、五位婦女、追溯到亞當與天主",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        1
+      ],
+      "路加福音": [
+        3
+      ]
+    }
   },
   {
     "id": "bless-children",
     "title": "耶穌祝福兒童",
     "subtitle": "三福音串珠：門徒阻擋、耶穌抱孩童按手祝福，不像小孩子不得進天主國",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        19
+      ],
+      "馬爾谷福音": [
+        10
+      ],
+      "路加福音": [
+        18
+      ]
+    }
   },
   {
     "id": "lords-prayer",
     "title": "耶穌教導祈禱與天主經",
     "subtitle": "兩福音串珠：不要多言、我們的天父、求餅、敲門的比喻",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        6
+      ],
+      "路加福音": [
+        11
+      ]
+    }
   },
   {
     "id": "nazareth-rejected",
     "title": "耶穌族人與納匝肋被拒",
     "subtitle": "路谷串珠：會堂讀依撒意亞、今天應驗、鄉親驚訝轉怒、推向山崖、先知不受歡迎",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        4
+      ],
+      "馬爾谷福音": [
+        6
+      ]
+    }
   },
   {
     "id": "resurrection",
     "title": "耶穌復活",
     "subtitle": "四福音串珠：空墳墓、天使宣告、瑪利亞瑪達肋納認出辣步尼",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        28
+      ],
+      "馬爾谷福音": [
+        16
+      ],
+      "路加福音": [
+        24
+      ],
+      "若望福音": [
+        20
+      ]
+    }
   },
   {
     "id": "pharisee-meal",
     "title": "耶穌與法利塞人筵席",
     "subtitle": "路加串珠：罪婦香液抹腳淚洗、五百與五十的債、筵席座位與請客之道",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        7,
+        14
+      ]
+    }
   },
   {
     "id": "matthew-tax",
     "title": "耶穌與稅吏瑪竇",
     "subtitle": "三福音串珠：跟隨我、稅關起身、與稅吏罪人同席、我要的是憐憫不是祭獻",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        9
+      ],
+      "馬爾谷福音": [
+        2
+      ],
+      "路加福音": [
+        5
+      ]
+    }
   },
   {
     "id": "martha-mary",
     "title": "耶穌與瑪爾大瑪利亞",
     "subtitle": "路加獨有串珠：瑪利亞坐在主腳前、瑪爾大忙碌、只有一件是必要的",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        10
+      ]
+    }
   },
   {
     "id": "nativity",
     "title": "耶穌誕生",
     "subtitle": "路加與瑪竇串珠：白冷馬槽、裹布嬰孩、牧人夜間、天使報喜訊",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        2
+      ],
+      "瑪竇福音": [
+        1
+      ]
+    }
   },
   {
     "id": "anxiety-riches",
     "title": "耶穌論財富與憂慮",
     "subtitle": "兩福音串珠：天上的寶藏、飛鳥百合、糊塗富翁、不要憂慮",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        6
+      ],
+      "路加福音": [
+        12
+      ]
+    }
   },
   {
     "id": "choosing-twelve",
     "title": "耶穌選立十二宗徒",
     "subtitle": "馬爾谷路加串珠：山上徹夜祈禱、選立十二人、伯多祿居首、猶達斯依斯加略列末",
     "status": "review",
-    "book": "馬爾谷福音"
+    "book": "馬爾谷福音",
+    "passage_chapters": {
+      "馬爾谷福音": [
+        3
+      ],
+      "路加福音": [
+        6
+      ]
+    }
   },
   {
     "id": "vine-discourse",
     "title": "耶穌離別贈言與葡萄樹",
     "subtitle": "若望獨有串珠：我是道路真理生命、我是真葡萄樹，你們住在我內",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        14,
+        15
+      ]
+    }
   },
   {
     "id": "thomas-doubt",
     "title": "耶穌顯現給多默",
     "subtitle": "若望福音串珠：門窗關閉、把指頭伸到這裡、我主我天主、沒有看見而相信的真有福",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        20
+      ]
+    }
   },
   {
     "id": "john1-children",
     "title": "若望一書：天主的兒女",
     "subtitle": "公函串珠：父愛我們稱為天主兒女、世人不認識、愛弟兄不在言語",
     "status": "review",
-    "book": "若望一書"
+    "book": "若望一書",
+    "passage_chapters": {
+      "若望一書": [
+        3
+      ]
+    }
   },
   {
     "id": "john-god-is-love",
     "title": "若望一書：天主是愛",
     "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
     "status": "review",
-    "book": "若望一書"
+    "book": "若望一書",
+    "passage_chapters": {
+      "若望一書": [
+        1,
+        4
+      ]
+    }
   },
   {
     "id": "john1-light",
     "title": "若望一書：行在光中",
     "subtitle": "公函串珠：天主是光、認罪得赦、耶穌是代禱者",
     "status": "review",
-    "book": "若望一書"
+    "book": "若望一書",
+    "passage_chapters": {
+      "若望一書": [
+        1,
+        2
+      ]
+    }
   },
   {
     "id": "john1-victory",
     "title": "若望一書：勝過世界",
     "subtitle": "公函串珠：信德得勝世界、水及血作證、永生確據、遠避偶像",
     "status": "review",
-    "book": "若望一書"
+    "book": "若望一書",
+    "passage_chapters": {
+      "若望一書": [
+        5
+      ]
+    }
   },
   {
     "id": "john2-truth",
     "title": "若望二書：真理與愛",
     "subtitle": "公函串珠：蒙選的主母與子女、真理內彼此相愛、防備迷惑人的假教師",
     "status": "review",
-    "book": "若望二書"
+    "book": "若望二書",
+    "passage_chapters": {
+      "若望二書": [
+        1
+      ]
+    }
   },
   {
     "id": "john3-gaius",
     "title": "若望三書：加約的款待",
     "subtitle": "公函串珠：加約款待旅客傳道人、狄約勒斐愛作首領逐人、德默特琉蒙真理作證",
     "status": "review",
-    "book": "若望三書"
+    "book": "若望三書",
+    "passage_chapters": {
+      "若望三書": [
+        1
+      ]
+    }
   },
   {
     "id": "john-question",
     "title": "若翰門徒來問",
     "subtitle": "監獄發問串珠：你是那要來的嗎、瞎子看見瘸子行走、凡不因我跌倒的有福",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        11
+      ],
+      "路加福音": [
+        7
+      ]
+    }
   },
   {
     "id": "john-baptist",
     "title": "若翰洗者宣講",
     "subtitle": "三福音串珠：曠野呼聲、悔改結好果子、我用水洗他用聖神洗",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        3
+      ],
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        3
+      ]
+    }
   },
   {
     "id": "john-beheaded",
     "title": "若翰被斬",
     "subtitle": "瑪谷串珠：黑落德生日宴、撒羅默跳舞、誓言與盤子",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        14
+      ],
+      "馬爾谷福音": [
+        6
+      ]
+    }
   },
   {
     "id": "galatians-gospel",
     "title": "迦拉達書：另一福音",
     "subtitle": "保祿書信串珠：我驚訝你們這麼快離開；沒有別的福音，只有一個",
     "status": "review",
-    "book": "迦拉達書"
+    "book": "迦拉達書",
+    "passage_chapters": {
+      "迦拉達書": [
+        1
+      ]
+    }
   },
   {
     "id": "galatians-sonship",
     "title": "迦拉達書：奴隸與兒子",
     "subtitle": "保祿書信串珠：哈加爾與撒辣的寓意；我們不是婢女的子女，而是自由婦人的子女",
     "status": "review",
-    "book": "迦拉達書"
+    "book": "迦拉達書",
+    "passage_chapters": {
+      "迦拉達書": [
+        4
+      ]
+    }
   },
   {
     "id": "galatians-antioch",
     "title": "迦拉達書：安提約基雅衝突",
     "subtitle": "保祿書信串珠：刻法退避，保祿當面反對他；人成義不在於遵行法律",
     "status": "review",
-    "book": "迦拉達書"
+    "book": "迦拉達書",
+    "passage_chapters": {
+      "迦拉達書": [
+        2
+      ]
+    }
   },
   {
     "id": "galatians-freedom",
     "title": "迦拉達書：自由與聖神果實",
     "subtitle": "保祿書信串珠：基督使我們獲得自由、不要再負奴隸的軛、聖神的果實",
     "status": "review",
-    "book": "迦拉達書"
+    "book": "迦拉達書",
+    "passage_chapters": {
+      "迦拉達書": [
+        5
+      ]
+    }
   },
   {
     "id": "galatians-abraham",
     "title": "迦拉達書：亞巴郎的信德",
     "subtitle": "保祿書信串珠：亞巴郎信了天主，這便算為他的正義；基督贖出我們脫離法律的咒詛",
     "status": "review",
-    "book": "迦拉達書"
+    "book": "迦拉達書",
+    "passage_chapters": {
+      "迦拉達書": [
+        3
+      ]
+    }
   },
   {
     "id": "galatians-burden",
     "title": "迦拉達書：彼此承擔重擔",
     "subtitle": "保祿書信串珠：彼此承擔重擔就滿全基督的法律；種什麼收什麼；身上帶耶穌的印記",
     "status": "review",
-    "book": "迦拉達書"
+    "book": "迦拉達書",
+    "passage_chapters": {
+      "迦拉達書": [
+        6
+      ]
+    }
   },
   {
     "id": "cana",
     "title": "迦納婚宴",
     "subtitle": "若望福音串珠：水變酒、六口石缸、第一個神蹟",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        2
+      ]
+    }
   },
   {
     "id": "colossians-above",
     "title": "哥羅森書：思念天上事",
     "subtitle": "保祿書信串珠：你們該思念天上的事；脫去舊人穿上新人；家庭守則彼此寬恕",
     "status": "review",
-    "book": "哥羅森書"
+    "book": "哥羅森書",
+    "passage_chapters": {
+      "哥羅森書": [
+        3
+      ]
+    }
   },
   {
     "id": "colossians-prayer",
     "title": "哥羅森書：祈禱與書信",
     "subtitle": "保祿書信串珠：恆心祈禱、醒寤感恩；交換書信；提希苛與敖乃息摩",
     "status": "review",
-    "book": "哥羅森書"
+    "book": "哥羅森書",
+    "passage_chapters": {
+      "哥羅森書": [
+        4
+      ]
+    }
   },
   {
     "id": "colossians-christ",
     "title": "哥羅森書：基督居首位",
     "subtitle": "基督頌串珠：不可見天主的肖像、萬有受造、教會的頭、萬有與他和好",
     "status": "review",
-    "book": "哥羅森書"
+    "book": "哥羅森書",
+    "passage_chapters": {
+      "哥羅森書": [
+        1
+      ]
+    }
   },
   {
     "id": "colossians-head",
     "title": "哥羅森書：基督是頭",
     "subtitle": "保祿書信串珠：不要被哲學欺騙；基督是教會身體的頭，藉十字架的血使萬有與天主和好、戰勝掌權者",
     "status": "review",
-    "book": "哥羅森書"
+    "book": "哥羅森書",
+    "passage_chapters": {
+      "哥羅森書": [
+        2
+      ]
+    }
   },
   {
     "id": "corinthians",
     "title": "格林多前後書串珠",
     "subtitle": "保祿寫信、派人送信、教會回應；事件入口加卷章覆蓋表",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        15
+      ],
+      "格林多後書": [
+        8,
+        9
+      ]
+    }
   },
   {
     "id": "corinthians-cross",
     "title": "格林多前書：十字架的愚妄",
     "subtitle": "保祿書信串珠：十字架為猶太人是絆腳石、為外邦人是愚妄，卻是天主的德能與智慧",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        1,
+        2
+      ]
+    }
   },
   {
     "id": "corinthians-body",
     "title": "格林多前書：身體是聖神宮殿",
     "subtitle": "保祿書信串珠：你們的身體是聖神的宮殿，你們不是屬於自己，是用高價買來的",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        6
+      ]
+    }
   },
   {
     "id": "corinthians-gifts",
     "title": "格林多前書：神恩與身體",
     "subtitle": "保祿書信串珠：神恩雖多，聖神卻是一位；你們就是基督的身體，各自是肢體",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        12
+      ]
+    }
   },
   {
     "id": "corinthians-marriage",
     "title": "格林多前書：婚姻與獨身",
     "subtitle": "保祿書信串珠：各人領受不同的恩賜，結婚或獨身都為專心事奉主",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        7
+      ]
+    }
   },
   {
     "id": "corinthians-idolfood",
     "title": "格林多前書：祭肉與良心",
     "subtitle": "保祿書信串珠：知識使人自高自大，愛德才建樹人；不可絆倒軟弱弟兄",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        8
+      ]
+    }
   },
   {
     "id": "corinthians-love",
     "title": "格林多前書：愛的頌歌",
     "subtitle": "保祿書信串珠：愛是含忍的、慈祥的；現今存留的是信、望、愛，最大的是愛",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        13
+      ]
+    }
   },
   {
     "id": "corinthians-prophecy",
     "title": "格林多前書：說異語與先知話",
     "subtitle": "保祿書信串珠：一切都應為造就教會，集會要秩序井然",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        14
+      ]
+    }
   },
   {
     "id": "corinthians-steward",
     "title": "格林多前書：屬神的人與管家",
     "subtitle": "保祿書信串珠：我栽種阿頗羅澆灌，天主使之生長；我們是天主奧秘的管家",
     "status": "review",
-    "book": "格林多前書"
+    "book": "格林多前書",
+    "passage_chapters": {
+      "格林多前書": [
+        3,
+        4
+      ]
+    }
   },
   {
     "id": "corinthians-comfort",
     "title": "格林多後書：安慰的天主",
     "subtitle": "保祿書信串珠：天主安慰我們，是為叫我們能安慰受苦的人",
     "status": "review",
-    "book": "格林多後書"
+    "book": "格林多後書",
+    "passage_chapters": {
+      "格林多後書": [
+        1
+      ]
+    }
   },
   {
     "id": "corinthians-reconcile",
     "title": "格林多後書：和好與分開",
     "subtitle": "保祿書信串珠：天主在基督內使世界與自己和好；不要與不信者同負一軛",
     "status": "review",
-    "book": "格林多後書"
+    "book": "格林多後書",
+    "passage_chapters": {
+      "格林多後書": [
+        5,
+        6
+      ]
+    }
   },
   {
     "id": "corinthians-newcovenant",
     "title": "格林多後書：新約的僕役",
     "subtitle": "保祿書信串珠：字句叫人死，神卻叫人活；帕子除去，反映主的榮光",
     "status": "review",
-    "book": "格林多後書"
+    "book": "格林多後書",
+    "passage_chapters": {
+      "格林多後書": [
+        3
+      ]
+    }
   },
   {
     "id": "prodigal-son",
     "title": "浪子回頭",
     "subtitle": "路加福音串珠：父親奔跑擁抱、死而復生、失而復得",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        15
+      ]
+    }
   },
   {
     "id": "widow-son",
     "title": "納因城寡婦之子",
     "subtitle": "路加獨有：城門口相遇、動了憐憫、青年人坐起",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        7
+      ]
+    }
   },
   {
     "id": "lost-sheep",
     "title": "迷失的羊與失錢",
     "subtitle": "路加瑪竇串珠：百羊失一牧人去找、十錢失一點燈掃地、找到歡喜請鄰人同樂",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        15
+      ],
+      "瑪竇福音": [
+        18
+      ]
+    }
   },
   {
     "id": "thessalonians-day",
     "title": "得撒洛尼前書：主的日子",
     "subtitle": "保祿書信串珠：主的日子如夜間的賊；你們是光明之子，要警醒",
     "status": "review",
-    "book": "得撒洛尼前書"
+    "book": "得撒洛尼前書",
+    "passage_chapters": {
+      "得撒洛尼前書": [
+        5
+      ]
+    }
   },
   {
     "id": "thessalonians-holiness",
     "title": "得撒洛尼前書：成聖與愛",
     "subtitle": "保祿書信串珠：天主的旨意是要你們成聖；弟兄友愛，安靜親手工作",
     "status": "review",
-    "book": "得撒洛尼前書"
+    "book": "得撒洛尼前書",
+    "passage_chapters": {
+      "得撒洛尼前書": [
+        4
+      ]
+    }
   },
   {
     "id": "thessalonians-ministry",
     "title": "得撒洛尼前書：保祿的牧養",
     "subtitle": "保祿書信串珠：如乳母撫育、如父親勸勉；弟茂德帶來信德與愛德的好消息",
     "status": "review",
-    "book": "得撒洛尼前書"
+    "book": "得撒洛尼前書",
+    "passage_chapters": {
+      "得撒洛尼前書": [
+        2,
+        3
+      ]
+    }
   },
   {
     "id": "thessalonians-example",
     "title": "得撒洛尼前書：信德的榜樣",
     "subtitle": "保祿書信串珠：你們成了馬其頓與阿哈雅信友的榜樣；離棄偶像，事奉永生的天主",
     "status": "review",
-    "book": "得撒洛尼前書"
+    "book": "得撒洛尼前書",
+    "passage_chapters": {
+      "得撒洛尼前書": [
+        1
+      ]
+    }
   },
   {
     "id": "thessalonians2-lawless",
     "title": "得撒洛尼後書：不法者",
     "subtitle": "保祿書信串珠：先有背道，不法者顯露自稱為神；主口中的氣息要消滅他",
     "status": "review",
-    "book": "得撒洛尼後書"
+    "book": "得撒洛尼後書",
+    "passage_chapters": {
+      "得撒洛尼後書": [
+        2
+      ]
+    }
   },
   {
     "id": "thessalonians2-work",
     "title": "得撒洛尼後書：不要閒懶",
     "subtitle": "保祿書信串珠：日夜勞苦親手工作作榜樣；誰若不願工作，就不應當吃飯",
     "status": "review",
-    "book": "得撒洛尼後書"
+    "book": "得撒洛尼後書",
+    "passage_chapters": {
+      "得撒洛尼後書": [
+        3
+      ]
+    }
   },
   {
     "id": "thessalonians2-glory",
     "title": "得撒洛尼後書：患難與榮耀",
     "subtitle": "保祿書信串珠：在迫害患難中忍耐信德；主耶穌同大能天使顯現，聖徒得榮耀",
     "status": "review",
-    "book": "得撒洛尼後書"
+    "book": "得撒洛尼後書",
+    "passage_chapters": {
+      "得撒洛尼後書": [
+        1
+      ]
+    }
   },
   {
     "id": "bleeding-woman",
     "title": "患血漏婦人與雅依洛女兒",
     "subtitle": "三福音串珠：摸衣邊得痊癒、不要怕只要信、女孩起來",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        9
+      ],
+      "馬爾谷福音": [
+        5
+      ],
+      "路加福音": [
+        8
+      ]
+    }
   },
   {
     "id": "paul-conversion",
     "title": "掃祿皈依",
     "subtitle": "宗徒大事錄串珠：大馬士革強光、跌倒失明、阿納尼雅按手",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        9
+      ]
+    }
   },
   {
     "id": "greatest-commandment",
     "title": "最大的誡命",
     "subtitle": "兩福音串珠：全心愛天主、愛人如己、律法先知繫於此",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        22
+      ],
+      "馬爾谷福音": [
+        12
+      ]
+    }
   },
   {
     "id": "last-supper",
     "title": "最後晚餐",
     "subtitle": "四福音串珠：逾越節晚餐、擘餅遞杯、洗腳與新命令",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        26
+      ],
+      "馬爾谷福音": [
+        14
+      ],
+      "路加福音": [
+        22
+      ],
+      "若望福音": [
+        13
+      ]
+    }
   },
   {
     "id": "caesar-coin",
     "title": "凱撒的歸凱撒",
     "subtitle": "三福音串珠：納稅給凱撒、德納銀幣、肖像與名號、凱撒的歸凱撒天主的歸天主",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        22
+      ],
+      "馬爾谷福音": [
+        12
+      ],
+      "路加福音": [
+        20
+      ]
+    }
   },
   {
     "id": "good-samaritan",
     "title": "善良的撒瑪黎雅人",
     "subtitle": "路加福音串珠：誰是我的近人、動了憐憫的心、你去照樣做罷",
     "status": "review",
-    "book": "路加福音"
+    "book": "路加福音",
+    "passage_chapters": {
+      "路加福音": [
+        10
+      ]
+    }
   },
   {
     "id": "rich-young-man",
     "title": "富貴少年",
     "subtitle": "三福音串珠：我該做什麼善事、變賣一切、憂悶離去、駱駝穿針眼",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        19
+      ],
+      "馬爾谷福音": [
+        10
+      ],
+      "路加福音": [
+        18
+      ]
+    }
   },
   {
     "id": "philippians-live",
     "title": "斐理伯書：為基督而活",
     "subtitle": "監獄書信串珠：保祿帶鎖鏈反而使福音進展；我活著原是為基督，死了纔有益處",
     "status": "review",
-    "book": "斐理伯書"
+    "book": "斐理伯書",
+    "passage_chapters": {
+      "斐理伯書": [
+        1
+      ]
+    }
   },
   {
     "id": "philippians-press",
     "title": "斐理伯書：追求基督",
     "subtitle": "監獄書信串珠：忘記背後，努力向前，向著目標奔跑，為爭取天主在基督內召我向上爭奪的獎品",
     "status": "review",
-    "book": "斐理伯書"
+    "book": "斐理伯書",
+    "passage_chapters": {
+      "斐理伯書": [
+        3
+      ]
+    }
   },
   {
     "id": "philippians-joy",
     "title": "斐理伯書：喜樂與基督頌",
     "subtitle": "監獄書信串珠：基督空虛自己、十字架、萬膝跪拜、主內常喜樂",
     "status": "review",
-    "book": "斐理伯書"
+    "book": "斐理伯書",
+    "passage_chapters": {
+      "斐理伯書": [
+        2,
+        4
+      ]
+    }
   },
   {
     "id": "ethiopian-eunuch",
     "title": "斐理伯與厄提約丕雅太監",
     "subtitle": "宗徒大事錄串珠：曠野路上馬車、依撒意亞先知書、水邊受洗歡喜上路",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        8
+      ]
+    }
   },
   {
     "id": "stephen",
     "title": "斯德望殉道",
     "subtitle": "宗徒大事錄串珠：充滿聖神、看見天開、寬恕仇人、第一位殉道者",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        6,
+        7
+      ]
+    }
   },
   {
     "id": "jude-faith",
     "title": "猶達書：為信仰奮鬥",
     "subtitle": "公函串珠：一次傳授的信仰、潛入的假教師、米額爾爭梅瑟遺體、保存自己在天主的愛內",
     "status": "review",
-    "book": "猶達書"
+    "book": "猶達書",
+    "passage_chapters": {
+      "猶達書": [
+        1
+      ]
+    }
   },
   {
     "id": "judas-peter-denial",
     "title": "猶達斯出賣與伯多祿否認",
     "subtitle": "福音串珠：親吻記號、三十銀錢、火堆旁三次否認、雞鳴痛哭",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        26
+      ],
+      "路加福音": [
+        22
+      ],
+      "若望福音": [
+        18
+      ]
+    }
   },
   {
     "id": "sermon-on-mount",
     "title": "登山寶訓",
     "subtitle": "瑪竇福音串珠：真福八端、主禱文、金科玉律；路加平地講道對照",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        5,
+        6,
+        7
+      ],
+      "路加福音": [
+        6
+      ]
+    }
   },
   {
     "id": "philemon-onesimus",
     "title": "費肋孟書：奴隸成弟兄",
     "subtitle": "保祿書信串珠：敖乃息摩逃奴歸來、保祿代求、不再是奴隸而是弟兄",
     "status": "review",
-    "book": "費肋孟書"
+    "book": "費肋孟書",
+    "passage_chapters": {
+      "費肋孟書": [
+        1
+      ]
+    }
   },
   {
     "id": "james-tongue",
     "title": "雅各伯書：舌頭與謙遜",
     "subtitle": "公函串珠：舌頭如船舵小火、智慧溫良、親近天主、謙遜得高舉",
     "status": "review",
-    "book": "雅各伯書"
+    "book": "雅各伯書",
+    "passage_chapters": {
+      "雅各伯書": [
+        3,
+        4
+      ]
+    }
   },
   {
     "id": "james-patience",
     "title": "雅各伯書：忍耐與祈禱",
     "subtitle": "公函串珠：農夫等雨、厄里亞祈禱、義人祈禱大有功效",
     "status": "review",
-    "book": "雅各伯書"
+    "book": "雅各伯書",
+    "passage_chapters": {
+      "雅各伯書": [
+        5
+      ]
+    }
   },
   {
     "id": "james-faith-works",
     "title": "雅各伯書：信德與行為",
     "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
     "status": "review",
-    "book": "雅各伯書"
+    "book": "雅各伯書",
+    "passage_chapters": {
+      "雅各伯書": [
+        2,
+        3
+      ]
+    }
   },
   {
     "id": "james-trials",
     "title": "雅各伯書：試煉與智慧",
     "subtitle": "公函串珠：試煉生忍耐、求智慧、鏡子聽道行道、照顧孤兒寡婦",
     "status": "review",
-    "book": "雅各伯書"
+    "book": "雅各伯書",
+    "passage_chapters": {
+      "雅各伯書": [
+        1
+      ]
+    }
   },
   {
     "id": "word-incarnate",
     "title": "聖言成了血肉",
     "subtitle": "若望獨有串珠：太初有聖言、光照黑暗、聖言成了血肉寄居我們中間",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        1
+      ]
+    }
   },
   {
     "id": "pentecost",
     "title": "聖神降臨",
     "subtitle": "宗徒大事錄串珠：強風、火舌、各國語言、教會誕生",
     "status": "review",
-    "book": "宗徒大事錄"
+    "book": "宗徒大事錄",
+    "passage_chapters": {
+      "宗徒大事錄": [
+        2
+      ]
+    }
   },
   {
     "id": "spirit-of-truth",
     "title": "聖神真理之神",
     "subtitle": "若望獨有串珠：離別贈言、護慰者來臨、真理之神引導進入一切真理、我已戰勝世界",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        16
+      ]
+    }
   },
   {
     "id": "gerasene",
     "title": "葛達辣附魔人",
     "subtitle": "三福音串珠：墳墓區、軍旅、豬群入海、回去傳述",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        8
+      ],
+      "馬爾谷福音": [
+        5
+      ],
+      "路加福音": [
+        8
+      ]
+    }
   },
   {
     "id": "vineyard-workers",
     "title": "葡萄園工人比喻",
     "subtitle": "瑪竇福音串珠：清晨雇工、一德納、最後的將成為最先的、園主的慷慨",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        20
+      ]
+    }
   },
   {
     "id": "triumphal-entry",
     "title": "榮進耶路撒冷",
     "subtitle": "四福音串珠：騎驢駒入城、棕櫚枝、賀三納、達味之子",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        21
+      ],
+      "馬爾谷福音": [
+        11
+      ],
+      "路加福音": [
+        19
+      ],
+      "若望福音": [
+        12
+      ]
+    }
   },
   {
     "id": "woes-pharisees",
     "title": "禍哉法利塞人",
     "subtitle": "兩福音串珠：寬經匣長繸、七禍、粉飾的墳墓、耶路撒冷哀歌",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        23
+      ],
+      "路加福音": [
+        11
+      ]
+    }
   },
   {
     "id": "samaritan-woman",
     "title": "撒瑪黎雅婦人",
     "subtitle": "若望串珠：正午井邊、活水、五個丈夫、朝拜父",
     "status": "review",
-    "book": "若望福音"
+    "book": "若望福音",
+    "passage_chapters": {
+      "若望福音": [
+        4
+      ]
+    }
   },
   {
     "id": "sower-parable",
     "title": "撒種比喻",
     "subtitle": "三福音串珠：路邊、石地、荊棘、好土四種心田",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        13
+      ],
+      "馬爾谷福音": [
+        4
+      ],
+      "路加福音": [
+        8
+      ]
+    }
   },
   {
     "id": "weeds-net",
     "title": "撒網與莠子比喻",
     "subtitle": "瑪竇獨有串珠：麥田莠子等收割、漁網拖上岸分好壞、末日天使分辨",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        13
+      ]
+    }
   },
   {
     "id": "cleansing-temple",
     "title": "潔淨聖殿",
     "subtitle": "四福音串珠：推翻兌換商桌子、我的殿是祈禱之所、拆毀這殿三天重建",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        21
+      ],
+      "馬爾谷福音": [
+        11
+      ],
+      "路加福音": [
+        19
+      ],
+      "若望福音": [
+        2
+      ]
+    }
   },
   {
     "id": "widows-mite",
     "title": "窮寡婦的兩個小錢",
     "subtitle": "兩福音串珠：奉獻箱前、兩個小錢、把所有生活費都投上",
     "status": "review",
-    "book": "馬爾谷福音"
+    "book": "馬爾谷福音",
+    "passage_chapters": {
+      "馬爾谷福音": [
+        12
+      ],
+      "路加福音": [
+        21
+      ]
+    }
   },
   {
     "id": "magi-flight",
     "title": "賢士來朝與逃往埃及",
     "subtitle": "瑪竇福音串珠：東方賢士、星、黃金乳香沒藥、夜間逃往埃及",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        2
+      ]
+    }
   },
   {
     "id": "revelation-seals",
     "title": "默示錄：七印",
     "subtitle": "默示錄串珠：羔羊揭印、四騎士、祭壇下殉道者、天空捲起",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        6
+      ]
+    }
   },
   {
     "id": "revelation-bowls",
     "title": "默示錄：七盂",
     "subtitle": "默示錄串珠：七天使七盂、玻璃海梅瑟歌、厄弗辣大河乾涸、哈爾瑪革冬",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        15,
+        16
+      ]
+    }
   },
   {
     "id": "revelation-churches",
     "title": "默示錄：七教會書信",
     "subtitle": "默示錄串珠：拔特摩島、七金燈台、寫給七教會",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        1,
+        2,
+        3
+      ]
+    }
   },
   {
     "id": "revelation-trumpets",
     "title": "默示錄：七號筒",
     "subtitle": "默示錄串珠：七天使號筒、香爐祈禱、冰雹火血、苦艾星、無底坑蝗蟲",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        8,
+        9
+      ]
+    }
   },
   {
     "id": "revelation-sealed",
     "title": "默示錄：十四萬四千",
     "subtitle": "默示錄串珠：天使止風、額上受印、白衣群眾、羔羊牧養",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        7
+      ]
+    }
   },
   {
     "id": "revelation-judgment",
     "title": "默示錄：千年與審判",
     "subtitle": "默示錄串珠：撒殫被綑千年、殉道者復活作王、白色大寶座、生命冊審判",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        20
+      ]
+    }
   },
   {
     "id": "revelation-dragon",
     "title": "默示錄：女人與龍",
     "subtitle": "默示錄串珠：披太陽的女人、紅龍、米額爾戰龍、逃往曠野",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        12
+      ]
+    }
   },
   {
     "id": "revelation-book",
     "title": "默示錄：小書卷",
     "subtitle": "默示錄串珠：大能天使降下、一腳踏海一腳踏地、吃小書卷口甜腹苦、再說預言",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        10
+      ]
+    }
   },
   {
     "id": "revelation-babylon",
     "title": "默示錄：巴比倫大城",
     "subtitle": "默示錄串珠：大淫婦騎獸、巴比倫傾倒、商人船主哀哭、天使投磨石",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        17,
+        18
+      ]
+    }
   },
   {
     "id": "revelation-witnesses",
     "title": "默示錄：兩個證人",
     "subtitle": "默示錄串珠：量聖殿、兩個證人穿苦衣、橄欖樹與燈台、被殺復活升天、第七號筒",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        11
+      ]
+    }
   },
   {
     "id": "revelation-beasts",
     "title": "默示錄：兩隻野獸",
     "subtitle": "默示錄串珠：海中上來的獸、地中上來的獸、獸像、獸名數字六百六十六",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        13
+      ]
+    }
   },
   {
     "id": "revelation-wedding",
     "title": "默示錄：羔羊婚宴",
     "subtitle": "默示錄串珠：阿肋路亞、羔羊婚宴、新婦白衣、白馬騎士萬王之王",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        19
+      ]
+    }
   },
   {
     "id": "revelation-harvest",
     "title": "默示錄：羔羊與收割",
     "subtitle": "默示錄串珠：錫安山羔羊、十四萬四千新歌、三天使宣告、收割與榨葡萄",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        14
+      ]
+    }
   },
   {
     "id": "revelation-lamb",
     "title": "默示錄：羔羊與寶座",
     "subtitle": "默示錄串珠：天上寶座、被宰殺的羔羊、二十四長老俯伏",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        4,
+        5
+      ]
+    }
   },
   {
     "id": "revelation-new-creation",
     "title": "默示錄：新天新地",
     "subtitle": "默示錄串珠：新耶路撒冷降下、生命河、生命樹、光明無夜",
     "status": "review",
-    "book": "默示錄"
+    "book": "默示錄",
+    "passage_chapters": {
+      "默示錄": [
+        21,
+        22
+      ]
+    }
   },
   {
     "id": "temptation",
     "title": "曠野試探",
     "subtitle": "三福音串珠：石頭變餅、聖殿頂、萬國榮華",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        4
+      ],
+      "馬爾谷福音": [
+        1
+      ],
+      "路加福音": [
+        4
+      ]
+    }
   },
   {
     "id": "romans-struggle",
     "title": "羅馬書：內心交戰",
     "subtitle": "保祿書信串珠：我所願意的善我不去行，所不願意的惡我倒去做；誰能救我",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        7
+      ]
+    }
   },
   {
     "id": "romans-wrath",
     "title": "羅馬書：天主的義怒與罪",
     "subtitle": "保祿書信串珠：人壓抑真理、拜偶像，天主任憑，審判不偏袒人",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        1,
+        2
+      ]
+    }
   },
   {
     "id": "romans-israel",
     "title": "羅馬書：以色列與揀選",
     "subtitle": "保祿書信串珠：天主沒有廢棄他的百姓，野橄欖枝嫁接進來，以色列全體終將得救",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        9,
+        10,
+        11
+      ]
+    }
   },
   {
     "id": "romans-faith",
     "title": "羅馬書：因信成義",
     "subtitle": "保祿書信串珠：福音是天主的德能、因信成義、聖神內的新生活",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        1,
+        3,
+        8
+      ]
+    }
   },
   {
     "id": "romans-abraham",
     "title": "羅馬書：亞巴郎的信德",
     "subtitle": "保祿書信串珠：亞巴郎信了天主，算為他的正義；應許靠信德不靠法律",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        4
+      ]
+    }
   },
   {
     "id": "romans-adam",
     "title": "羅馬書：亞當與基督",
     "subtitle": "保祿書信串珠：一人犯罪眾人死，一人服從眾人成義，恩寵更豐盛",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        5
+      ]
+    }
   },
   {
     "id": "romans-plans",
     "title": "羅馬書：保祿的計劃",
     "subtitle": "保祿書信串珠：基督彼此接納，保祿計劃經羅馬往西班牙，先送募捐到耶路撒冷",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        15
+      ]
+    }
   },
   {
     "id": "romans-baptism",
     "title": "羅馬書：洗禮與新生命",
     "subtitle": "保祿書信串珠：受洗歸於基督的死，與他同葬同復活，不再作罪的奴隸",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        6
+      ]
+    }
   },
   {
     "id": "romans-living-sacrifice",
     "title": "羅馬書：活祭與更新",
     "subtitle": "保祿書信串珠：獻上身體作活的聖潔祭品，心意更新，一身多肢彼此相屬",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        12
+      ]
+    }
   },
   {
     "id": "romans-greetings",
     "title": "羅馬書：問安與斐貝",
     "subtitle": "保祿書信串珠：推薦女執事斐貝，逐一問安眾聖徒，天主快要踏碎撒殫在你們腳下",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        16
+      ]
+    }
   },
   {
     "id": "romans-weak-strong",
     "title": "羅馬書：軟弱與堅強",
     "subtitle": "保祿書信串珠：接納信德軟弱的人，不為飲食絆倒弟兄，天主的國在於正義平安喜樂",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        14
+      ]
+    }
   },
   {
     "id": "romans-love-law",
     "title": "羅馬書：愛成全法律",
     "subtitle": "保祿書信串珠：愛鄰人就滿全了法律，穿上主耶穌基督，醒悟時辰已到",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        13
+      ]
+    }
   },
   {
     "id": "romans-spirit",
     "title": "羅馬書：聖神與嘆息",
     "subtitle": "保祿書信串珠：受造界一同嘆息，聖神親自代禱，愛永不隔絕",
     "status": "review",
-    "book": "羅馬書"
+    "book": "羅馬書",
+    "passage_chapters": {
+      "羅馬書": [
+        8
+      ]
+    }
   },
   {
     "id": "treasure-pearl",
     "title": "寶貝與珍珠比喻",
     "subtitle": "瑪竇獨有串珠：田裡藏寶歡喜賣一切買田、商人尋寶珠賣一切買下",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        13
+      ]
+    }
   },
   {
     "id": "transfiguration",
     "title": "顯聖容",
     "subtitle": "三福音串珠：高山強光、梅瑟厄里亞、這是我的愛子你們要聽從他",
     "status": "review",
-    "book": "瑪竇福音"
+    "book": "瑪竇福音",
+    "passage_chapters": {
+      "瑪竇福音": [
+        17
+      ],
+      "馬爾谷福音": [
+        9
+      ],
+      "路加福音": [
+        9
+      ]
+    }
   }
 ]

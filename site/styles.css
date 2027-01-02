@@ -126,10 +126,72 @@ h3 {
 }
 
 .book-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
   margin: 0 0 0.75rem;
   padding-bottom: 0.4rem;
   border-bottom: 2px solid var(--gold, #c9973f);
   font-size: 1.15rem;
+}
+
+.book-heading-coverage {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.35rem 0.6rem;
+  margin-left: auto;
+}
+
+.coverage-count {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* 卷章覆蓋格子：綠=已錨定、橘=待補 */
+.coverage-cells {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 699px) {
+  .book-heading-coverage {
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+
+  .coverage-cells {
+    justify-content: flex-start;
+  }
+}
+
+.coverage-cell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 4px;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #243024;
+}
+
+.coverage-cell.is-anchored {
+  background: #8fce9b;
+}
+
+.coverage-cell.is-pending {
+  background: #f2b879;
 }
 
 .topic-card,
