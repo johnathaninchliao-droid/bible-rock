@@ -1,0 +1,50 @@
+{
+  "id": "revelation-book",
+  "title": "默示錄：小書卷",
+  "subtitle": "默示錄串珠：大能天使降下、一腳踏海一腳踏地、吃小書卷口甜腹苦、再說預言",
+  "status": "review",
+  "scene": "agents/pudding/revbook-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revbook-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 10",
+      "note": "大能天使披雲降下，頭上有虹，一腳踏海一腳踏地，手拿展開的小書卷；若望吃下口甜如蜜、腹中發苦，受命再說預言",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_10_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "厄則克耳 3 吃書卷",
+      "type": "經文",
+      "note": "則3 先知吃下書卷，口中甘甜如蜜；默10 若望吃小書卷口甜腹苦，意象相串。"
+    },
+    {
+      "title": "達尼爾 12 封閉書卷",
+      "type": "經文",
+      "note": "達12 封閉這書直到末期；默10 七雷的話要封起來不可寫下，相串。"
+    },
+    {
+      "title": "耶肋米亞 15 吃下天主的話",
+      "type": "經文",
+      "note": "耶15:16 我一得到你的話就吞下去；默10 吃書卷領受使命，相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "大能天使"
+  ],
+  "places": [
+    "海與陸地之間"
+  ],
+  "themes": [
+    "小書卷",
+    "預言",
+    "使命",
+    "甘甜與苦"
+  ]
+}

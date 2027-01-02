@@ -1,0 +1,53 @@
+{
+  "id": "revelation-witnesses",
+  "title": "默示錄：兩個證人",
+  "subtitle": "默示錄串珠：量聖殿、兩個證人穿苦衣、橄欖樹與燈台、被殺復活升天、第七號筒",
+  "status": "review",
+  "scene": "agents/pudding/revwit-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revwit-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 11",
+      "note": "若望量天主聖殿，兩個證人穿苦衣作證一千二百六十天，被獸殺害後復活升天；第七號筒天上宣告世上王國成了主的王國",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_11_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "匝加利亞 4 兩棵橄欖樹",
+      "type": "經文",
+      "note": "匝4 金燈台旁兩棵橄欖樹是兩位受傅者；默11:4 兩個證人就是兩棵橄欖樹、兩座燈台。"
+    },
+    {
+      "title": "列王紀上 17-18 厄里亞閉塞天空",
+      "type": "經文",
+      "note": "厄里亞祈禱天不下雨；默11:6 證人有權閉塞天空不下雨，相串。"
+    },
+    {
+      "title": "出谷紀 7 梅瑟變水為血",
+      "type": "經文",
+      "note": "梅瑟擊打尼羅河水變血；默11:6 證人有權使水變血、降災禍，相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "兩個證人",
+    "二十四長老"
+  ],
+  "places": [
+    "耶路撒冷",
+    "天主聖殿"
+  ],
+  "themes": [
+    "證人",
+    "橄欖樹",
+    "燈台",
+    "復活升天",
+    "王國"
+  ]
+}

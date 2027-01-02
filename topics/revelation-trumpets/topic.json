@@ -1,0 +1,57 @@
+{
+  "id": "revelation-trumpets",
+  "title": "默示錄：七號筒",
+  "subtitle": "默示錄串珠：七天使號筒、香爐祈禱、冰雹火血、苦艾星、無底坑蝗蟲",
+  "status": "review",
+  "scene": "agents/pudding/revtrump-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revtrump-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 8",
+      "note": "第七印揭開天上寂靜，七天使領受號筒，香煙同聖徒祈禱上升；前四號筒大地海洋江河星辰三分之一受災",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_8_.html"
+    },
+    {
+      "ref": "默示錄 9",
+      "note": "第五號筒無底坑蝗蟲折磨人五個月，第六號筒幼發拉底河四天使放出，馬軍殺人三分之一，人仍不悔改",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_9_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 10 蝗災",
+      "type": "經文",
+      "note": "出10 蝗蟲遮蓋埃及全地；默9 蝗蟲從無底坑煙中出來，災禍意象相串。"
+    },
+    {
+      "title": "出谷紀 9 冰雹災",
+      "type": "經文",
+      "note": "出9 冰雹與火降在埃及；默8:7 冰雹和火混著血投到地上，意象相串。"
+    },
+    {
+      "title": "岳厄爾 2 號筒與蝗蟲如軍隊",
+      "type": "經文",
+      "note": "岳2 吹號筒、蝗蟲如軍隊列陣；默8-9 號筒與蝗蟲馬軍相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "七位天使",
+    "獻香的天使"
+  ],
+  "places": [
+    "天上祭壇",
+    "無底坑"
+  ],
+  "themes": [
+    "號筒",
+    "祈禱",
+    "災禍",
+    "悔改"
+  ]
+}
