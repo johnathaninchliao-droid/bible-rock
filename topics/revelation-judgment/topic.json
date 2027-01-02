@@ -1,0 +1,54 @@
+{
+  "id": "revelation-judgment",
+  "title": "默示錄：千年與審判",
+  "subtitle": "默示錄串珠：撒殫被綑千年、殉道者復活作王、白色大寶座、生命冊審判",
+  "status": "review",
+  "scene": "agents/pudding/revjudge-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revjudge-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 20",
+      "note": "天使拿無底深淵鑰匙與大鎖鏈，捉住龍即古蛇撒殫綑綁一千年；殉道者復活與基督作王；撒殫釋放後被投入火湖；白色大寶座前亡者按書卷所載受審，生命冊決定結局",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_20_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "達尼爾 7 寶座與書卷",
+      "type": "經文",
+      "note": "達7:9-10 寶座安置、審判者坐下、案卷展開；默20:11-12 白色大寶座與書卷展開，相串。"
+    },
+    {
+      "title": "創世紀 3 古蛇",
+      "type": "經文",
+      "note": "創3 蛇誘惑原祖；默20:2 明說龍就是古蛇、魔鬼撒殫，相串。"
+    },
+    {
+      "title": "若望 5 復活審判",
+      "type": "經文",
+      "note": "若5:28-29 墳墓中的人聽見聲音出來，行善者復活入生命、作惡者復活受審判；默20 兩次復活與審判，相串。"
+    }
+  ],
+  "people": [
+    "天使",
+    "撒殫",
+    "殉道者",
+    "亡者"
+  ],
+  "places": [
+    "無底深淵",
+    "白色大寶座前"
+  ],
+  "themes": [
+    "千年",
+    "綑綁",
+    "復活",
+    "審判",
+    "生命冊"
+  ]
+}
