@@ -1,0 +1,53 @@
+{
+  "id": "revelation-wedding",
+  "title": "默示錄：羔羊婚宴",
+  "subtitle": "默示錄串珠：阿肋路亞、羔羊婚宴、新婦白衣、白馬騎士萬王之王",
+  "status": "review",
+  "scene": "agents/pudding/revwed-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revwed-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 19",
+      "note": "天上阿肋路亞，羔羊婚期到了、新婦穿潔白細麻衣；天開了，白馬騎士名叫「天主的聖言」，率天軍審判作戰，野獸與假先知被投入火湖",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_19_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 62 新婦喜樂",
+      "type": "經文",
+      "note": "依62:5 新郎怎樣喜愛新娘，天主也怎樣喜愛錫安；默19:7 羔羊婚期到了、新婦已準備妥當，相串。"
+    },
+    {
+      "title": "詠 45 王后金飾",
+      "type": "經文",
+      "note": "詠45 王后站在君王右邊、身穿金飾衣裳；默19:8 新婦穿潔白發亮的細麻衣，相串。"
+    },
+    {
+      "title": "瑪竇 22 婚宴比喻",
+      "type": "推論",
+      "note": "瑪22:1-14 君王為兒子辦婚宴、賓客須穿禮服；默19 羔羊婚宴被請者有福，屬推論對照。"
+    }
+  ],
+  "people": [
+    "羔羊",
+    "新婦",
+    "白馬騎士",
+    "天上軍隊"
+  ],
+  "places": [
+    "天上"
+  ],
+  "themes": [
+    "婚宴",
+    "阿肋路亞",
+    "白衣",
+    "聖言",
+    "萬王之王"
+  ]
+}

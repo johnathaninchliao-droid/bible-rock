@@ -1,0 +1,59 @@
+{
+  "id": "revelation-bowls",
+  "title": "默示錄：七盂",
+  "subtitle": "默示錄串珠：七天使七盂、玻璃海梅瑟歌、厄弗辣大河乾涸、哈爾瑪革冬",
+  "status": "review",
+  "scene": "agents/pudding/revbowls-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revbowls-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 15",
+      "note": "七位天使掌管最後七災，得勝者站在攙火的玻璃海上，唱梅瑟的歌與羔羊的歌；聖殿充滿煙，七天使領受七隻盛滿天主忿怒的金盂",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_15_.html"
+    },
+    {
+      "ref": "默示錄 16",
+      "note": "七盂依次傾倒：毒瘡、海與江河變血、日頭烤人、黑暗、厄弗辣大河乾涸、眾王聚集哈爾瑪革冬，末了地震、冰雹與「成了」",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_16_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "出谷紀 15 梅瑟的歌",
+      "type": "經文",
+      "note": "出15:1-18 梅瑟與以色列子民過紅海後歌唱上主；默15:3 得勝者唱「梅瑟的歌」與羔羊的歌，兩歌相串。"
+    },
+    {
+      "title": "依撒意亞 51 忿怒之杯",
+      "type": "經文",
+      "note": "依51:17,22 耶路撒冷喝了上主忿怒之杯，杯將轉到壓迫者手中；默16 七盂盛滿天主忿怒傾倒大地，相串。"
+    },
+    {
+      "title": "則 38 哥格聚集",
+      "type": "推論",
+      "note": "則38 哥格率眾邦聚集攻打以色列；默16:16 眾王聚集哈爾瑪革冬，屬推論對照。"
+    }
+  ],
+  "people": [
+    "七位天使",
+    "得勝者",
+    "眾王"
+  ],
+  "places": [
+    "玻璃海",
+    "厄弗辣大河",
+    "哈爾瑪革冬"
+  ],
+  "themes": [
+    "七盂",
+    "忿怒",
+    "梅瑟的歌",
+    "審判",
+    "聚集"
+  ]
+}

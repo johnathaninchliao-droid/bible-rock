@@ -1,0 +1,59 @@
+{
+  "id": "revelation-babylon",
+  "title": "默示錄：巴比倫大城",
+  "subtitle": "默示錄串珠：大淫婦騎獸、巴比倫傾倒、商人船主哀哭、天使投磨石",
+  "status": "review",
+  "scene": "agents/pudding/revbaby-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/revbaby-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "默示錄 17",
+      "note": "大淫婦騎在朱紅色野獸上，額上有「大巴比倫」之名，喝醉聖徒的血；天使解釋野獸與十角，羔羊必戰勝他們",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_17_.html"
+    },
+    {
+      "ref": "默示錄 18",
+      "note": "天使宣告巴比倫傾倒，天上呼喚「我的百姓，你們離開她」；君王、商人、船主遠遠哀哭，大能天使舉磨石投入海中",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_18_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "耶肋米亞 51 巴比倫傾倒",
+      "type": "經文",
+      "note": "耶51 巴比倫必沉沒不再起來，書卷綁石投入厄弗辣大河；默18:21 天使投磨石入海、巴比倫如此被拋下，相串。"
+    },
+    {
+      "title": "依撒意亞 13 巴比倫審判",
+      "type": "經文",
+      "note": "依13:19-22 巴比倫如索多瑪傾覆、永無人居；默18:2 巴比倫成了魔鬼巢穴與污穢之鳥的巢，相串。"
+    },
+    {
+      "title": "則 27 提洛商人哀歌",
+      "type": "推論",
+      "note": "則27 提洛貿易富足沉沒、商人哀哭；默18 商人船主為巴比倫哀哭，屬推論對照。"
+    }
+  ],
+  "people": [
+    "大淫婦",
+    "羔羊",
+    "商人",
+    "船主"
+  ],
+  "places": [
+    "巴比倫",
+    "曠野"
+  ],
+  "themes": [
+    "傾倒",
+    "奢華",
+    "哀哭",
+    "磨石",
+    "離開她"
+  ]
+}
