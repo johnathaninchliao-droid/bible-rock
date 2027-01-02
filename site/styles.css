@@ -203,6 +203,7 @@ h3 {
 .topic-content {
   display: grid;
   gap: 1rem;
+  align-items: stretch;
 }
 
 .topic-section {
@@ -222,20 +223,65 @@ h3 {
   margin-top: 0.45rem;
 }
 
-.tag-list {
+/* 人物／地點／主題三區標籤：同一套尺寸與對齊，不受一般清單規則影響 */
+.topic-section--tags {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  padding: 0;
+  flex-direction: column;
+  height: 100%;
 }
 
-.tag-list li {
+.topic-section--tags .eyebrow {
+  margin: 0 0 0.25rem;
+  line-height: 1.4;
+}
+
+.topic-section--tags h2 {
+  margin: 0 0 0.75rem;
+  line-height: 1.25;
+}
+
+.topic-section .tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
   margin: 0;
-  padding: 0.35rem 0.55rem;
+  padding: 0;
+  list-style: none;
+}
+
+.topic-section .tag-list li,
+.topic-section .tag-list li + li {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+.tag-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 36px;
+  min-height: 36px;
+  padding: 0 14px;
   border-radius: 999px;
   background: #edf2f7;
   color: var(--navy);
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+
+.tag-link:hover {
+  background: #c9973f;
+  color: #171208;
+  transform: translateY(-1px);
 }
 
 .passage-grid,
