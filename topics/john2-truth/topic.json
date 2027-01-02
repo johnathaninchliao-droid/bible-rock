@@ -1,0 +1,50 @@
+{
+  "id": "john2-truth",
+  "title": "若望二書：真理與愛",
+  "subtitle": "公函串珠：蒙選的主母與子女、真理內彼此相愛、防備迷惑人的假教師",
+  "status": "review",
+  "scene": "agents/pudding/john2truth-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/john2truth-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望二書 1",
+      "note": "長老致書蒙選的主母和她的子女；真理永遠同在；在真理內生活、彼此相愛；不承認耶穌基督肉身降世的是迷惑人的，不要接他到家中",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 13 彼此相愛",
+      "type": "經文",
+      "note": "若二5 從起初就有的彼此相愛命令，與若13:34 新命令彼此相愛相串。"
+    },
+    {
+      "title": "若望一書 4 試驗神類",
+      "type": "經文",
+      "note": "若二7 不承認耶穌基督肉身降世，與若一4:2-3 認耶穌基督取了肉身而來相串。"
+    },
+    {
+      "title": "若望福音 14 真理",
+      "type": "經文",
+      "note": "若二2 真理存在我們內永遠同在，與若14:6 我是道路、真理、生命相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "蒙選的主母"
+  ],
+  "places": [
+    "家庭教會"
+  ],
+  "themes": [
+    "真理與愛",
+    "彼此相愛",
+    "防假教師",
+    "真理內生活"
+  ]
+}

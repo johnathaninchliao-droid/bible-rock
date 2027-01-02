@@ -1038,6 +1038,24 @@
     "status": "review"
   },
   {
+    "id": "john1-victory",
+    "title": "若望一書：勝過世界",
+    "subtitle": "公函串珠：信德得勝世界、水及血作證、永生確據、遠避偶像",
+    "status": "review"
+  },
+  {
+    "id": "john2-truth",
+    "title": "若望二書：真理與愛",
+    "subtitle": "公函串珠：蒙選的主母與子女、真理內彼此相愛、防備迷惑人的假教師",
+    "status": "review"
+  },
+  {
+    "id": "john3-gaius",
+    "title": "若望三書：加約的款待",
+    "subtitle": "公函串珠：加約款待旅客傳道人、狄約勒斐愛作首領逐人、德默特琉蒙真理作證",
+    "status": "review"
+  },
+  {
     "id": "john-baptist",
     "title": "若翰洗者宣講",
     "subtitle": "三福音串珠：曠野呼聲、悔改結好果子、我用水洗他用聖神洗",

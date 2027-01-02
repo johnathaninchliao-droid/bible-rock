@@ -1,0 +1,52 @@
+{
+  "id": "john3-gaius",
+  "title": "若望三書：加約的款待",
+  "subtitle": "公函串珠：加約款待旅客傳道人、狄約勒斐愛作首領逐人、德默特琉蒙真理作證",
+  "status": "review",
+  "scene": "agents/pudding/john3gaius-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/john3gaius-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望三書 1",
+      "note": "長老致書可愛的加約；加約款待弟兄與旅客、幫助他們走上旅途；狄約勒斐愛作首領、不款待弟兄甚至逐出教會；德默特琉蒙眾人與真理作證",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "瑪竇福音 10 接待門徒",
+      "type": "經文",
+      "note": "若三8 款待為主名出發的人，與瑪10:40-42 接待門徒、給一杯涼水相串。"
+    },
+    {
+      "title": "希伯來書 13 款待旅客",
+      "type": "經文",
+      "note": "若三5 對旅客行真信徒行為，與希13:2 不可忘記款待旅客相串。"
+    },
+    {
+      "title": "若望福音 13 洗腳服事",
+      "type": "經文",
+      "note": "若三11 效法善，與若13:14-15 耶穌洗腳立下彼此服事榜樣相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "加約",
+    "狄約勒斐",
+    "德默特琉"
+  ],
+  "places": [
+    "猶太鄉村"
+  ],
+  "themes": [
+    "款待旅客",
+    "真理合作",
+    "效法善",
+    "愛作首領"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "john1-victory",
+  "title": "若望一書：勝過世界",
+  "subtitle": "公函串珠：信德得勝世界、水及血作證、永生確據、遠避偶像",
+  "status": "review",
+  "scene": "agents/pudding/john1vic-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/john1vic-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望一書 5",
+      "note": "凡信耶穌為默西亞的是由天主所生；信德得勝世界；聖神、水及血作證；信天主子的人已獲有永遠的生命；遠避偶像",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 16 我已戰勝世界",
+      "type": "經文",
+      "note": "若一5:4 信德得勝世界，與若16:33 耶穌說「我已戰勝了世界」相串。"
+    },
+    {
+      "title": "若望福音 19 水與血",
+      "type": "經文",
+      "note": "若一5:6 經過水及血而來，與若19:34 肋旁流出血和水相串。"
+    },
+    {
+      "title": "若望福音 20 信而得生命",
+      "type": "經文",
+      "note": "若一5:13 寫信叫人知道已獲永生，與若20:31 信而賴他的名獲得生命相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "耶穌基督"
+  ],
+  "places": [
+    "家庭教會"
+  ],
+  "themes": [
+    "勝過世界",
+    "信德",
+    "永生確據",
+    "水及血",
+    "遠避偶像"
+  ]
+}
