@@ -1,0 +1,62 @@
+{
+  "id": "timothy-doctrine",
+  "title": "弟茂德前書：真道與異教",
+  "subtitle": "保祿書信串珠：留在厄弗所囑咐人不傳異教；基督來拯救罪人，我是罪魁卻蒙了憐憫",
+  "status": "review",
+  "scene": "agents/pudding/timdoctrine-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/timdoctrine-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德前書 1:1-7",
+      "note": "留在厄弗所，囑咐某些人不要傳授異教，不要沉迷無稽傳說",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_1_.html"
+    },
+    {
+      "ref": "弟茂德前書 1:8-11",
+      "note": "法律是為不法的人設立；健康道理合乎福音",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_1_.html"
+    },
+    {
+      "ref": "弟茂德前書 1:12-20",
+      "note": "基督耶穌來到世上拯救罪人，我是罪魁卻蒙憐憫；打這場好仗",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 9 掃祿歸化",
+      "type": "經文",
+      "note": "宗 9 掃祿迫害教會卻在大馬士革路上蒙召，與弟前 1 罪魁蒙憐憫相串"
+    },
+    {
+      "title": "迦拉達書 1 另一福音",
+      "type": "經文",
+      "note": "迦 1:8 若有人傳與所領受不同的福音，應受咒罵"
+    },
+    {
+      "title": "弟茂德後書 4 健康道理",
+      "type": "推論",
+      "note": "推論：弟後 4 人不接受健康道理，與弟前 1 異教警告相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "許默乃",
+    "亞歷山大"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "真道",
+    "異教",
+    "罪魁蒙恩",
+    "好仗"
+  ]
+}

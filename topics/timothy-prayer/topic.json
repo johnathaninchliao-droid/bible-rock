@@ -1,0 +1,62 @@
+{
+  "id": "timothy-prayer",
+  "title": "弟茂德前書：祈禱與敬虔",
+  "subtitle": "保祿書信串珠：為眾人與君王祈禱，天主願意人人得救；男人舉聖潔的手祈禱",
+  "status": "review",
+  "scene": "agents/pudding/timprayer-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/timprayer-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德前書 2:1-4",
+      "note": "為眾人祈禱代禱；天主願意人人得救，認識真理",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_2_.html"
+    },
+    {
+      "ref": "弟茂德前書 2:5-7",
+      "note": "天主只有一個，中保也只有一個，就是基督耶穌",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_2_.html"
+    },
+    {
+      "ref": "弟茂德前書 2:8-15",
+      "note": "男人舉起聖潔的手祈禱；女人以善行妝飾自己",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "耶肋米亞 29 為城祈禱",
+      "type": "經文",
+      "note": "耶 29:7 為我流徙你們所到的城祈求平安"
+    },
+    {
+      "title": "羅馬書 13 權柄",
+      "type": "推論",
+      "note": "推論：羅 13 服從權柄，與弟前 2 為君王祈禱相串"
+    },
+    {
+      "title": "希伯來書 7 中保",
+      "type": "經文",
+      "note": "希 7:25 他常活著為他們轉求"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "君王",
+    "眾人"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "祈禱",
+    "代禱",
+    "中保",
+    "敬虔"
+  ]
+}

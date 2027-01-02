@@ -1,0 +1,62 @@
+{
+  "id": "timothy-bishop",
+  "title": "弟茂德前書：監督與執事",
+  "subtitle": "保祿書信串珠：監督應無可指摘、善於教導、好好管理自己的家；教會是真理的柱石",
+  "status": "review",
+  "scene": "agents/pudding/timbishop-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/timbishop-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德前書 3:1-7",
+      "note": "監督應無可指摘、節制、善於教導、好好管理自己的家",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_3_.html"
+    },
+    {
+      "ref": "弟茂德前書 3:8-13",
+      "note": "執事應端莊、存純潔良心持守信德奧蹟",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_3_.html"
+    },
+    {
+      "ref": "弟茂德前書 3:14-16",
+      "note": "天主的教會是真理的柱石和基礎；敬虔奧蹟偉大",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "宗徒大事錄 20 厄弗所長老",
+      "type": "經文",
+      "note": "宗 20 保祿囑咐厄弗所長老牧養天主的教會"
+    },
+    {
+      "title": "弟鐸書 1 長老資格",
+      "type": "經文",
+      "note": "鐸 1:5-9 設立長老，無可指摘持守真道"
+    },
+    {
+      "title": "伯多祿前書 5 牧放羊群",
+      "type": "推論",
+      "note": "推論：伯前 5 長老牧放託付的羊群，與弟前 3 監督資格相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "監督",
+    "執事"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "監督",
+    "執事",
+    "管理家庭",
+    "真理柱石"
+  ]
+}

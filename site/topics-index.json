@@ -186,6 +186,24 @@
     "status": "review"
   },
   {
+    "id": "timothy-prayer",
+    "title": "弟茂德前書：祈禱與敬虔",
+    "subtitle": "保祿書信串珠：為眾人與君王祈禱，天主願意人人得救；男人舉聖潔的手祈禱",
+    "status": "review"
+  },
+  {
+    "id": "timothy-doctrine",
+    "title": "弟茂德前書：真道與異教",
+    "subtitle": "保祿書信串珠：留在厄弗所囑咐人不傳異教；基督來拯救罪人，我是罪魁卻蒙了憐憫",
+    "status": "review"
+  },
+  {
+    "id": "timothy-bishop",
+    "title": "弟茂德前書：監督與執事",
+    "subtitle": "保祿書信串珠：監督應無可指摘、善於教導、好好管理自己的家；教會是真理的柱石",
+    "status": "review"
+  },
+  {
     "id": "gamaliel",
     "title": "宗徒被捕與加瑪里耳",
     "subtitle": "宗徒大事錄串珠：天使開監門、公議會審問、加瑪里耳勸告、鞭打後喜樂",
