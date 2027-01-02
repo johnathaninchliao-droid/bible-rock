@@ -1,0 +1,1590 @@
+{
+  "report": "新主題串珠與來源查核（2027-01-02）",
+  "checked_by": "OpenCode",
+  "checked_date": "2027-01-02（Asia/Taipei）",
+  "baseline": {
+    "branch": "main",
+    "commit": "1e9e298616cc7c847fd771600f8ce03d0178031a",
+    "commit_short": "1e9e298",
+    "subject": "布丁：猶達書為信仰奮鬥、默示錄七印與十四萬四千三主題上站",
+    "previous_audit_commit": "a9abbfee3f4c0bdc9fb6c1450f2ab6623dee8276",
+    "note": "上一輪 196 主題報告（PR #7）基準為 a9abbfe；本輪補查新增 6 主題至 202 主題，附全站快照。"
+  },
+  "scope": {
+    "new_topics": 6,
+    "new_topic_ids": [
+      "john1-victory",
+      "john2-truth",
+      "john3-gaius",
+      "jude-faith",
+      "revelation-sealed",
+      "revelation-seals"
+    ],
+    "new_passages": 6,
+    "new_crossrefs": 18,
+    "ccread_pages_checked_this_round": 23,
+    "sbbible_pages_checked_this_round": 23,
+    "full_site": {
+      "topics": 202,
+      "status": {
+        "review": 202
+      },
+      "passages": 415,
+      "crossrefs": 525,
+      "passage_source_url_fields": 415,
+      "source_url_fields_total": 427,
+      "unique_urls": 236,
+      "unique_urls_http_200": 236,
+      "unique_urls_checked_earlier_this_day": 230,
+      "unique_urls_new_checked_this_round": 6
+    }
+  },
+  "full_site_snapshot": {
+    "status": {
+      "review": 202
+    },
+    "passages": 415,
+    "crossrefs": 525,
+    "passage_format": {
+      "with_book": 6,
+      "ref_contains_book": 409,
+      "other": 0,
+      "missing_source_url": 0,
+      "missing_note": 6,
+      "index_url": 2
+    },
+    "crossref_format": {
+      "canonical": 12,
+      "legacy": 513,
+      "canonicalTopics": [
+        "loaves-and-fishes"
+      ],
+      "emptyTopics": [
+        "corinthians"
+      ]
+    },
+    "canonical_basis": {
+      "經文": 7,
+      "引言註釋": 2,
+      "董思高串珠": 1,
+      "推論": 2
+    },
+    "canonical_relation": {
+      "平行記載": 2,
+      "舊約預像": 3,
+      "禮儀連繫": 2,
+      "經文引用": 1,
+      "人物關係": 1,
+      "地點": 3
+    },
+    "legacy_types": {
+      "經文": 403,
+      "推論": 110
+    },
+    "canonical_invalid": [],
+    "unmarked_inference": [
+      {
+        "topic": "corinthians-marriage",
+        "format": "legacy",
+        "note": "耶穌說能領受獨身的就領受，與格前 7:7 各人領受不同恩賜互相呼應"
+      },
+      {
+        "topic": "romans-weak-strong",
+        "format": "legacy",
+        "note": "耶穌警告使小子跌倒的嚴重性，與羅 14 不絆倒弟兄互相呼應"
+      }
+    ],
+    "index_page_source_url_topics": [
+      "corinthians"
+    ],
+    "unique_urls": 236,
+    "urls": [
+      "https://sbbible.dsbiblecentre.org/part_1/14/4.html#42",
+      "https://sbbible.dsbiblecentre.org/part_1/57/6.html#13",
+      "https://sbbible.dsbiblecentre.org/part_2/4/16_1-36.html",
+      "https://sbbible.dsbiblecentre.org/part_2/54/14_13-33.html",
+      "https://www.ccreadbible.org/chinesebible/sigao",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Corinthians_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Peter_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Thessalonians_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/1_Timothy_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Corinthians_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Thessalonians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_15_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_16_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_17_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_18_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_19_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_20_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_21_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_23_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_24_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_25_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_26_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_27_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_28_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Acts_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Colossians_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Galatians_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_15_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_16_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_17_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_18_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_19_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_20_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_21_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_15_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_16_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_17_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_18_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_19_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_20_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_21_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_22_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_23_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_24_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Luke_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_15_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_16_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Mark_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_15_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_16_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_17_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_18_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_19_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_20_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_21_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_22_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_23_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_24_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_25_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_26_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_27_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_28_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Philemon_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Philippians_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_21_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_22_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_10_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_11_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_12_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_13_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_14_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_15_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_16_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_3_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_4_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_5_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_6_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_7_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_8_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_9_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_1_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_2_.html",
+      "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_3_.html"
+    ]
+  },
+  "new_topics": [
+    {
+      "id": "john1-victory",
+      "title": "若望一書：勝過世界",
+      "subtitle": "公函串珠：信德得勝世界、水及血作證、永生確據、遠避偶像",
+      "status": "review",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_5_.html",
+      "source_check": {
+        "key": "1john5",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_5_.html",
+        "status": 200,
+        "title": "若望一書:Chapter 5 — www.ccreadbible.org",
+        "title_match": true
+      },
+      "passages": [
+        {
+          "ref": "若望一書 5",
+          "note": "凡信耶穌為默西亞的是由天主所生；信德得勝世界；聖神、水及血作證；信天主子的人已獲有永遠的生命；遠避偶像",
+          "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_5_.html"
+        }
+      ],
+      "crossrefs_current": [
+        {
+          "title": "若望福音 16 我已戰勝世界",
+          "type": "經文",
+          "note": "若一5:4 信德得勝世界，與若16:33 耶穌說「我已戰勝了世界」相串。"
+        },
+        {
+          "title": "若望福音 19 水與血",
+          "type": "經文",
+          "note": "若一5:6 經過水及血而來，與若19:34 肋旁流出血和水相串。"
+        },
+        {
+          "title": "若望福音 20 信而得生命",
+          "type": "經文",
+          "note": "若一5:13 寫信叫人知道已獲永生，與若20:31 信而賴他的名獲得生命相串。"
+        }
+      ]
+    },
+    {
+      "id": "john2-truth",
+      "title": "若望二書：真理與愛",
+      "subtitle": "公函串珠：蒙選的主母與子女、真理內彼此相愛、防備迷惑人的假教師",
+      "status": "review",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html",
+      "source_check": {
+        "key": "2john1",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html",
+        "status": 200,
+        "title": "若望二書:Chapter 1 — www.ccreadbible.org",
+        "title_match": true
+      },
+      "passages": [
+        {
+          "ref": "若望二書 1",
+          "note": "長老致書蒙選的主母和她的子女；真理永遠同在；在真理內生活、彼此相愛；不承認耶穌基督肉身降世的是迷惑人的，不要接他到家中",
+          "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html"
+        }
+      ],
+      "crossrefs_current": [
+        {
+          "title": "若望福音 13 彼此相愛",
+          "type": "經文",
+          "note": "若二5 從起初就有的彼此相愛命令，與若13:34 新命令彼此相愛相串。"
+        },
+        {
+          "title": "若望一書 4 試驗神類",
+          "type": "經文",
+          "note": "若二7 不承認耶穌基督肉身降世，與若一4:2-3 認耶穌基督取了肉身而來相串。"
+        },
+        {
+          "title": "若望福音 14 真理",
+          "type": "經文",
+          "note": "若二2 真理存在我們內永遠同在，與若14:6 我是道路、真理、生命相串。"
+        }
+      ]
+    },
+    {
+      "id": "john3-gaius",
+      "title": "若望三書：加約的款待",
+      "subtitle": "公函串珠：加約款待旅客傳道人、狄約勒斐愛作首領逐人、德默特琉蒙真理作證",
+      "status": "review",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html",
+      "source_check": {
+        "key": "3john1",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html",
+        "status": 200,
+        "title": "若望三書:Chapter 1 — www.ccreadbible.org",
+        "title_match": true
+      },
+      "passages": [
+        {
+          "ref": "若望三書 1",
+          "note": "長老致書可愛的加約；加約款待弟兄與旅客、幫助他們走上旅途；狄約勒斐愛作首領、不款待弟兄甚至逐出教會；德默特琉蒙眾人與真理作證",
+          "source_url": "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html"
+        }
+      ],
+      "crossrefs_current": [
+        {
+          "title": "瑪竇福音 10 接待門徒",
+          "type": "經文",
+          "note": "若三8 款待為主名出發的人，與瑪10:40-42 接待門徒、給一杯涼水相串。"
+        },
+        {
+          "title": "希伯來書 13 款待旅客",
+          "type": "經文",
+          "note": "若三5 對旅客行真信徒行為，與希13:2 不可忘記款待旅客相串。"
+        },
+        {
+          "title": "若望福音 13 洗腳服事",
+          "type": "經文",
+          "note": "若三11 效法善，與若13:14-15 耶穌洗腳立下彼此服事榜樣相串。"
+        }
+      ]
+    },
+    {
+      "id": "jude-faith",
+      "title": "猶達書：為信仰奮鬥",
+      "subtitle": "公函串珠：一次傳授的信仰、潛入的假教師、米額爾爭梅瑟遺體、保存自己在天主的愛內",
+      "status": "review",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html",
+      "source_check": {
+        "key": "jude1",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html",
+        "status": 200,
+        "title": "猶達書:Chapter 1 — www.ccreadbible.org",
+        "title_match": true
+      },
+      "passages": [
+        {
+          "ref": "猶達書 1",
+          "note": "勸勉為一次傳授與聖徒的信仰奮鬥；假教師潛入、把恩寵變放縱；米額爾與魔鬼爭梅瑟屍體只說「主責斥你」；在至聖信仰上建設自己、保存自己在天主的愛內",
+          "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html"
+        }
+      ],
+      "crossrefs_current": [
+        {
+          "title": "創世紀 19 索多瑪的毀滅",
+          "type": "經文",
+          "note": "猶1:7 以索多瑪、哈摩辣為例，警告放縱者受永火刑罰，與創19 相串。"
+        },
+        {
+          "title": "伯多祿後書 2 假教師",
+          "type": "經文",
+          "note": "猶達書與伯後2 同論假教師、墮落天使與索多瑪，兩書互相串珠。"
+        },
+        {
+          "title": "戶籍紀 14 曠野的不信",
+          "type": "經文",
+          "note": "猶1:5 主救百姓出埃及、後滅不信者，與戶14 曠野叛逆相串。"
+        }
+      ]
+    },
+    {
+      "id": "revelation-sealed",
+      "title": "默示錄：十四萬四千",
+      "subtitle": "默示錄串珠：天使止風、額上受印、白衣群眾、羔羊牧養",
+      "status": "review",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html",
+      "source_check": {
+        "key": "rev7",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html",
+        "status": 200,
+        "title": "若望默示錄:Chapter 7 — www.ccreadbible.org",
+        "title_match": true
+      },
+      "passages": [
+        {
+          "ref": "默示錄 7",
+          "note": "四天使止住地之四角的風，十四萬四千人額上受印；各國各族白衣群眾持棕櫚枝讚頌，從大災難中出來、衣裳在羔羊血中洗白",
+          "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html"
+        }
+      ],
+      "crossrefs_current": [
+        {
+          "title": "厄則克耳 9 額上記號",
+          "type": "經文",
+          "note": "默7:3 在天主僕人額上蓋印，與則9:4 在額上畫記號免遭殺害相串。"
+        },
+        {
+          "title": "依撒意亞 49 不饑不渴",
+          "type": "經文",
+          "note": "默7:16 不再饑渴、日頭不曬，與依49:10 相串。"
+        },
+        {
+          "title": "聖詠 23 羔羊牧養",
+          "type": "推論",
+          "note": "默7:17 羔羊牧養、領到生命水泉，呼應詠23 上主是我的牧者（推論串珠）。"
+        }
+      ]
+    },
+    {
+      "id": "revelation-seals",
+      "title": "默示錄：七印",
+      "subtitle": "默示錄串珠：羔羊揭印、四騎士、祭壇下殉道者、天空捲起",
+      "status": "review",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+      "source_check": {
+        "key": "rev6",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+        "status": 200,
+        "title": "若望默示錄:Chapter 6 — www.ccreadbible.org",
+        "title_match": true
+      },
+      "passages": [
+        {
+          "ref": "默示錄 6",
+          "note": "羔羊揭開前六印：白馬、紅馬、黑馬、青馬四騎士，祭壇下殉道者呼喊到幾時，第六印天地動搖、君王躲藏羔羊的忿怒",
+          "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html"
+        }
+      ],
+      "crossrefs_current": [
+        {
+          "title": "匝加利亞 6 四輛戰車",
+          "type": "經文",
+          "note": "默6 四騎士意象與匝6 四輛戰車、紅黑白花馬巡行大地相串。"
+        },
+        {
+          "title": "依撒意亞 34 天空捲起",
+          "type": "經文",
+          "note": "默6:14 天空捲起如書卷，與依34:4 天象消逝、天卷起相串。"
+        },
+        {
+          "title": "歐瑟亞 10 向山呼喊",
+          "type": "經文",
+          "note": "默6:16 人向山嶺岩石說倒在我們身上，與歐10:8 相串。"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "JUD-1",
+      "severity": "P1",
+      "code": "NON_SIGAO_NAME",
+      "topic": "jude-faith",
+      "fields": [
+        "subtitle",
+        "themes[2]",
+        "people[1]",
+        "passages[0].note"
+      ],
+      "problem": "人名「米額爾」不是思高譯名（共 4 處）。",
+      "current": "米額爾",
+      "expected": "彌額爾",
+      "sigao_text": "當總領天使彌額爾，為了梅瑟的屍體和魔鬼激烈爭辯時，尚且不敢以侮辱的言詞下判決，而只說：「願主叱責你！」（猶 1:9）",
+      "suggestion": "4 處「米額爾」全部改為「彌額爾」。AGENTS.md §2 規定人名一律思高譯名。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/81/1.html"
+      ]
+    },
+    {
+      "id": "JUD-2",
+      "severity": "P2",
+      "code": "QUOTE_MISMATCH",
+      "topic": "jude-faith",
+      "fields": [
+        "passages[0].note",
+        "subtitle"
+      ],
+      "problem": "引文「主責斥你」與思高不同；「爭梅瑟遺體」的「遺體」思高作「屍體」。",
+      "current": "米額爾與魔鬼爭梅瑟屍體只說「主責斥你」／subtitle：米額爾爭梅瑟遺體",
+      "expected": "總領天使彌額爾，為了梅瑟的屍體和魔鬼激烈爭辯時……只說：「願主叱責你！」",
+      "sigao_text": "當總領天使彌額爾，為了梅瑟的屍體和魔鬼激烈爭辯時，尚且不敢以侮辱的言詞下判決，而只說：「願主叱責你！」（猶 1:9）",
+      "suggestion": "引號內改思高「願主叱責你」；敘述可照思高調整，「屍體」非「遺體」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/81/1.html"
+      ]
+    },
+    {
+      "id": "J1-1",
+      "severity": "P2",
+      "code": "NON_SIGAO_TERM",
+      "topic": "john1-victory",
+      "fields": [
+        "crossrefs[1].note"
+      ],
+      "problem": "「肋旁」不是思高用詞。",
+      "current": "若19:34 肋旁流出血和水",
+      "expected": "肋膀",
+      "sigao_text": "但是，有一個士兵用槍剌透了他的肋膀，立時流出了血和水。（若 19:34）",
+      "suggestion": "改「肋旁」為「肋膀」；思高若 20:25、27 也作「肋膀」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_19_.html",
+        "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_20_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/57/19.html"
+      ]
+    },
+    {
+      "id": "J2-1",
+      "severity": "P2",
+      "code": "QUOTE_MISMATCH",
+      "topic": "john2-truth",
+      "fields": [
+        "crossrefs[1].note"
+      ],
+      "problem": "「認耶穌基督取了肉身而來」不是思高若一 4:2-3 的字句。",
+      "current": "若一4:2-3 認耶穌基督取了肉身而來相串",
+      "expected": "若一4:2「凡明認耶穌為默西亞，且在肉身內降世的神，便是出於天主」；4:3「凡否認耶穌的神，就不是出於天主，而是屬於假基督的」",
+      "sigao_text": "你們憑此可認出天主的神：凡明認耶穌為默西亞，且在肉身內降世的神，便是出於天主；凡否認耶穌的神，就不是出於天主，而是屬於假基督的。（若一 4:2-3）",
+      "suggestion": "依思高改寫（明認……在肉身內降世；否認耶穌）。此連結在董思高若二 7 右欄列若一 4:2-3，canonical 時 basis 可填「董思高串珠」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_4_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/79/1.html"
+      ]
+    },
+    {
+      "id": "REV6-1",
+      "severity": "P2",
+      "code": "QUOTE_MISMATCH",
+      "topic": "revelation-seals",
+      "fields": [
+        "crossrefs[0].note"
+      ],
+      "problem": "把匝加利亞 6 的馬匹顏色寫成「紅黑白花馬」，與思高不符；「戰車」也不是思高正文用詞（思高作「車」，sbbible 標題作「四輛馬車」）。",
+      "current": "默6 四騎士意象與匝6 四輛戰車、紅黑白花馬巡行大地相串",
+      "expected": "匝 6:1-3「有四輛車由兩山間出來……第一輛車套着栗色的馬，第二輛車套着黑色的馬，第三輛車套着白色的馬，第四輛車套着雜色的馬」",
+      "sigao_text": "我再舉目觀望，看，有四輛車由兩山間出來；這兩座山都是銅山。第一輛車套着栗色的馬，第二輛車套着黑色的馬，第三輛車套着白色的馬，第四輛車套着雜色的馬，都很雄壯。（匝 6:1-3）",
+      "suggestion": "改為「四輛車」「栗色、黑色、白色、雜色的馬」。此連結在董思高右欄：匝 6:1 列「默 6:2-8」，默 6:2 列「匝 1:8-10；6:1-3」；canonical 的 basis 應填「董思高串珠」而非「經文」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Zechariah_bible_Ch_6_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/50/6.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/6.html"
+      ]
+    },
+    {
+      "id": "REV6-2",
+      "severity": "P2",
+      "code": "NON_SIGAO_TERM",
+      "topic": "revelation-seals",
+      "fields": [
+        "passages[0].note",
+        "themes[3]"
+      ],
+      "problem": "「羔羊的忿怒」不是思高用詞（2 處）。",
+      "current": "羔羊的忿怒",
+      "expected": "羔羊的震怒",
+      "sigao_text": "向山嶺和巖石說：「倒在我們身上，遮蓋我們罷！好避免那坐在寶座上的面容和那羔羊的震怒」（默 6:16）",
+      "suggestion": "passage note 與 themes 的「忿怒」改「震怒」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/6.html"
+      ]
+    },
+    {
+      "id": "REV7-1",
+      "severity": "P3",
+      "code": "QUOTE_MISMATCH",
+      "topic": "revelation-sealed",
+      "fields": [
+        "crossrefs[1].note",
+        "crossrefs[1].title"
+      ],
+      "problem": "「不再饑渴、日頭不曬」「不饑不渴」不是思高字詞：思高作「餓、渴」「烈日」，沒有「日頭」。",
+      "current": "默7:16 不再饑渴、日頭不曬，與依49:10 相串／title：依撒意亞 49 不饑不渴",
+      "expected": "默 7:16「他們再也不餓，再也不渴，烈日和任何炎熱，再也不損傷他們」；依 49:10「他們不餓也不渴，熱風和烈日也不損傷他們」",
+      "sigao_text": "他們再也不餓，再也不渴，烈日和任何炎熱，再也不損傷他們（默 7:16）；他們不餓也不渴，熱風和烈日也不損傷他們（依 49:10）",
+      "suggestion": "改用思高字詞「餓／渴」「烈日」。此連結為董思高串珠：默 7:16 右欄列依 49:10（另列依 4:5-6、25:4-5），依 49:10 右欄列默 7:16。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html",
+        "https://www.ccreadbible.org/chinesebible/sigao/Isaiah_bible_Ch_49_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/7.html",
+        "https://sbbible.dsbiblecentre.org/part_1/33/49.html"
+      ]
+    },
+    {
+      "id": "REV7-2",
+      "severity": "P3",
+      "code": "QUOTE_MISMATCH",
+      "topic": "revelation-sealed",
+      "fields": [
+        "crossrefs[0].note"
+      ],
+      "problem": "「在額上畫記號」與思高則 9:4 用詞不同。",
+      "current": "則9:4 在額上畫記號免遭殺害",
+      "expected": "則 9:4「要在他們額上劃一個十字記號」",
+      "sigao_text": "上主對他說：「你要走遍此城，即走遍耶路撒冷，凡因城中發生的醜惡之事而悲痛哀號的人，要在他們額上劃一個十字記號。」（則 9:4）",
+      "suggestion": "「畫」改「劃」，可補「十字」。此連結為董思高串珠：默 7:3 右欄列則 9:4；則 9:4 右欄列默 7:2-3。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Ezekiel_bible_Ch_9_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/7.html",
+        "https://sbbible.dsbiblecentre.org/part_1/37/9.html"
+      ]
+    },
+    {
+      "id": "REV7-3",
+      "severity": "P3",
+      "code": "NON_SIGAO_TERM",
+      "topic": "revelation-sealed",
+      "fields": [
+        "passages[0].note",
+        "places[0]"
+      ],
+      "problem": "「地之四角」與思高「大地的四角」不同（2 處）；「止住地之四角的風」為意譯。",
+      "current": "地之四角",
+      "expected": "大地的四角",
+      "sigao_text": "我看見了四位天使，站在大地的四角上，握住地上的四股風，不讓風吹向大地、海洋和各種樹木。（默 7:1）",
+      "suggestion": "places 與 passage note 改「大地的四角」；note 可照思高作「握住地上的四股風」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/7.html"
+      ]
+    },
+    {
+      "id": "REV6-3",
+      "severity": "P3",
+      "code": "QUOTE_MISMATCH",
+      "topic": "revelation-seals",
+      "fields": [
+        "crossrefs[1].note"
+      ],
+      "problem": "「天象消逝、天卷起」與思高依 34:4 用詞不同。",
+      "current": "與依34:4 天象消逝、天卷起相串",
+      "expected": "依 34:4「天上的萬象必將解體，諸天要如卷軸般捲起」",
+      "sigao_text": "天上的萬象必將解體，諸天要如卷軸般捲起；天上的星辰必將隕墜……（依 34:4）",
+      "suggestion": "摘要改思高用詞。此連結為董思高串珠：默 6:13 右欄列依 34:4；依 34:4 右欄列默 6:14。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Isaiah_bible_Ch_34_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/6.html",
+        "https://sbbible.dsbiblecentre.org/part_1/33/34.html"
+      ]
+    },
+    {
+      "id": "REV6-4",
+      "severity": "P3",
+      "code": "TERM_OR_QUOTE",
+      "topic": "revelation-seals",
+      "fields": [
+        "crossrefs[2].note"
+      ],
+      "problem": "「岩石」思高作「巖石」；歐 10:8「倒在我們身上」是對丘陵說、「遮蓋我們」是對山說，摘要未區分。",
+      "current": "默6:16 人向山嶺岩石說倒在我們身上，與歐10:8 相串",
+      "expected": "默 6:16「向山嶺和巖石說：『倒在我們身上，遮蓋我們罷！』」；歐 10:8「對山說：『遮蓋我們罷！』對丘陵說：『倒在我們身上罷！』」",
+      "sigao_text": "向山嶺和巖石說：「倒在我們身上，遮蓋我們罷！」（默 6:16）；對山說：「遮蓋我們罷！」對丘陵說：「倒在我們身上罷！」（歐 10:8）",
+      "suggestion": "「岩石」改「巖石」；可註明歐 10:8 對山與丘陵的分別。此連結為董思高串珠：默 6:16 右欄列歐 10:8（另列依 2:10、18、19；路 23:30）；歐 10:8 右欄列默 6:16。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+        "https://www.ccreadbible.org/chinesebible/sigao/Hosea_bible_Ch_10_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/6.html",
+        "https://sbbible.dsbiblecentre.org/part_1/40/10.html"
+      ]
+    },
+    {
+      "id": "REV6-5",
+      "severity": "P3",
+      "code": "TERM_OR_QUOTE",
+      "topic": "revelation-seals",
+      "fields": [
+        "passages[0].note"
+      ],
+      "problem": "摘要「紅馬」「天地動搖」「羔羊的忿怒」不是思高字句（思高作「另一匹馬，是紅色的」「發生了大地震」「震怒」）。",
+      "current": "白馬、紅馬、黑馬、青馬四騎士……第六印天地動搖、君王躲藏羔羊的忿怒",
+      "expected": "默 6:2「有一匹白馬」、6:4「另一匹馬，是紅色的」、6:5「一匹黑馬」、6:8「一匹青馬」、6:12「發生了大地震」、6:16「羔羊的震怒」",
+      "sigao_text": "我就看見，有一匹白馬出現……就出來了另一匹馬，是紅色的……我就看見，出來了一匹黑馬……我就看見，出來了一匹青馬……發生了大地震……好避免那坐在寶座上的面容和那羔羊的震怒（默 6:2-16 摘句）",
+      "suggestion": "摘要可用思高字句更精確；「忿怒」改「震怒」見 REV6-2。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/82/6.html"
+      ]
+    },
+    {
+      "id": "J3-1",
+      "severity": "P3",
+      "code": "QUOTE_MISMATCH",
+      "topic": "john3-gaius",
+      "fields": [
+        "crossrefs[1].note"
+      ],
+      "problem": "「不可忘記款待旅客」與思高不同。",
+      "current": "希13:2 不可忘記款待旅客",
+      "expected": "希 13:2「不可忘了款待旅客」",
+      "sigao_text": "不可忘了款待旅客，曾有人因此於不知不覺中款待了天使。（希 13:2）",
+      "suggestion": "改「不可忘記」為「不可忘了」。查不到董思高若三 5 或希 13:2 右欄互列，canonical 的 basis 宜填「經文」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_13_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/73/13.html",
+        "https://sbbible.dsbiblecentre.org/part_1/80/1.html"
+      ]
+    },
+    {
+      "id": "J3-2",
+      "severity": "P3",
+      "code": "TERM_OR_QUOTE",
+      "topic": "john3-gaius",
+      "fields": [
+        "crossrefs[0].title",
+        "crossrefs[0].note"
+      ],
+      "problem": "瑪 10:40-42 思高用「接納」而非「接待」。",
+      "current": "瑪10:40-42 接待門徒、給一杯涼水",
+      "expected": "瑪 10:40-41「誰接納你們，就是接納我……誰接納一位先知」；10:42「一杯涼水」",
+      "sigao_text": "誰接納你們，就是接納我；誰接納我，就是接納那派遣我來的。誰接納一位先知，因他是先知，將領受先知的賞報……誰若只給這些小子中的一個，一杯涼水喝……（瑪 10:40-42）",
+      "suggestion": "「接待」改「接納」。董思高瑪 10:10 右欄列若三 8，瑪 10:40-42 右欄查無若三；此條是經文主題上的平行。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_10_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/54/10.html",
+        "https://sbbible.dsbiblecentre.org/part_1/80/1.html"
+      ]
+    },
+    {
+      "id": "J3-3",
+      "severity": "P3",
+      "code": "BASIS_SUGGESTION",
+      "topic": "john3-gaius",
+      "fields": [
+        "crossrefs[2]"
+      ],
+      "problem": "若三 11「效法善」與若 13:14-15 洗腳榜樣之間，解經推論成分較高，查不到董思高右欄或註釋直接相連。",
+      "current": "legacy type「經文」",
+      "expected": "canonical basis「推論」，note 明講「推論：……」",
+      "sigao_text": "親愛的，你不要效法惡，但要效法善（若三 11）；我給你們立了榜樣，叫你們也照我給你們所做的去做（若 13:15）",
+      "suggestion": "canonical 化時建議 basis 填「推論」，note 依 AGENTS.md §3 明講是推論。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html",
+        "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_13_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/80/1.html",
+        "https://sbbible.dsbiblecentre.org/part_1/57/13.html"
+      ]
+    },
+    {
+      "id": "J2-2",
+      "severity": "P3",
+      "code": "BASIS_SUGGESTION",
+      "topic": "john2-truth",
+      "fields": [
+        "crossrefs[2]"
+      ],
+      "problem": "若二 2 與若 14:6 的連結查不到董思高右欄直接相連（若二 2 右欄列若 14:17、若一 2:21）。",
+      "current": "legacy type「經文」（若二 2 真理 ↔ 若 14:6）",
+      "expected": "可保留 basis「經文」（主題延續）；若要用董思高串珠，可另加若二 2→若 14:17",
+      "sigao_text": "若二 2「這愛的因由，就是那存在我們內，並永遠與我們同在的真理」；若 14:17「真理之神……」；若 14:6「我是道路、真理、生命……」",
+      "suggestion": "保留若 14:6 為經文主題延續並在 note 說明；若要列董思高串珠，建議新增若二 2→若 14:17。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html",
+        "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_14_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/79/1.html",
+        "https://sbbible.dsbiblecentre.org/part_1/57/14.html"
+      ]
+    },
+    {
+      "id": "J2-3",
+      "severity": "P3",
+      "code": "TERM_SUGGESTION",
+      "topic": "john2-truth",
+      "fields": [
+        "crossrefs[1].title"
+      ],
+      "problem": "「試驗神類」不是思高若一 4:1 用詞（思高作「考驗那些神」）。",
+      "current": "若望一書 4 試驗神類",
+      "expected": "若一 4:1「不要凡神就信，但要考驗那些神是否出於天主」",
+      "sigao_text": "可愛的諸位，不要凡神就信，但要考驗那些神是否出於天主，因為有許多假先知來到了世界上。（若一 4:1）",
+      "suggestion": "標題可改「考驗神類」。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_4_.html",
+        "https://sbbible.dsbiblecentre.org/part_1/78/4.html"
+      ]
+    },
+    {
+      "id": "OLD-1",
+      "severity": "P2",
+      "code": "NON_SIGAO_TERM_OLD",
+      "topic": [
+        "crucifixion",
+        "thomas-doubt"
+      ],
+      "fields": [
+        "crucifixion passages[0].note（若望福音 19:16-37）",
+        "thomas-doubt passages[0].note（若望福音 20:24-29）"
+      ],
+      "problem": "延伸發現（舊主題）：兩處用「肋旁」，思高若 19:34、20:25、27 作「肋膀」。196 版報告未列。",
+      "current": "肋旁",
+      "expected": "肋膀",
+      "sigao_text": "有一個士兵用槍剌透了他的肋膀，立時流出了血和水（若 19:34）；用我的手，探入他的肋膀（若 20:25）；並伸過你的手來，探入我的肋膀（若 20:27）",
+      "suggestion": "提供布丁一併考慮修正；本輪不動 topics/。",
+      "evidence": [
+        "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_19_.html",
+        "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_20_.html"
+      ]
+    }
+  ],
+  "proposed_crossrefs": {
+    "john1-victory": [
+      {
+        "from": "若一 5:4",
+        "to": "若 16:33",
+        "relation": "主題延續",
+        "basis": "董思高串珠",
+        "note": "若一 5:4「凡是由天主所生的，必得勝世界；得勝世界的勝利武器，就是我們的信德。」若 16:33「在世界上你們要受苦難；然而你們放心，我已戰勝了世界。」董思高若一 5:4 右欄列若 16:33；兩處以「得勝／戰勝世界」呼應。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/78/5.html"
+      },
+      {
+        "from": "若一 5:6",
+        "to": "若 19:34",
+        "relation": "主題延續",
+        "basis": "董思高串珠",
+        "note": "若一 5:6「這位就是經過水及血而來的耶穌基督……並且有聖神作證」；若 19:34「有一個士兵用槍剌透了他的肋膀，立時流出了血和水。」董思高若一 5:6 右欄列若 19:34（若 19:34 右欄也列若一 5:6-8）。思高作「肋膀」，不是「肋旁」。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/78/5.html"
+      },
+      {
+        "from": "若一 5:13",
+        "to": "若 20:31",
+        "relation": "主題延續",
+        "basis": "董思高串珠",
+        "note": "若一 5:13「……是為叫你們知道：你們已獲有永遠的生命。」若 20:31「……是為叫你們信耶穌是默西亞，天主子；並使你們信的人，賴他的名獲得生命。」董思高若一 5:13 右欄列若 20:31（若 20:31 右欄列若一 5:13）。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/78/5.html"
+      }
+    ],
+    "john2-truth": [
+      {
+        "from": "若二 5",
+        "to": "若 13:34",
+        "relation": "主題延續",
+        "basis": "經文",
+        "note": "若二 5「……我們應該彼此相愛；這不是我寫給你的一條新命令，而是我們從起初就有的命令。」若 13:34「我給你們一條新命令：你們該彼此相愛；如同我愛了你們，你們也該照樣彼此相愛。」董思高若二 5 右欄列若一 2:7-11、3:19，查不到若 13:34；本條由經文本身「彼此相愛」的命令相連。",
+        "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_13_.html"
+      },
+      {
+        "from": "若二 7",
+        "to": "若一 4:2-3",
+        "relation": "主題延續",
+        "basis": "董思高串珠",
+        "note": "若二 7「……他們不承認耶穌基督是在肉身內降世的；這樣的人就是迷惑人的，就是假基督。」若一 4:2「凡明認耶穌為默西亞，且在肉身內降世的神，便是出於天主」；4:3「凡否認耶穌的神……屬於假基督的」。董思高若二 7 右欄列若一 2:18、22；4:2-3。原 note 作「取了肉身而來」，不是思高字句。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/79/1.html"
+      },
+      {
+        "from": "若二 2",
+        "to": "若 14:6",
+        "relation": "主題延續",
+        "basis": "經文",
+        "note": "若二 2「這愛的因由，就是那存在我們內，並永遠與我們同在的真理。」若 14:6「我是道路、真理、生命……」。董思高若二 2 右欄列若 14:17（真理之神）、若一 2:21；若 14:6 未列若二。查不到右欄直接把若二 2 連到若 14:6；若要列董思高串珠，可另加若二 2→若 14:17。",
+        "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_14_.html"
+      }
+    ],
+    "john3-gaius": [
+      {
+        "from": "若三 8",
+        "to": "瑪 10:40-42",
+        "relation": "主題延續",
+        "basis": "經文",
+        "note": "若三 8「所以我們應當款待這樣的人，為叫我們成為與真理合作的人。」瑪 10:40-41「誰接納你們，就是接納我……誰接納一位先知……」；10:42「誰若只給這些小子中的一個，一杯涼水喝……」。思高本段作「接納」。董思高瑪 10:10 右欄列若三 8；瑪 10:40-42 右欄查無若三。",
+        "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_10_.html"
+      },
+      {
+        "from": "若三 5",
+        "to": "希 13:2",
+        "relation": "主題延續",
+        "basis": "經文",
+        "note": "若三 5「……凡你對弟兄，尤其對旅客所行的，都是真信徒的行為。」希 13:2「不可忘了款待旅客，曾有人因此於不知不覺中款待了天使。」查不到董思高若三 5 或希 13:2 右欄互列。",
+        "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_13_.html"
+      },
+      {
+        "from": "若三 11",
+        "to": "若 13:14-15",
+        "relation": "主題延續",
+        "basis": "推論",
+        "note": "推論：若三 11「……你不要效法惡，但要效法善……」與若 13:14-15 耶穌洗腳所立的榜樣（「我給你們立了榜樣，叫你們也照我給你們所做的去做」）相連，屬主題推論。查不到董思高若三 11 或若 13:14-15 右欄互列。",
+        "source_url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_13_.html"
+      }
+    ],
+    "jude-faith": [
+      {
+        "from": "猶 1:7",
+        "to": "創 19",
+        "relation": "舊約預像",
+        "basis": "董思高串珠",
+        "note": "猶 1:7「同樣，索多瑪和哈摩辣及其附近的城市，因為也和他們一樣恣意行淫，隨從逆性的肉慾，至今受着永火的刑罰，作為鑑戒。」創 19 記上主使硫磺和火由天上降於索多瑪和哈摩辣，毀滅那幾座城。董思高猶 1:7 右欄列創 19（另列瑪 10:15、伯後 2:6-9）。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/81/1.html"
+      },
+      {
+        "from": "猶 1:4、6-18",
+        "to": "伯後 2:1-18",
+        "relation": "平行記載",
+        "basis": "董思高串珠",
+        "note": "猶達書與伯多祿後書同論假教師、墮落天使、索多瑪、巴郎等。董思高多處以「//」並列：伯後 2:1//猶 4、2:4//猶 6、2:6//猶 7、2:10//猶 8、2:15//猶 11、2:17//猶 12-13；猶達書右欄也列伯後 2 對應段（如猶 1:4、6、11-12）。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/81/1.html"
+      },
+      {
+        "from": "猶 1:5",
+        "to": "戶 14:26-35",
+        "relation": "舊約預像",
+        "basis": "董思高串珠",
+        "note": "猶 1:5「……主固然由埃及地救出了百姓，隨後卻把那些不信的人消滅了。」戶 14:26-35 上主罰抱怨的百姓：二十歲以上登過記的都要倒斃曠野（14:29），只有加肋布和若蘇厄得進應許之地（14:30）。董思高猶 1:5 右欄列戶 14:26-35、格前 6:3、10:5；戶 14:26 右欄列猶 5。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/81/1.html"
+      }
+    ],
+    "revelation-sealed": [
+      {
+        "from": "默 7:3",
+        "to": "則 9:4",
+        "relation": "舊約預像",
+        "basis": "董思高串珠",
+        "note": "默 7:3「……等我們在我們天主的眾僕額上，先蓋上印。」則 9:4「……要在他們額上劃一個十字記號。」董思高默 7:3 右欄列則 9:4；則 9:4 右欄列默 7:2-3。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/82/7.html"
+      },
+      {
+        "from": "默 7:16",
+        "to": "依 49:10",
+        "relation": "經文引用",
+        "basis": "董思高串珠",
+        "note": "默 7:16「他們再也不餓，再也不渴，烈日和任何炎熱，再也不損傷他們」；依 49:10「他們不餓也不渴，熱風和烈日也不損傷他們……」。董思高默 7:16 右欄列依 49:10（另列依 4:5-6、25:4-5）；依 49:10 右欄列默 7:16。兩處思高都用「餓／渴」「烈日」，不用「饑」或「日頭」。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/82/7.html"
+      },
+      {
+        "from": "默 7:17",
+        "to": "詠 23",
+        "relation": "舊約預像",
+        "basis": "推論",
+        "note": "推論：默 7:17「……羔羊要牧放他們，要領他們到生命的水泉那裏……」與詠 23:1-2「上主是我的牧者……又領我走近幽靜的水旁」意象呼應。董思高默 7:17 右欄列依 25:8、默 21:3-4、22:3-5，查不到詠 23；詠 23 右欄列若 10:10、14 等，也未列默 7:17。原 note 已寫「（推論串珠）」，canonical 化時保留明標推論。",
+        "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Psalms_bible_Ch_23_.html"
+      }
+    ],
+    "revelation-seals": [
+      {
+        "from": "默 6:1-8",
+        "to": "匝 6:1-8",
+        "relation": "舊約預像",
+        "basis": "董思高串珠",
+        "note": "默 6:1-8 羔羊揭開前四印：白馬、紅色的馬、黑馬、青馬。匝 6:1-8 四輛車由兩銅山間出來：栗色的馬、黑色的馬、白色的馬、雜色的馬，往地上四方巡邏。董思高匝 6:1 右欄列默 6:2-8；默 6:2 右欄列匝 1:8-10、6:1-3。兩處顏色不盡相同：匝 6 第一輛是「栗色」，第四輛是「雜色」，不是「紅色」「花馬」；思高正文作「車」。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/82/6.html"
+      },
+      {
+        "from": "默 6:13-14",
+        "to": "依 34:4",
+        "relation": "經文引用",
+        "basis": "董思高串珠",
+        "note": "默 6:13-14「天上的星辰墜落在地上……天也隱退，有如捲起的書卷……」；依 34:4「天上的萬象必將解體，諸天要如卷軸般捲起……」。董思高默 6:13 右欄列依 34:4；依 34:4 右欄列默 6:14。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/82/6.html"
+      },
+      {
+        "from": "默 6:16",
+        "to": "歐 10:8",
+        "relation": "經文引用",
+        "basis": "董思高串珠",
+        "note": "默 6:16「向山嶺和巖石說：『倒在我們身上，遮蓋我們罷！……』」；歐 10:8「……那時他們要對山說：『遮蓋我們罷！』對丘陵說：『倒在我們身上罷！』」。董思高默 6:16 右欄列歐 10:8（另列依 2:10、18、19；路 23:30）；歐 10:8 右欄列默 6:16。思高作「巖石」。",
+        "source_url": "https://sbbible.dsbiblecentre.org/part_1/82/6.html"
+      }
+    ]
+  },
+  "sbbible_provenance": [
+    {
+      "topic": "john1-victory",
+      "from": "若一 5:4",
+      "to": "若 16:33",
+      "right_column": true,
+      "where": "若一 5:4 右欄列「若 16:33」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "john1-victory",
+      "from": "若一 5:6",
+      "to": "若 19:34",
+      "right_column": true,
+      "where": "若一 5:6 右欄列「若 19:34」；若 19:34 右欄列「若一 5:6-8」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "john1-victory",
+      "from": "若一 5:13",
+      "to": "若 20:31",
+      "right_column": true,
+      "where": "若一 5:13 右欄列「若 20:31」；若 20:31 右欄列「若一 5:13」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "john2-truth",
+      "from": "若二 5",
+      "to": "若 13:34",
+      "right_column": false,
+      "where": "若二 5 右欄列「若一 2:7-11；3:19」；查無若 13:34",
+      "basis_suggest": "經文（主題延續）"
+    },
+    {
+      "topic": "john2-truth",
+      "from": "若二 7",
+      "to": "若一 4:2-3",
+      "right_column": true,
+      "where": "若二 7 右欄列「若一 2:18、22；4:2-3」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "john2-truth",
+      "from": "若二 2",
+      "to": "若 14:6",
+      "right_column": false,
+      "where": "若二 2 右欄列「若 14:17；若一 2:21」；若 14:16-17 右欄列「若二 1-2」，未列若 14:6",
+      "basis_suggest": "經文（主題延續）；另可加若二 2→若 14:17 董思高串珠"
+    },
+    {
+      "topic": "john3-gaius",
+      "from": "若三 8",
+      "to": "瑪 10:40-42",
+      "right_column": false,
+      "where": "瑪 10:10 右欄列「若三 8」；瑪 10:40-42 右欄未列若三",
+      "basis_suggest": "經文（主題延續）；瑪 10:10 為董思高串珠"
+    },
+    {
+      "topic": "john3-gaius",
+      "from": "若三 5",
+      "to": "希 13:2",
+      "right_column": false,
+      "where": "若三 5 與希 13:2 右欄查無互列",
+      "basis_suggest": "經文（主題延續）"
+    },
+    {
+      "topic": "john3-gaius",
+      "from": "若三 11",
+      "to": "若 13:14-15",
+      "right_column": false,
+      "where": "若三 11 與若 13:14-15 右欄查無互列",
+      "basis_suggest": "推論（note 明講）"
+    },
+    {
+      "topic": "jude-faith",
+      "from": "猶 1:7",
+      "to": "創 19",
+      "right_column": true,
+      "where": "猶 1:7 右欄列「創 19；瑪 10:15；伯後 2:6-9」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "jude-faith",
+      "from": "猶 1:4、6-18",
+      "to": "伯後 2:1-18",
+      "right_column": true,
+      "where": "伯後 2:1 列「// 猶 4」、2:4「// 猶 6」、2:6「// 猶 7」、2:10「// 猶 8」、2:15「// 猶 11」、2:17「// 猶 12-13」等；猶 1:4、6、11-12 也列伯後 2",
+      "basis_suggest": "董思高串珠（平行記載）"
+    },
+    {
+      "topic": "jude-faith",
+      "from": "猶 1:5",
+      "to": "戶 14:26-35",
+      "right_column": true,
+      "where": "猶 1:5 右欄列「戶 14:26-35；格前 6:3；10:5 // 伯後 1:12」；戶 14:26 右欄列「猶 5」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "revelation-sealed",
+      "from": "默 7:3",
+      "to": "則 9:4",
+      "right_column": true,
+      "where": "默 7:3 右欄列「則 9:4」；則 9:4 右欄列「默 7:2-3」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "revelation-sealed",
+      "from": "默 7:16",
+      "to": "依 49:10",
+      "right_column": true,
+      "where": "默 7:16 右欄列「依 4:5-6；25:4-5；49:10」；依 49:10 右欄列「默 7:16」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "revelation-sealed",
+      "from": "默 7:17",
+      "to": "詠 23",
+      "right_column": false,
+      "where": "默 7:17 右欄列「21:3-4；22:3-5；依 25:8」；詠 23 右欄列「若 10:10、14」等，查無默 7:17（原已標推論，正確）",
+      "basis_suggest": "推論（保留）"
+    },
+    {
+      "topic": "revelation-seals",
+      "from": "默 6:1-8",
+      "to": "匝 6:1-8",
+      "right_column": true,
+      "where": "匝 6:1 右欄列「默 6:2-8」；默 6:2 右欄列「匝 1:8-10；6:1-3」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "revelation-seals",
+      "from": "默 6:13-14",
+      "to": "依 34:4",
+      "right_column": true,
+      "where": "默 6:13 右欄列「依 34:4」；依 34:4 右欄列「默 6:14」",
+      "basis_suggest": "董思高串珠"
+    },
+    {
+      "topic": "revelation-seals",
+      "from": "默 6:16",
+      "to": "歐 10:8",
+      "right_column": true,
+      "where": "默 6:16 右欄列「歐 10:8；依 2:10、18、19；路 23:30」；歐 10:8 右欄列「默 6:16」",
+      "basis_suggest": "董思高串珠"
+    }
+  ],
+  "url_checks": {
+    "full_site_summary": {
+      "unique_urls": 236,
+      "http_200": 236,
+      "basis": "舊 230 個 URL 沿用同一天稍早逐一下載實測（全 200；225 ccread 單章 + 4 sbbible + 1 ccread 索引）；新增 6 個 ccread 單章 URL 本輪實測 200。舊 230 個 URL 在 1e9e298 仍全部存在。",
+      "old_url_check_at": "2027-01-02T07:13:25.283Z"
+    },
+    "ccread_this_round": [
+      {
+        "key": "1john5",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_5_.html",
+        "status": 200,
+        "title": "若望一書:Chapter 5 — www.ccreadbible.org",
+        "expected_title": "若望一書:Chapter 5",
+        "title_ok": true,
+        "role": "新主題 passage source_url"
+      },
+      {
+        "key": "2john1",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/2_John_bible_Ch_1_.html",
+        "status": 200,
+        "title": "若望二書:Chapter 1 — www.ccreadbible.org",
+        "expected_title": "若望二書:Chapter 1",
+        "title_ok": true,
+        "role": "新主題 passage source_url"
+      },
+      {
+        "key": "3john1",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/3_John_bible_Ch_1_.html",
+        "status": 200,
+        "title": "若望三書:Chapter 1 — www.ccreadbible.org",
+        "expected_title": "若望三書:Chapter 1",
+        "title_ok": true,
+        "role": "新主題 passage source_url"
+      },
+      {
+        "key": "jude1",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Jude_bible_Ch_1_.html",
+        "status": 200,
+        "title": "猶達書:Chapter 1 — www.ccreadbible.org",
+        "expected_title": "猶達書:Chapter 1",
+        "title_ok": true,
+        "role": "新主題 passage source_url"
+      },
+      {
+        "key": "rev6",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_6_.html",
+        "status": 200,
+        "title": "若望默示錄:Chapter 6 — www.ccreadbible.org",
+        "expected_title": "若望默示錄:Chapter 6",
+        "title_ok": true,
+        "role": "新主題 passage source_url"
+      },
+      {
+        "key": "rev7",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Revelation_bible_Ch_7_.html",
+        "status": 200,
+        "title": "若望默示錄:Chapter 7 — www.ccreadbible.org",
+        "expected_title": "若望默示錄:Chapter 7",
+        "title_ok": true,
+        "role": "新主題 passage source_url"
+      },
+      {
+        "key": "john13",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_13_.html",
+        "status": 200,
+        "title": "若望福音:Chapter 13 — www.ccreadbible.org",
+        "expected_title": "若望福音:Chapter 13",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "john14",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_14_.html",
+        "status": 200,
+        "title": "若望福音:Chapter 14 — www.ccreadbible.org",
+        "expected_title": "若望福音:Chapter 14",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "john16",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_16_.html",
+        "status": 200,
+        "title": "若望福音:Chapter 16 — www.ccreadbible.org",
+        "expected_title": "若望福音:Chapter 16",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "john19",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_19_.html",
+        "status": 200,
+        "title": "若望福音:Chapter 19 — www.ccreadbible.org",
+        "expected_title": "若望福音:Chapter 19",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "john20",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/John_bible_Ch_20_.html",
+        "status": 200,
+        "title": "若望福音:Chapter 20 — www.ccreadbible.org",
+        "expected_title": "若望福音:Chapter 20",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "1john4",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_4_.html",
+        "status": 200,
+        "title": "若望一書:Chapter 4 — www.ccreadbible.org",
+        "expected_title": "若望一書:Chapter 4",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "matt10",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Matthew_bible_Ch_10_.html",
+        "status": 200,
+        "title": "瑪竇福音:Chapter 10 — www.ccreadbible.org",
+        "expected_title": "瑪竇福音:Chapter 10",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "heb13",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_13_.html",
+        "status": 200,
+        "title": "希伯來書:Chapter 13 — www.ccreadbible.org",
+        "expected_title": "希伯來書:Chapter 13",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "gen19",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Genesis_bible_Ch_19_.html",
+        "status": 200,
+        "title": "創世紀:Chapter 19 — www.ccreadbible.org",
+        "expected_title": "創世紀:Chapter 19",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "2pet2",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_2_.html",
+        "status": 200,
+        "title": "伯多祿後書:Chapter 2 — www.ccreadbible.org",
+        "expected_title": "伯多祿後書:Chapter 2",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "num14",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Numbers_bible_Ch_14_.html",
+        "status": 200,
+        "title": "戶籍紀:Chapter 14 — www.ccreadbible.org",
+        "expected_title": "戶籍紀:Chapter 14",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "ezek9",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Ezekiel_bible_Ch_9_.html",
+        "status": 200,
+        "title": "厄則克耳:Chapter 9 — www.ccreadbible.org",
+        "expected_title": "厄則克耳:Chapter 9",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "isa49",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Isaiah_bible_Ch_49_.html",
+        "status": 200,
+        "title": "依撒意亞:Chapter 49 — www.ccreadbible.org",
+        "expected_title": "依撒意亞:Chapter 49",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "ps23",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Psalms_bible_Ch_23_.html",
+        "status": 200,
+        "title": "聖詠集:Chapter 23 — www.ccreadbible.org",
+        "expected_title": "聖詠集:Chapter 23",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "zech6",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Zechariah_bible_Ch_6_.html",
+        "status": 200,
+        "title": "匝加利亞:Chapter 6 — www.ccreadbible.org",
+        "expected_title": "匝加利亞:Chapter 6",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "isa34",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Isaiah_bible_Ch_34_.html",
+        "status": 200,
+        "title": "依撒意亞:Chapter 34 — www.ccreadbible.org",
+        "expected_title": "依撒意亞:Chapter 34",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      },
+      {
+        "key": "hos10",
+        "url": "https://www.ccreadbible.org/chinesebible/sigao/Hosea_bible_Ch_10_.html",
+        "status": 200,
+        "title": "歐瑟亞:Chapter 10 — www.ccreadbible.org",
+        "expected_title": "歐瑟亞:Chapter 10",
+        "title_ok": true,
+        "role": "核對 crossref 經文用詞"
+      }
+    ],
+    "sbbible_this_round": [
+      {
+        "key": "rev6",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/82/6.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "rev7",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/82/7.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "jude1",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/81/1.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "zech6",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/50/6.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "1john5",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/78/5.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "1john4",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/78/4.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "2john1",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/79/1.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "3john1",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/80/1.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "john16",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/57/16.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "john19",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/57/19.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "john20",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/57/20.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "john13",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/57/13.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "john14",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/57/14.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "matt10",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/54/10.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "heb13",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/73/13.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "gen19",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/3/19.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "2pet2",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/77/2.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "num14",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/6/14.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "isa49",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/33/49.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "ps23",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/26/23.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "isa34",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/33/34.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "ezek9",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/37/9.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      },
+      {
+        "key": "hos10",
+        "url": "https://sbbible.dsbiblecentre.org/part_1/40/10.html",
+        "status": 200,
+        "role": "核對董思高右欄與經文用詞"
+      }
+    ]
+  },
+  "limitations": [
+    "本輪逐條核對新增 6 主題的 18 條 legacy crossref 與 6 條 passage note；沒有重驗舊 196 主題的 crossref 解經內容。",
+    "新增 6 主題的 passage note 為摘要，本輪核對其用詞是否源自思高；不是逐節全文註釋審查。",
+    "推論條目（默 7:17→詠 23）只確認董思高右欄未列，未查其他註釋書；保留為推論。",
+    "譯名與用詞檢查是針對新主題全文及核對經文之關鍵字比對，不是全站語言學掃描。",
+    "未修改 topics/、AGENTS.md、shared/、site/ 或其他代理檔案；結構化建議僅放在 agents/opencode/。"
+  ]
+}
