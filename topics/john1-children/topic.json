@@ -1,0 +1,51 @@
+{
+  "id": "john1-children",
+  "title": "若望一書：天主的兒女",
+  "subtitle": "公函串珠：父愛我們稱為天主兒女、世人不認識、愛弟兄不在言語",
+  "status": "review",
+  "scene": "agents/pudding/john1child-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/john1child-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望一書 3",
+      "note": "父愛我們，使我們稱為天主的兒女；世人不認識我們；愛弟兄不在言語，而在行為與真理，有財物要分享",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 1 成為天主子女",
+      "type": "經文",
+      "note": "若一3:1 稱為天主的兒女，與若1:12 接受他的人成為天主的子女相串。"
+    },
+    {
+      "title": "創世紀 4 加音與亞伯爾",
+      "type": "經文",
+      "note": "若一3:12 明提加音殺弟弟，與創4 加音殺亞伯爾相串。"
+    },
+    {
+      "title": "雅各伯書 2 信德與行為",
+      "type": "經文",
+      "note": "若一3:18 愛在行為與真理，與雅2:17 沒有行為的信德是死的相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "加音",
+    "亞伯爾"
+  ],
+  "places": [
+    "猶太鄉村"
+  ],
+  "themes": [
+    "天主的兒女",
+    "愛弟兄",
+    "分享財物",
+    "行為與真理"
+  ]
+}

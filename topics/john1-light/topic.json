@@ -1,0 +1,55 @@
+{
+  "id": "john1-light",
+  "title": "若望一書：行在光中",
+  "subtitle": "公函串珠：天主是光、認罪得赦、耶穌是代禱者",
+  "status": "review",
+  "scene": "agents/pudding/john1light-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/john1light-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "若望一書 1",
+      "note": "生命之言親眼見過、親手摸過；天主是光，毫無黑暗；行在光中彼此相通，認罪得赦",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_1_.html"
+    },
+    {
+      "ref": "若望一書 2",
+      "note": "耶穌基督是代禱者與贖罪祭；新命令是愛弟兄；不要愛世界，遵行天主旨意者永遠常存",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/1_John_bible_Ch_2_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 8 世界的光",
+      "type": "經文",
+      "note": "若一1:5 天主是光，與若8:12 耶穌說「我是世界的光」相串。"
+    },
+    {
+      "title": "若望福音 1 光照黑暗",
+      "type": "經文",
+      "note": "若一1:1-2 生命之言顯現，與若1:4-5 生命是人的光、光照黑暗相串。"
+    },
+    {
+      "title": "希伯來書 7 常活著代求",
+      "type": "經文",
+      "note": "若一2:1 耶穌是代禱者，與希7:25 他常活著為人轉求相串。"
+    }
+  ],
+  "people": [
+    "若望",
+    "耶穌"
+  ],
+  "places": [
+    "家庭教會"
+  ],
+  "themes": [
+    "天主是光",
+    "認罪",
+    "代禱者",
+    "愛弟兄"
+  ]
+}

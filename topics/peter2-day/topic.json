@@ -1,0 +1,50 @@
+{
+  "id": "peter2-day",
+  "title": "伯多祿後書：主的日子如賊",
+  "subtitle": "公函串珠：一日如千年、主的日子如賊、新天新地義德居所",
+  "status": "review",
+  "scene": "agents/pudding/pet2day-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/pet2day-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "伯多祿後書 3",
+      "note": "譏笑者問許諾在哪裡；主一日如千年、不遲延而是寬容；主的日子如賊來到，天地消逝；等候新天新地，義德居所",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Peter_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 90 一日如千年",
+      "type": "經文",
+      "note": "伯後3:8 明引「在主前一日如千年，千年如一日」，與詠90:4 相串。"
+    },
+    {
+      "title": "得撒洛尼前書 5 主的日子如賊",
+      "type": "經文",
+      "note": "伯後3:10 主的日子如賊來到，與得前5:2 同一意象相串。"
+    },
+    {
+      "title": "依撒意亞 65 新天新地",
+      "type": "經文",
+      "note": "伯後3:13 照許諾等候新天新地，與依65:17 天主造新天新地相串。"
+    }
+  ],
+  "people": [
+    "伯多祿",
+    "保祿"
+  ],
+  "places": [
+    "石屋村落"
+  ],
+  "themes": [
+    "主的日子",
+    "一日如千年",
+    "新天新地",
+    "警醒等候"
+  ]
+}

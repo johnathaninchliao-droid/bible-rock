@@ -60,6 +60,12 @@
     "status": "review"
   },
   {
+    "id": "peter2-day",
+    "title": "伯多祿後書：主的日子如賊",
+    "subtitle": "公函串珠：一日如千年、主的日子如賊、新天新地義德居所",
+    "status": "review"
+  },
+  {
     "id": "peter-heals-lame",
     "title": "伯多祿治癒瘸子",
     "subtitle": "宗徒大事錄串珠：美門口、金銀我沒有、因耶穌的名行走",
@@ -1017,6 +1023,18 @@
     "id": "john-god-is-love",
     "title": "若望一書：天主是愛",
     "subtitle": "公函串珠：天主是光、天主是愛、彼此相愛、愛在懼怕之外",
+    "status": "review"
+  },
+  {
+    "id": "john1-light",
+    "title": "若望一書：行在光中",
+    "subtitle": "公函串珠：天主是光、認罪得赦、耶穌是代禱者",
+    "status": "review"
+  },
+  {
+    "id": "john1-children",
+    "title": "若望一書：天主的兒女",
+    "subtitle": "公函串珠：父愛我們稱為天主兒女、世人不認識、愛弟兄不在言語",
     "status": "review"
   },
   {
