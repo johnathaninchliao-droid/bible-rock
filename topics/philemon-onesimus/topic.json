@@ -1,0 +1,63 @@
+{
+  "id": "philemon-onesimus",
+  "title": "費肋孟書：奴隸成弟兄",
+  "subtitle": "保祿書信串珠：敖乃息摩逃奴歸來、保祿代求、不再是奴隸而是弟兄",
+  "status": "review",
+  "scene": "agents/pudding/philemon-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/philemon-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "費肋孟書 1-7",
+      "note": "保祿為費肋孟的愛德感謝天主，你家中的教會",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philemon_bible_Ch_1_.html"
+    },
+    {
+      "ref": "費肋孟書 8-17",
+      "note": "我為在獄中所生的兒子敖乃息摩請求你，不再當奴隸而是弟兄",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philemon_bible_Ch_1_.html"
+    },
+    {
+      "ref": "費肋孟書 18-25",
+      "note": "他若虧負你，都歸在我賬上；請為我預備住所",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Philemon_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "哥羅森書 4 敖乃息摩",
+      "type": "經文",
+      "note": "哥 4:9 敖乃息摩是忠信親愛的弟兄，與提希苛同去"
+    },
+    {
+      "title": "迦拉達書 3 不分奴隸自由",
+      "type": "經文",
+      "note": "迦 3:28 不再分猶太人或希臘人，奴隸或自由人"
+    },
+    {
+      "title": "申命紀 15 釋放奴隸",
+      "type": "推論",
+      "note": "推論：申 15 釋放奴隸不可空手，與費肋孟接納敖乃息摩相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "費肋孟",
+    "敖乃息摩",
+    "阿丕雅",
+    "阿爾希頗"
+  ],
+  "places": [
+    "歌羅森"
+  ],
+  "themes": [
+    "奴隸成弟兄",
+    "代求",
+    "寬恕",
+    "愛德"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hebrews-son",
+  "title": "希伯來書：天主子超越天使",
+  "subtitle": "希伯來串珠：天主藉聖子說話、光輝的反映、天使敬拜、坐在高天右邊",
+  "status": "review",
+  "scene": "agents/pudding/hebson-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/hebson-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "希伯來書 1:1-4",
+      "note": "天主藉聖子對我們說了話，他是光輝的反映，坐在高天右邊",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_1_.html"
+    },
+    {
+      "ref": "希伯來書 1:5-9",
+      "note": "天主的眾天使都要崇拜他；你的寶座永存",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_1_.html"
+    },
+    {
+      "ref": "希伯來書 1:10-14",
+      "note": "天地都要消逝，你卻永存；天使是服役的神",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 2 你是我的兒子",
+      "type": "經文",
+      "note": "詠 2:7 你是我的兒子，我今日生了你（希 1:5 引用）"
+    },
+    {
+      "title": "聖詠 110 坐在我右邊",
+      "type": "經文",
+      "note": "詠 110:1 你坐在我右邊（希 1:13 引用）"
+    },
+    {
+      "title": "若望福音 1 聖言成血肉",
+      "type": "推論",
+      "note": "推論：若 1 聖言是天主，與希 1 聖子是天主光輝相串"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "天主聖父",
+    "天使"
+  ],
+  "places": [
+    "高天"
+  ],
+  "themes": [
+    "天主子",
+    "超越天使",
+    "光輝",
+    "寶座"
+  ]
+}

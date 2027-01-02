@@ -288,6 +288,18 @@
     "status": "review"
   },
   {
+    "id": "hebrews-priest",
+    "title": "希伯來書：大司祭耶穌",
+    "subtitle": "希伯來串珠：體恤軟弱的大司祭、曠野安息、坦然到恩寵寶座前",
+    "status": "review"
+  },
+  {
+    "id": "hebrews-son",
+    "title": "希伯來書：天主子超越天使",
+    "subtitle": "希伯來串珠：天主藉聖子說話、光輝的反映、天使敬拜、坐在高天右邊",
+    "status": "review"
+  },
+  {
     "id": "calming-storm",
     "title": "平息風浪",
     "subtitle": "三福音串珠：夜海風暴、耶穌斥責風浪、門徒驚奇",
@@ -981,6 +993,12 @@
     "id": "vineyard-workers",
     "title": "葡萄園工人比喻",
     "subtitle": "瑪竇福音串珠：清晨雇工、一德納、最後的將成為最先的、園主的慷慨",
+    "status": "review"
+  },
+  {
+    "id": "philemon-onesimus",
+    "title": "費肋孟書：奴隸成弟兄",
+    "subtitle": "保祿書信串珠：敖乃息摩逃奴歸來、保祿代求、不再是奴隸而是弟兄",
     "status": "review"
   },
   {
