@@ -1,0 +1,60 @@
+{
+  "id": "titus-elders",
+  "title": "弟鐸書：克里特的長老",
+  "subtitle": "保祿書信串珠：留弟鐸在克里特整頓，各城設立長老；監督無可指摘、堅守真道",
+  "status": "review",
+  "scene": "agents/pudding/tituselders-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/tituselders-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟鐸書 1:1-4",
+      "note": "保祿致真子弟鐸，盼望永生",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_1_.html"
+    },
+    {
+      "ref": "弟鐸書 1:5-9",
+      "note": "留你在克里特整頓未完之事，各城設立長老；監督無可指摘、不任性、不暴躁、愛善好客",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_1_.html"
+    },
+    {
+      "ref": "弟鐸書 1:10-16",
+      "note": "許多人不服從、空談欺騙，須嚴加責斥，使信德健全",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "弟茂德前書 3 監督資格",
+      "type": "經文",
+      "note": "弟前 3:1-7 監督須無可指摘、善於教導、好好管理家庭"
+    },
+    {
+      "title": "宗徒大事錄 14 各教會設立長老",
+      "type": "經文",
+      "note": "宗 14:23 在各教會設立長老，祈禱禁食交託給主"
+    },
+    {
+      "title": "宗徒大事錄 27 克里特航行",
+      "type": "推論",
+      "note": "推論：宗 27 保祿押解途中經克里特，與鐸 1 留弟鐸在克里特相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟鐸"
+  ],
+  "places": [
+    "克里特"
+  ],
+  "themes": [
+    "長老",
+    "監督",
+    "整頓",
+    "真道"
+  ]
+}

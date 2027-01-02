@@ -1,0 +1,60 @@
+{
+  "id": "titus-grace",
+  "title": "弟鐸書：恩寵教導",
+  "subtitle": "保祿書信串珠：救主恩寵顯現教導棄絕不虔敬；重生洗禮、聖神更新、因恩寵成義",
+  "status": "review",
+  "scene": "agents/pudding/titusgrace-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/titusgrace-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟鐸書 2:1-10",
+      "note": "老年人、老年婦女、青年、僕人各守本分，使天主道理受光榮",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_2_.html"
+    },
+    {
+      "ref": "弟鐸書 2:11-15",
+      "note": "天主救主恩寵已顯現，教導棄絕不虔敬，期待光榮希望",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_2_.html"
+    },
+    {
+      "ref": "弟鐸書 3:1-8",
+      "note": "不是因正義行為，而是照慈悲，藉重生洗禮與聖神更新得救",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Titus_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "若望福音 3 由水和聖神重生",
+      "type": "經文",
+      "note": "若 3:5 人不由水和聖神而生，不能進天主國"
+    },
+    {
+      "title": "厄弗所書 2 因恩寵得救",
+      "type": "經文",
+      "note": "弗 2:8-9 得救是恩寵，藉著信德，不是出於行為"
+    },
+    {
+      "title": "羅馬書 6 受洗歸入基督",
+      "type": "推論",
+      "note": "推論：羅 6 受洗與基督同死同活，與鐸 3 重生洗禮相串"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟鐸"
+  ],
+  "places": [
+    "克里特"
+  ],
+  "themes": [
+    "恩寵",
+    "重生洗禮",
+    "聖神更新",
+    "成義"
+  ]
+}

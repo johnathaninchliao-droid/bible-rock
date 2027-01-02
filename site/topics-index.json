@@ -336,6 +336,12 @@
     "status": "review"
   },
   {
+    "id": "timothy2-race",
+    "title": "弟茂德後書：打完美好的仗",
+    "subtitle": "保祿書信串珠：澆奠、打完美好的仗、跑完賽程、正義冠冕；帶馬爾谷來，他對傳道有用",
+    "status": "review"
+  },
+  {
     "id": "timothy2-scripture",
     "title": "弟茂德後書：末世與聖經",
     "subtitle": "保祿書信串珠：末世危險日子人只愛自己；聖經全是天主默感的，為教導有益",
@@ -345,6 +351,18 @@
     "id": "timothy2-soldier",
     "title": "弟茂德後書：精兵與器皿",
     "subtitle": "保祿書信串珠：基督精兵、按規則競賽、勞苦農夫；大戶人家金銀器皿作貴重用途",
+    "status": "review"
+  },
+  {
+    "id": "titus-elders",
+    "title": "弟鐸書：克里特的長老",
+    "subtitle": "保祿書信串珠：留弟鐸在克里特整頓，各城設立長老；監督無可指摘、堅守真道",
+    "status": "review"
+  },
+  {
+    "id": "titus-grace",
+    "title": "弟鐸書：恩寵教導",
+    "subtitle": "保祿書信串珠：救主恩寵顯現教導棄絕不虔敬；重生洗禮、聖神更新、因恩寵成義",
     "status": "review"
   },
   {

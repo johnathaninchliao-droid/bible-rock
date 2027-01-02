@@ -1,0 +1,62 @@
+{
+  "id": "timothy2-race",
+  "title": "弟茂德後書：打完美好的仗",
+  "subtitle": "保祿書信串珠：澆奠、打完美好的仗、跑完賽程、正義冠冕；帶馬爾谷來，他對傳道有用",
+  "status": "review",
+  "scene": "agents/pudding/tim2race-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/tim2race-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "弟茂德後書 4:1-5",
+      "note": "務要宣講真道，不論順境逆境；作傳福音者工作",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_4_.html"
+    },
+    {
+      "ref": "弟茂德後書 4:6-8",
+      "note": "我已被澆奠，離世時期已近；打完美好的仗，跑完賽程，守住信德；正義冠冕已為我預備",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_4_.html"
+    },
+    {
+      "ref": "弟茂德後書 4:9-18",
+      "note": "眾人離棄，唯主站在我旁邊；帶馬爾谷來，他對傳道有用；外氅與書卷帶來",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/2_Timothy_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "斐理伯書 3 向著標竿直跑",
+      "type": "經文",
+      "note": "斐 3:13-14 忘記背後，向著標竿直跑，為得天主召叫的獎品"
+    },
+    {
+      "title": "格林多前書 9 賽跑奪冠",
+      "type": "經文",
+      "note": "格前 9:24-25 賽跑得不朽冠冕"
+    },
+    {
+      "title": "宗徒大事錄 15 馬爾谷的轉折",
+      "type": "經文",
+      "note": "宗 15:37-39 馬爾谷曾離開，保祿與巴爾納伯分開；如今馬爾谷有用"
+    }
+  ],
+  "people": [
+    "保祿",
+    "弟茂德",
+    "馬爾谷",
+    "路加"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "澆奠",
+    "美好的仗",
+    "賽程",
+    "正義冠冕"
+  ]
+}
