@@ -194,6 +194,7 @@
   ],
   "status": "review",
   "scene": "agents/pudding/loaves-and-fishes-scene.webp",
+  "scene2": "agents/pudding/loaves-and-fishes-scene2.webp",
   "tools": [
     {
       "label": "串珠探索器",
