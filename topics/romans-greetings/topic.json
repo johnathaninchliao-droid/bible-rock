@@ -1,0 +1,53 @@
+{
+  "id": "romans-greetings",
+  "title": "羅馬書：問安與斐貝",
+  "subtitle": "保祿書信串珠：推薦女執事斐貝，逐一問安眾聖徒，天主快要踏碎撒殫在你們腳下",
+  "status": "review",
+  "scene": "agents/pudding/greetings-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/greetings-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 16:1-16",
+      "note": "推薦堅革勒教會女執事斐貝；問候普黎史拉阿桂拉與眾聖徒",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_16_.html"
+    },
+    {
+      "ref": "羅馬書 16:17-27",
+      "note": "提防製造分裂的人；賜平安的天主快要踏碎撒殫在你們腳下",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_16_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 3:15 踏碎蛇頭",
+      "type": "經文",
+      "note": "羅 16:20 踏碎撒殫呼應創 3:15 女人的後裔踏碎蛇頭"
+    },
+    {
+      "title": "宗徒大事錄 18 阿桂拉普黎史拉",
+      "type": "經文",
+      "note": "宗 18 記阿桂拉與普黎史拉在格林多接待保祿，羅 16 問候他們在羅馬的家"
+    }
+  ],
+  "people": [
+    "保祿",
+    "斐貝",
+    "普黎史拉",
+    "阿桂拉"
+  ],
+  "places": [
+    "羅馬",
+    "堅革勒"
+  ],
+  "themes": [
+    "問安",
+    "斐貝",
+    "眾聖徒",
+    "踏碎撒殫"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "romans-plans",
+  "title": "羅馬書：保祿的計劃",
+  "subtitle": "保祿書信串珠：基督彼此接納，保祿計劃經羅馬往西班牙，先送募捐到耶路撒冷",
+  "status": "review",
+  "scene": "agents/pudding/plans-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/plans-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 15:1-13",
+      "note": "堅強的人應扶助軟弱；基督接納你們，你們也彼此接納",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_15_.html"
+    },
+    {
+      "ref": "羅馬書 15:14-33",
+      "note": "保祿計劃往西班牙，路過羅馬；先把馬其頓與阿哈雅的募捐送到耶路撒冷",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_15_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 52:15 未聽聞的要看見",
+      "type": "經文",
+      "note": "羅 15:21 引依 52:15，未聽到他的人將要看見，保祿往未傳之地"
+    },
+    {
+      "title": "宗徒大事錄 19:21 必須看看羅馬",
+      "type": "經文",
+      "note": "保祿早定意經馬其頓阿哈雅到耶路撒冷，之後必須看看羅馬"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬",
+    "耶路撒冷",
+    "西班牙",
+    "馬其頓",
+    "阿哈雅"
+  ],
+  "themes": [
+    "彼此接納",
+    "保祿的計劃",
+    "西班牙",
+    "募捐"
+  ]
+}

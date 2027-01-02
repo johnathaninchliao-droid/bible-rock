@@ -1,0 +1,49 @@
+{
+  "id": "romans-weak-strong",
+  "title": "羅馬書：軟弱與堅強",
+  "subtitle": "保祿書信串珠：接納信德軟弱的人，不為飲食絆倒弟兄，天主的國在於正義平安喜樂",
+  "status": "review",
+  "scene": "agents/pudding/weakstrong-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/weakstrong-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "羅馬書 14:1-12",
+      "note": "接納信德軟弱的人，不判斷弟兄；我們或生或死，都是屬於主",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_14_.html"
+    },
+    {
+      "ref": "羅馬書 14:13-23",
+      "note": "不放絆腳石在弟兄前；天主的國不在於吃喝，而在於正義、平安與喜樂",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Romans_bible_Ch_14_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "格林多前書 8 祭偶像的食物",
+      "type": "經文",
+      "note": "格前 8 論知識使人傲慢愛德建樹人，不使軟弱弟兄跌倒，與羅 14 飲食爭論相應"
+    },
+    {
+      "title": "瑪竇福音 18:6-7 絆倒小子",
+      "type": "推論",
+      "note": "耶穌警告使小子跌倒的嚴重性，與羅 14 不絆倒弟兄互相呼應"
+    }
+  ],
+  "people": [
+    "保祿"
+  ],
+  "places": [
+    "羅馬"
+  ],
+  "themes": [
+    "軟弱與堅強",
+    "接納弟兄",
+    "不絆倒人",
+    "天主的國"
+  ]
+}
