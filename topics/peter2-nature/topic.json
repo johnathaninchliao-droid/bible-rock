@@ -32,6 +32,46 @@
       "title": "弟茂德後書 3 聖經默感",
       "type": "經文",
       "note": "伯後1:20-21 先知預言由聖神推動，與弟後3:16 相串"
+    },
+    {
+      "from": "伯後 1:3",
+      "to": "弗 3:16-19",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯後 1 右欄：1:3 → 弗 3:16-19。認識基督得生命虔敬恩惠，串到因信德基督住在心中、充滿天主的豐富。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/77/1.html"
+    },
+    {
+      "from": "伯後 1:4",
+      "to": "智 2:23／格後 3:18",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯後 1 右欄：1:4 → 智 2:23／格後 3:18。分受天主性體，串到天主造人不死不滅、按自己本性肖像，以及反映主光榮、漸漸變成同一肖像。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/77/1.html"
+    },
+    {
+      "from": "伯後 1:5",
+      "to": "迦 5:22",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯後 1 右欄：1:5 → 迦 5:22。信德加毅力知識，串到聖神果實是仁愛喜樂平安忍耐良善溫和節制。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/77/1.html"
+    },
+    {
+      "from": "伯後 1:10",
+      "to": "得後 1:11／若一 3:6",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯後 1 右欄：1:10 → 得後 1:11／若一 3:6。使蒙召被選堅定不移，串到天主使你們相稱召叫，以及住在他內的不犯罪。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/77/1.html"
+    },
+    {
+      "from": "伯後 1:19",
+      "to": "路 1:78／默 2:28",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高伯後 1 右欄：1:19 → 路 1:78／默 2:28。先知話如暗中燈、晨星升起，串到旭日由高天眷顧，以及賜給得勝者晨星。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/77/1.html"
     }
   ],
   "people": [
@@ -46,5 +86,6 @@
     "信德加德行",
     "變像見證",
     "寶貴許諾"
-  ]
+  ],
+  "scene2": "agents/pudding/pet2nature-scene2.webp"
 }
