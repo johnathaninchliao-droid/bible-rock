@@ -4,6 +4,7 @@
   "subtitle": "三福音串珠：革責瑪尼、俯伏祈禱、門徒睡著",
   "status": "review",
   "scene": "agents/pudding/gethsemane-scene.webp",
+  "scene2": "agents/pudding/gethsemane-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",

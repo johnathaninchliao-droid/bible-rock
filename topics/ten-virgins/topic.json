@@ -4,6 +4,7 @@
   "subtitle": "瑪竇福音串珠：提燈迎接新郎、五個明智五個糊塗、半夜呼聲、你們要醒寤",
   "status": "review",
   "scene": "agents/pudding/virgins-scene.webp",
+  "scene2": "agents/pudding/virgins-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",

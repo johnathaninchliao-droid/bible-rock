@@ -4,6 +4,7 @@
   "subtitle": "保祿書信串珠：天主在基督內以天上各種屬神的福分祝福我們；揀選、預定、印記",
   "status": "review",
   "scene": "agents/pudding/ephblessing-scene.webp",
+  "scene2": "agents/pudding/ephblessing-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",
@@ -37,6 +38,46 @@
       "title": "哥羅森書 1 基督為首",
       "type": "經文",
       "note": "哥 1:18 基督是身體——教會的頭；弗 1:22-23 天主使基督作教會的頭"
+    },
+    {
+      "from": "弗 1:4",
+      "to": "若 17:24；伯前 1:20",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 1 右欄：1:4 → 若 17:24、伯前 1:20。創世以前在基督內揀選我們，串到子在創世以前已蒙父愛、基督在創世以前已被預定。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/1.html"
+    },
+    {
+      "from": "弗 1:7",
+      "to": "哥 1:13-14",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高弗 1 右欄：1:7 → 哥 1:13-14。藉愛子的血得救贖、罪過赦免，與哥羅森書遷入愛子國度、得蒙救贖平行對照。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/1.html"
+    },
+    {
+      "from": "弗 1:10",
+      "to": "迦 4:4；哥 1:16,20",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 1 右欄：1:10 → 迦 4:4、哥 1:16、20。時期一滿萬有總歸基督元首，串到時期一滿天主派遣子，及萬有藉祂受造、藉祂與天主和好。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/1.html"
+    },
+    {
+      "from": "弗 1:13",
+      "to": "格後 1:22；宗 2:33",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 1 右欄：1:13 → 格後 1:22、宗 2:33。受恩許聖神的印證，串到天主在我們身上傅油、賜聖神作抵押，及五旬節聖神傾注。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/1.html"
+    },
+    {
+      "from": "弗 1:20-22",
+      "to": "聖詠 8:6；格前 15:24-25；斐 2:9",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 1 右欄：1:20-22 → 詠 8:6、格前 15:24-25、斐 2:9。萬有置於祂腳下、坐在天主右邊，串到聖詠與基督必須為王、名號超乎一切名號。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/1.html"
     }
   ],
   "people": [

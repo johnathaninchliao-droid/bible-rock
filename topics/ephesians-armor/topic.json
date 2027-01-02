@@ -4,6 +4,7 @@
   "subtitle": "保祿書信串珠：穿上天主的全副軍裝、抵抗魔鬼的陰謀、站穩",
   "status": "review",
   "scene": "agents/pudding/ephesians-scene.webp",
+  "scene2": "agents/pudding/ephesians-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",
@@ -37,6 +38,46 @@
       "title": "士兵圖像的來源",
       "type": "推論",
       "note": "推論：保祿寫信時身邊有羅馬士兵看守，軍裝比喻可能取材眼前所見，是推論，非經文原話"
+    },
+    {
+      "from": "弗 6:11",
+      "to": "羅 13:12；雅 4:7；伯前 5:8-9",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 6 右欄：6:11 → 羅 13:12、雅 4:7、伯前 5:8-9。穿上天主全副武裝抵抗魔鬼，串到穿上光明武器、服從天主抵抗魔鬼、醒寤抵抗咆哮的獅子。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/6.html"
+    },
+    {
+      "from": "弗 6:14",
+      "to": "依 11:5；智 5:19",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 6 右欄：6:14 → 依 11:5、智 5:19。用真理作帶束腰、穿正義作甲，串到默西亞以正義作腰帶，及天主以正義作護心甲。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/6.html"
+    },
+    {
+      "from": "弗 6:15",
+      "to": "依 52:7",
+      "relation": "舊約預像",
+      "basis": "董思高串珠",
+      "note": "董思高弗 6 右欄：6:15 → 依 52:7。以和平福音作鞋，串到山上報喜訊者佳美的腳步，宣報和平與救恩。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/6.html"
+    },
+    {
+      "from": "弗 6:17",
+      "to": "希 4:12",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 6 右欄：6:17 → 希 4:12。拿聖神作利劍即天主的話，串到天主的話比雙刃劍更銳利。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/6.html"
+    },
+    {
+      "from": "弗 6:18",
+      "to": "路 18:1；哥 4:2-4",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高弗 6 右欄：6:18 → 路 18:1、哥 4:2-4。時時靠聖神祈禱醒寤不倦，串到常祈禱不可灰心，及恆心祈禱、醒寤感恩。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/64/6.html"
     }
   ],
   "people": [

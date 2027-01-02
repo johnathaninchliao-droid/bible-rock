@@ -4,6 +4,7 @@
   "subtitle": "路加獨有串珠：管家減債交友、不能事奉天主又事奉錢財、富翁門口拉匝祿",
   "status": "review",
   "scene": "agents/pudding/richlazarus-scene.webp",
+  "scene2": "agents/pudding/richlazarus-scene2.webp",
   "tools": [
     {
       "label": "串珠工具與覆蓋表",
@@ -22,6 +23,46 @@
       "title": "亞毛斯 6 安逸者的禍",
       "type": "推論",
       "note": "推論：亞6責備躺象牙床、宴樂飲酒卻不關心若瑟災難的安逸者，與富翁奢華不顧門口窮人相呼應，屬主題推論，非經文直接引用"
+    },
+    {
+      "from": "路 16:9",
+      "to": "德 29:15",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 16 右欄：16:9 → 德 29:15。用不義的錢財交結朋友，串到德訓篇施捨如把寶藏存放在至高者那裏，錢財用在人身上才留得住。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/16.html"
+    },
+    {
+      "from": "路 16:10",
+      "to": "路 19:17；瑪 25:21",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高路 16 右欄：16:10 → 19:17、瑪 25:21。在小事上忠信，串到十個明納與塔冷通比喻中「良善忠信的僕人」，小事忠信才託付大事。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/16.html"
+    },
+    {
+      "from": "路 16:13",
+      "to": "瑪 6:24",
+      "relation": "平行記載",
+      "basis": "董思高串珠",
+      "note": "董思高路 16 右欄：16:13 → 瑪 6:24。不能事奉天主而又事奉錢財，與山中聖訓同一句話平行對照。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/16.html"
+    },
+    {
+      "from": "路 16:25",
+      "to": "路 6:24-25",
+      "relation": "同卷互參",
+      "basis": "董思高串珠",
+      "note": "董思高路 16 右欄：16:25 → 6:24-25。富翁生前享盡福，串到真福八端後「你們富有的有禍了、飽飫的有禍了」。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/16.html"
+    },
+    {
+      "from": "路 16:29-31",
+      "to": "路 24:27,44；若 5:46-47",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 16 右欄：16:29-31 → 24:27、44、若 5:46-47。有梅瑟及先知聽從就夠，串到復活主講解梅瑟與先知所載、梅瑟曾寫過祂。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/16.html"
     }
   ],
   "people": [
