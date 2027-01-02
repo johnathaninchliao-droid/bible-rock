@@ -1,0 +1,55 @@
+{
+  "id": "ephesians-unity",
+  "title": "厄弗所書：合一與新人",
+  "subtitle": "保祿書信串珠：一個身體、一個聖神；脫去舊人，穿上新人",
+  "status": "review",
+  "scene": "agents/pudding/ephunity-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephunity-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "厄弗所書 4:1-16",
+      "note": "勉力保持聖神的合一，一個身體；基督升天賜下恩賜",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_4_.html"
+    },
+    {
+      "ref": "厄弗所書 4:17-32",
+      "note": "脫去舊人穿上新人，不可使天主的聖神憂鬱",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "聖詠 68 升上高天",
+      "type": "經文",
+      "note": "詠 68:19 你升上高天，擄獲俘虜；弗 4:8 引此說基督升天賜人恩賜"
+    },
+    {
+      "title": "格林多前書 12 一個身體",
+      "type": "經文",
+      "note": "格前 12 眾肢體同屬一個身體；弗 4:4 一個身體、一個聖神"
+    },
+    {
+      "title": "哥羅森書 3 穿上新人",
+      "type": "經文",
+      "note": "哥 3:9-10 脫去舊人穿上新人；弗 4:22-24 同一勸勉"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄弗所信友"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "聖神的合一",
+    "一個身體",
+    "脫去舊人",
+    "穿上新人"
+  ]
+}

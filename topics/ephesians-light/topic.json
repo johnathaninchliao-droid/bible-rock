@@ -1,0 +1,55 @@
+{
+  "id": "ephesians-light",
+  "title": "厄弗所書：光明之子",
+  "subtitle": "保祿書信串珠：效法天主如蒙愛的兒女；你們是光明之子；夫妻的奧秘",
+  "status": "review",
+  "scene": "agents/pudding/ephlight-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephlight-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "厄弗所書 5:1-20",
+      "note": "效法天主，你們從前是黑暗，現今在主內是光明",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_5_.html"
+    },
+    {
+      "ref": "厄弗所書 5:21-33",
+      "note": "夫妻奧秘：丈夫愛妻子如基督愛教會",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_5_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "創世紀 2 二人一體",
+      "type": "經文",
+      "note": "創 2:24 二人成為一體；弗 5:31 引此論夫妻奧秘"
+    },
+    {
+      "title": "若望福音 8 世界之光",
+      "type": "經文",
+      "note": "若 8:12 我是世界的光；弗 5:8 你們在主內是光明"
+    },
+    {
+      "title": "得撒洛尼前書 5 光明之子",
+      "type": "經文",
+      "note": "得前 5:5 你們都是光明之子；弗 5:8 行事要像光明之子"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄弗所信友"
+  ],
+  "places": [
+    "厄弗所"
+  ],
+  "themes": [
+    "光明之子",
+    "效法天主",
+    "夫妻奧秘",
+    "基督愛教會"
+  ]
+}

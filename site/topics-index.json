@@ -42,9 +42,27 @@
     "status": "review"
   },
   {
+    "id": "ephesians-light",
+    "title": "厄弗所書：光明之子",
+    "subtitle": "保祿書信串珠：效法天主如蒙愛的兒女；你們是光明之子；夫妻的奧秘",
+    "status": "review"
+  },
+  {
+    "id": "ephesians-unity",
+    "title": "厄弗所書：合一與新人",
+    "subtitle": "保祿書信串珠：一個身體、一個聖神；脫去舊人，穿上新人",
+    "status": "review"
+  },
+  {
     "id": "ephesians-grace",
     "title": "厄弗所書：因恩寵得救",
     "subtitle": "保祿書信串珠：你們得救是藉恩寵；拆毀中間的牆垣，猶太人與外邦人合而為一",
+    "status": "review"
+  },
+  {
+    "id": "ephesians-mystery",
+    "title": "厄弗所書：奧秘的啟示",
+    "subtitle": "保祿書信串珠：我是為你們外邦人作基督耶穌的囚犯；外邦人同為承繼者、同屬一個身體",
     "status": "review"
   },
   {

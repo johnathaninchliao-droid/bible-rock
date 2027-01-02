@@ -1,0 +1,56 @@
+{
+  "id": "ephesians-mystery",
+  "title": "厄弗所書：奧秘的啟示",
+  "subtitle": "保祿書信串珠：我是為你們外邦人作基督耶穌的囚犯；外邦人同為承繼者、同屬一個身體",
+  "status": "review",
+  "scene": "agents/pudding/ephmystery-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/ephmystery-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "厄弗所書 3:1-13",
+      "note": "保祿為外邦人作基督的囚犯，奧秘啟示：外邦人同為承繼者",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_3_.html"
+    },
+    {
+      "ref": "厄弗所書 3:14-21",
+      "note": "屈膝祈禱，願基督住在心中，認識超越知識的愛",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Ephesians_bible_Ch_3_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "依撒意亞 49 萬民之光",
+      "type": "經文",
+      "note": "依 49:6 使你作萬民的光明；弗 3:6 外邦人藉福音同為承繼者"
+    },
+    {
+      "title": "宗徒大事錄 9 揀選的器皿",
+      "type": "經文",
+      "note": "宗 9:15 保祿是揀選的器皿，要把主名帶到外邦人前；弗 3:7-8 他領受這恩寵"
+    },
+    {
+      "title": "哥羅森書 1 奧秘基督",
+      "type": "經文",
+      "note": "哥 1:27 這奧秘就是基督在你們中；弗 3:4 讀了可明瞭基督的奧秘"
+    }
+  ],
+  "people": [
+    "保祿",
+    "厄弗所信友"
+  ],
+  "places": [
+    "厄弗所",
+    "羅馬"
+  ],
+  "themes": [
+    "奧秘啟示",
+    "同為承繼者",
+    "基督的囚犯",
+    "超越知識的愛"
+  ]
+}
