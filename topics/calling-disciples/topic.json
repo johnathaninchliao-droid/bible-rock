@@ -47,6 +47,46 @@
       "title": "十二宗徒名單",
       "type": "經文",
       "note": "瑪10、谷3、路6 揀選十二人延續召叫"
+    },
+    {
+      "from": "瑪 4:18",
+      "to": "瑪 13:47-50",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 4 右欄：4:18 → 瑪 13:47-50。伯多祿與安德肋在海裏撒網，串到天國好像撒在海裏的網、網羅各種魚，滿了拉上岸來揀選好魚。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/4.html"
+    },
+    {
+      "from": "瑪 4:20",
+      "to": "瑪 8:19-22；瑪 19:27",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高瑪 4 右欄：4:20 → 瑪 8:19-22、19:27。他們立刻捨下網跟隨耶穌，串到跟隨的人子連枕頭的地方也沒有，及伯多祿說我們捨棄了一切跟隨了你、將來我們要得到什麼。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/54/4.html"
+    },
+    {
+      "from": "路 5:4",
+      "to": "若 21:1-6",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 5 右欄：5:4 → 若 21:1-6。耶穌叫西滿划到深處撒網捕魚，串到復活後在提庇黎雅海邊，門徒整夜毫無所獲、照他的話撒網便拉不上來魚多。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/5.html"
+    },
+    {
+      "from": "路 5:8",
+      "to": "瑪 8:8",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 5 右欄：5:8 → 瑪 8:8。西滿伯多祿跪伏說主請你離開我、因為我是個罪人，串到百夫長說主我不堪當你到我舍下來、只要你說一句話。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/5.html"
+    },
+    {
+      "from": "路 5:10",
+      "to": "若 21:15-17,19",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 5 右欄：5:10 → 若 21:15-17,19。耶穌對西滿說從今以後你要做捕人的漁夫，串到復活後三次問你愛我嗎、囑咐牧放我的羊群，並說跟隨我。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/5.html"
     }
   ],
   "people": [
@@ -62,5 +102,6 @@
   "themes": [
     "跟隨",
     "漁人的漁夫"
-  ]
+  ],
+  "scene2": "agents/pudding/calling-scene2.webp"
 }

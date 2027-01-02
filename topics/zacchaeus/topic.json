@@ -32,6 +32,46 @@
       "title": "還四倍與出谷紀賠償",
       "type": "經文",
       "note": "出 22 偷竊賠償四倍五倍，匝凱還四倍顯示悔改具體化"
+    },
+    {
+      "from": "路 19:7",
+      "to": "路 15:2",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 19 右欄：19:7 → 路 15:2。眾人竊竊私議耶穌竟到有罪的人那裏投宿，串到法利塞人與經師抱怨他接待罪人、又同他們吃飯。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/19.html"
+    },
+    {
+      "from": "路 19:8",
+      "to": "撒下 12:6",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 19 右欄：19:8 → 撒下 12:6。匝凱許諾欺騙過誰就以四倍賠償，串到納堂比喻中達味判那富人應四倍償還所奪的母羊。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/19.html"
+    },
+    {
+      "from": "路 19:9",
+      "to": "瑪 21:31",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 19 右欄：19:9 → 瑪 21:31。耶穌說今天救恩臨到了這一家、匝凱也是亞巴郎之子，串到稅吏和娼妓要在司祭長與長老以先進入天主的國。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/19.html"
+    },
+    {
+      "from": "路 19:10",
+      "to": "路 15:6,9",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 19 右欄：19:10 → 路 15:6,9。人子來尋找及拯救迷失了的人，串到亡羊與失錢比喻中找回失物時與朋友鄰人一同喜樂。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/19.html"
+    },
+    {
+      "from": "路 19:10",
+      "to": "路 15:24,32",
+      "relation": "主題呼應",
+      "basis": "董思高串珠",
+      "note": "董思高路 19 右欄：19:10 → 路 15:24,32。人子來尋找及拯救迷失了的人，串到浪子比喻父親說這兒子死而復生、失而復得，應當歡宴喜樂。",
+      "source_url": "https://sbbible.dsbiblecentre.org/part_1/56/19.html"
     }
   ],
   "people": [
@@ -46,5 +86,6 @@
     "救恩",
     "悔改",
     "尋找迷失的人"
-  ]
+  ],
+  "scene2": "agents/pudding/zacchaeus-scene2.webp"
 }
