@@ -312,6 +312,12 @@
     "status": "review"
   },
   {
+    "id": "hebrews-outside",
+    "title": "希伯來書：走出營外",
+    "subtitle": "希伯來串珠：耶穌在營外受苦、走出營外就近他、獻讚頌祭、行善分享",
+    "status": "review"
+  },
+  {
     "id": "hebrews-melchizedek",
     "title": "希伯來書：默基瑟德",
     "subtitle": "希伯來串珠：撒冷王默基瑟德獻餅酒祝福亞巴郎、亞巴郎獻什一、耶穌照默基瑟德品位永為司祭",
@@ -1077,6 +1083,18 @@
     "id": "james-faith-works",
     "title": "雅各伯書：信德與行為",
     "subtitle": "公函串珠：沒有行為的信德是死的、舌頭如船舵小火、亞巴郎因行為成義",
+    "status": "review"
+  },
+  {
+    "id": "james-tongue",
+    "title": "雅各伯書：舌頭與謙遜",
+    "subtitle": "公函串珠：舌頭如船舵小火、智慧溫良、親近天主、謙遜得高舉",
+    "status": "review"
+  },
+  {
+    "id": "james-trials",
+    "title": "雅各伯書：試煉與智慧",
+    "subtitle": "公函串珠：試煉生忍耐、求智慧、鏡子聽道行道、照顧孤兒寡婦",
     "status": "review"
   },
   {

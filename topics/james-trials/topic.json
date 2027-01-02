@@ -1,0 +1,49 @@
+{
+  "id": "james-trials",
+  "title": "雅各伯書：試煉與智慧",
+  "subtitle": "公函串珠：試煉生忍耐、求智慧、鏡子聽道行道、照顧孤兒寡婦",
+  "status": "review",
+  "scene": "agents/pudding/jamtrials-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/jamtrials-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "雅各伯書 1",
+      "note": "試煉生忍耐，缺乏智慧向天主求；聽道要行道，如鏡子照後不忘；純潔宗教是照顧孤兒寡婦",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_1_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "箴言 2 尋求智慧",
+      "type": "推論",
+      "note": "推論：箴2 尋求智慧如尋寶，與雅1:5 求智慧相串，屬解經推論"
+    },
+    {
+      "title": "瑪竇福音 7 建在磐石上",
+      "type": "推論",
+      "note": "推論：聽道行道與瑪7 聽話實行相串"
+    },
+    {
+      "title": "依撒意亞 58 真齋戒",
+      "type": "推論",
+      "note": "推論：照顧孤兒寡婦與依58 分享餅食相串"
+    }
+  ],
+  "people": [
+    "雅各伯"
+  ],
+  "places": [
+    "散居的十二支派"
+  ],
+  "themes": [
+    "試煉忍耐",
+    "求智慧",
+    "聽道行道",
+    "照顧孤兒寡婦"
+  ]
+}

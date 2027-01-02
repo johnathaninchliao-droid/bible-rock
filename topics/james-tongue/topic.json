@@ -1,0 +1,55 @@
+{
+  "id": "james-tongue",
+  "title": "雅各伯書：舌頭與謙遜",
+  "subtitle": "公函串珠：舌頭如船舵小火、智慧溫良、親近天主、謙遜得高舉",
+  "status": "review",
+  "scene": "agents/pudding/jamtongue-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/jamtongue-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "雅各伯書 3",
+      "note": "舌頭雖小如船舵、小火燒大林；天上智慧清潔和平溫良",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_3_.html"
+    },
+    {
+      "ref": "雅各伯書 4",
+      "note": "順服天主、抗拒魔鬼、親近天主他必親近你們；謙遜得高舉",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/James_bible_Ch_4_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "箴言 18 生死在舌頭權下",
+      "type": "經文",
+      "note": "箴18:21 生死操在舌頭手中，與雅3 舌頭之火相串"
+    },
+    {
+      "title": "箴言 3 天主抗拒驕傲",
+      "type": "經文",
+      "note": "雅4:6 引用箴3:34 天主抗拒驕傲人，賜恩謙遜人"
+    },
+    {
+      "title": "瑪竇福音 5 溫良的人",
+      "type": "推論",
+      "note": "推論：天上智慧溫良與瑪5 溫良有福相串"
+    }
+  ],
+  "people": [
+    "雅各伯"
+  ],
+  "places": [
+    "港口",
+    "樹林"
+  ],
+  "themes": [
+    "舌頭",
+    "謙遜",
+    "親近天主",
+    "天上智慧"
+  ]
+}

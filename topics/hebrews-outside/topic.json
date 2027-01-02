@@ -1,0 +1,51 @@
+{
+  "id": "hebrews-outside",
+  "title": "希伯來書：走出營外",
+  "subtitle": "希伯來串珠：耶穌在營外受苦、走出營外就近他、獻讚頌祭、行善分享",
+  "status": "review",
+  "scene": "agents/pudding/heboutside-scene.webp",
+  "tools": [
+    {
+      "label": "串珠工具與覆蓋表",
+      "href": "agents/pudding/heboutside-tools.html"
+    }
+  ],
+  "passages": [
+    {
+      "ref": "希伯來書 13",
+      "note": "弟兄友愛、款待客旅；耶穌在城門外受苦，我們走出營外就近他，獻讚頌祭，行善與分享",
+      "source_url": "https://www.ccreadbible.org/chinesebible/sigao/Hebrews_bible_Ch_13_.html"
+    }
+  ],
+  "crossrefs": [
+    {
+      "title": "肋未紀 16 贖罪祭牲在營外焚燒",
+      "type": "經文",
+      "note": "肋16:27 祭牲在營外焚燒，希13:11-12 直接引用對照"
+    },
+    {
+      "title": "創世紀 18 款待客旅",
+      "type": "經文",
+      "note": "希13:2 不知不覺款待了天使，串創18亞巴郎款待三客"
+    },
+    {
+      "title": "申命紀 31 不離棄",
+      "type": "經文",
+      "note": "希13:5 引用申31:6、8 天主決不離棄你"
+    }
+  ],
+  "people": [
+    "耶穌",
+    "亞巴郎"
+  ],
+  "places": [
+    "耶路撒冷城門外",
+    "營外"
+  ],
+  "themes": [
+    "走出營外",
+    "讚頌祭",
+    "行善分享",
+    "弟兄友愛"
+  ]
+}
